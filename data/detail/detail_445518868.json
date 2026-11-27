@@ -1,0 +1,305 @@
+{
+  "prettyUrl": "property-unit-wa-como-445518868",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0427629518",
+    "phoneNumber": "0427629518",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Nicole Iuliano",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ccd150acedf2820ab678dba2e8d604913ae7744436610f53f9c9dd5a1dcb6d07/main.jpg"
+    },
+    "id": "3786780",
+    "email": "leasing@haivenproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Welcome to 11/26 Baldwin Street, Como. This freshly painted two-bedroom unit is ready to move into. It’s low maintenance and close to everything, in a quiet, convenient part of Como within walking distance of Coolidge Reserve and Neil McDougall Park.<br/><br/>PROPERTY FEATURES<br/>- Freshly painted throughout<br/>- Easy-care flooring throughout<br/>- Air-conditioned open-plan living and dining area<br/>- Timber-framed glass sliding doors opening onto the verandah, a great spot for morning coffee or unwinding in the evening<br/>- Kitchen with ample bench space, freestanding oven and cooktop, stainless steel fridge/freezer and plenty of storage<br/>- Main bedroom with large built-in robes<br/>- Generous second bedroom, suitable as a guest room, home office or extra living space<br/>- Large bathroom with excellent storage and integrated laundry<br/>- Washing machine & Fridge included<br/>- Dedicated single car bay right at your doorstep<br/><br/>LOCATION & AMENITIES<br/>- Walking distance to Coolidge Reserve and Neil McDougall Park, Como Secondary College (0.7km) and Como Primary School (0.8km) close by, with Penrhos College also nearby<br/><br/>- Close to public transport options, including bus routes and Canning Bridge railway station, with easy connections to Perth CBD and Curtin University<br/><br/>- Local shops, cafés and dining on Preston Street (Como), Mends & Angelo Streets (South Perth) or Ardross Street (Applecross)<br/><br/>- Major roads nearby for easy access to the wider Perth area<br/><br/>HOW TO INSPECT & APPLY<br/>To register your interest and arrange a viewing, please enquire through the property advertisement. Once registered, you will receive updates regarding available inspection times. Prospective tenants must view the property prior to submitting an application.",
+  "showAgencyLogo": true,
+  "title": "Your Como Haiven Awaits | 2 Bedrooms",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0427629518",
+      "phoneNumber": "0427629518",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Nicole Iuliano",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ccd150acedf2820ab678dba2e8d604913ae7744436610f53f9c9dd5a1dcb6d07/main.jpg"
+      },
+      "id": "3786780",
+      "email": "leasing@haivenproperty.com.au"
+    },
+    {
+      "mobilePhoneNumber": "0447110712",
+      "phoneNumber": "0447110712",
+      "powerProfile": false,
+      "jobTitle": "Business Development Manager",
+      "name": "Beau Geerlings",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/85b7b31bfcee6bfab89c18d24837f0dc7f6321ca41e60624d01589dcdbdc9b14/main.jpg"
+      },
+      "id": "4065776",
+      "email": "bgeerlings@haivenproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$625 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c300ee025932a2b9430dff554b3746d7253ac98a1df6bd5755895002152b5297/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dd1db0eca252037311a542c77d6fbdab4e942adf76ccf2ecc9bb3108e0cb3644/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/59fa595984249368304195db482de1620ce33acee1d2df4db09fd93335184c84/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/505e321c03aa006a5646b4073394c84f461cf17d54fc1c93e978a1d74626d6f4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b6ece4e5afb71a44a2f9ff7f342bdfc8ab45ecd8b2bba77197b0b02bcf92a01f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cc1946d8782e9b7f995906ec0c5d6abc4d2115ff95aaf1d55377071057f01072/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4ea03687c114bd9705dfd37a9cce3a7f78c4bb0702caeaf444fc83c946ce05b9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5bb7484ecb90ba76ca0320ad5bc8326a8af981d748c9a560cfcc58e5b4a3ff59/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61b16729a248e25a9c3c7c5c4224bcb5cb7cc5ed364bf75c1fbc82775a6bd58c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1a1c5954076a808c35f3356ff5a396e2010176e754434f471d455857669d9e01/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9090cad4f71da2dda83c61774b581e8aeaf71f6dcdeae0ebe4ca3eb7de62ad7b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/040da776d786420561ffdb52a381175e2afa48f9abacbcf6a3a537d5b279b2dc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/11a6c0aa213e0af6207d0cfc07ffe7468075dac4a0146d556f8cc53ac424427d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2fb9dbc4c851ab4ccea5b6d5f500c302c359396c5ba4237eb2ab4c131c743fc1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d14038001ccffceed41e2f65d95b393a6485df5026b3a976264196f2311bdfa7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c572b36159ce21fb90b5c17bd3feb34b66ca8120c64854a055ce0951b15ad736/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e8d2f4413de324f6e4fe9143a269b483ce15065ab9ee2f85148ec40098990991/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8125b8c50780df46045683b7e2e83c88e8aa517a1db4cf30d3ba29baea168de6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/74f2f73d49179b30e6add15005fd93fa3be8614749e83c73a046a632ddbcf472/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3638b09c4d6c7151edff1f6791c59927121f51d1a5ae0df2fbde37275a0da3e6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e9935cb304adc730de9feb9eed5588beb4bbbfe81b359635f040503df2404ff9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6469d440bf683a4102f22626a0fcdfd9b2e2bb1b264366a4d1b6df7c815e7a1a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/4b856331bed6de262aaad8bb48d8db490b384879d8b1d5012ee604367e86db79/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "11/26 Baldwin Street",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -32.00358243,
+      "longitude": 115.8636934
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "32 Kearns Crescent",
+      "postcode": "6153",
+      "suburb": "Applecross",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9203 0777",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#e1d4c2"
+    },
+    "name": "Haiven Property South",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/40de0f17746ed2f77087b78b206e6ca47c7e63ac0b279d19187940d6ab145e7f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/40de0f17746ed2f77087b78b206e6ca47c7e63ac0b279d19187940d6ab145e7f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/40de0f17746ed2f77087b78b206e6ca47c7e63ac0b279d19187940d6ab145e7f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/4f16059814dc44eb3245577509342f7451f1ab3aff9ab540f63df8887c861015/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/40de0f17746ed2f77087b78b206e6ca47c7e63ac0b279d19187940d6ab145e7f/logo.jpg",
+        "hero image": "/1536x800/4f16059814dc44eb3245577509342f7451f1ab3aff9ab540f63df8887c861015/main.jpg",
+        "default": "/160x30/40de0f17746ed2f77087b78b206e6ca47c7e63ac0b279d19187940d6ab145e7f/logo.jpg",
+        "large": "/170x32/40de0f17746ed2f77087b78b206e6ca47c7e63ac0b279d19187940d6ab145e7f/logo.jpg"
+      }
+    },
+    "agencyId": "ZHIIPQ",
+    "email": "south@haivenproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "3165482",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445518868",
+  "bond": {
+    "display": "$2,500",
+    "value": 2500
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/f11b86be7e34d1375ff2cb3918fde0dd0b7ea9df0cdfea0c1a910ab0f12881ce/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "23 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

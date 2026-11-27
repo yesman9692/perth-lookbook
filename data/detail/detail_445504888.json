@@ -1,0 +1,163 @@
+{
+  "prettyUrl": "property-house-wa-maylands-445504888",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9453 1888",
+    "website": "http://www.stirlingclark.com.au",
+    "phoneNumber": "08 9453 1888",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Cara Connolly",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/5ee5764bd4ffaf8578daaa2f9091584f49c7a6c7d63ba9e45cab2df295a86a02/main.jpg"
+    },
+    "id": "1260247",
+    "email": "inspections@stirlingclark.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Positioned within a well-maintained complex, this charming villa offers comfortable, low-maintenance living in a convenient Maylands location. Featuring a welcoming living area complete with air conditioning, the home provides a practical layout with plenty of potential to make yourself at home. Outside, enjoy the benefit of both front and rear garden areas, providing additional space to relax and enjoy without the upkeep of a large property.<br/><br/> <br/>Property features include:<br/><br/>• 2 bedrooms<br/>• Main bedroom with built-in robe<br/>• Air-conditioned living area<br/>• Functional kitchen with adjoining dining area<br/>• Bathroom incorporating laundry and storage<br/>• Separate toilet<br/>• Front and rear garden areas<br/>• Low-maintenance lifestyle<br/> <br/><br/>Conveniently located close to Maylands' popular café and shopping precinct, public transport and local amenities, with easy access to Perth CBD. Whether you're looking for a comfortable home close to everything or a low-maintenance lifestyle, this property is well worth your inspection.<br/><br/>PLEASE NOTE: YOU MUST REGISTER TO ATTEND ALL APPOINTMENTS<br/>PLEASE DO NOT GO ONTO THE PROPERTY WITHOUT AN AGENT FROM OUR OFFICE.<br/>PROFESSIONALS STIRLING CLARK ONLY ACCEPT APPLICATIONS THROUGH REALESTATE.COM.AU OR STIRLINGCLARK.COM.AU<br/><br/>WE TAKE THE SAFETY AND HEALTH OF OUR CLIENTS, STAFF AND THE COMMUNITY VERY SERIOUSLY SO PROFESSIONALS STIRLING CLARK RESPECTFULLY ASK THAT IF YOU HAVE ANY SYMPTOMS OF THE COVID-19 CORONAVIRUS, HAVE TRAVELLED INTERSTATE OR OVERSEAS IN THE PAST 14 DAYS PLEASE NOTIFY US OF THIS BEFORE ARRANGING AN INSPECTION ON THIS PROPERTY.<br/><br/>SCAMMERS ARE ACTIVELY TARGETING REAL ESTATE TRANSACTIONS. DUE TO THE INCREASING NUMBER OF ATTEMPTED FRAUDS IN OUR INDUSTRY AND IN THE INTEREST OF PROTECTING YOUR FUNDS WE WILL NOT PROVIDE OUR TRUST ACCOUNT DETAILS VIA EMAIL. PLEASE CONTACT OUR AGENCY TO CONFIRM DEPOSIT DETAILS PRIOR TO DOING ANY TRANSFERS.<br/><br/>AGGRESSIVE BEHAVIOUR AND ANY FORM OF VERBAL OR PHYSICAL ABUSE TOWARDS OUR EMPLOYEES WILL NOT BE TOLERATED. OUR TEAMS ARE WORKING AS HARD AS THEY CAN, PLEASE BE PATIENT AS WE DO OUR BEST TO ASSIST YOU.<br/><br/>Disclaimer: Whilst every care has been taken in the preparation of this advertisement, accuracy cannot be guaranteed. To the best of our knowledge the information listed is true and accurate however may be subject to change without warning at any time and this is often out of our control. Some images may include AI-generated elements for illustrative purposes only. These images should be reviewed for accuracy, relevance and appropriateness before being relied upon. Prospective tenants & purchasers should make their own enquiries to satisfy themselves on all pertinent matters. Details herein do not constitute any representation by the Owner or the agent and are expressly excluded from any contract.<br/>",
+  "showAgencyLogo": true,
+  "title": "CONVENIENT MAYLANDS LIVING - SPACE, COMFORT & LIFESTYLE",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9453 1888",
+      "website": "http://www.stirlingclark.com.au",
+      "phoneNumber": "08 9453 1888",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Cara Connolly",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/5ee5764bd4ffaf8578daaa2f9091584f49c7a6c7d63ba9e45cab2df295a86a02/main.jpg"
+      },
+      "id": "1260247",
+      "email": "inspections@stirlingclark.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [],
+  "address": {
+    "streetAddress": "9/40 Sixth Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.9317866,
+      "longitude": 115.8924707
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.stirlingclark.com.au",
+    "address": {
+      "streetAddress": "Shop 31M, Hawaiian's Forrestfield, 20 Strelitzia Avenue",
+      "postcode": "6058",
+      "suburb": "Forrestfield",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9453 1888",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#373D40"
+    },
+    "name": "Professionals Stirling Clark",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/8b654beea09fee64eb7462f0dfd1429c62f73b0f76f0ec2b5c00f821dc7d5f33/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg",
+        "hero image": "/1536x800/8b654beea09fee64eb7462f0dfd1429c62f73b0f76f0ec2b5c00f821dc7d5f33/main.jpg",
+        "default": "/160x30/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg",
+        "large": "/170x32/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+      }
+    },
+    "agencyId": "XPNFOR",
+    "email": "info@stirlingclark.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3852097",
+  "listingId": "445504888",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/fab4c1c7d0b6949dd5ed4266010de5e016be6fcd35fef3544b2f1ca033ffac5a/image.png"
+  },
+  "dateAvailable": {
+    "date": "16 Dec 2026",
+    "dateDisplay": "16 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

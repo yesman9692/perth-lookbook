@@ -1,0 +1,288 @@
+{
+  "prettyUrl": "property-apartment-wa-south+perth-445615900",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6112 2688",
+    "website": "http://mresidential.com.au/;http://emeraldprop.com.au/",
+    "phoneNumber": "08 6112 2688",
+    "powerProfile": false,
+    "name": "Emerald PropertyEstate",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/93a043b4b9913bfa6dd2b7a288c46ff5ece89579cdb2ebf9f2388a917bba1d1e/main.jpg"
+    },
+    "id": "3721424",
+    "email": "admin@emeraldprop.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "11/3 Darley Street, South Perth<br/>2 Bedrooms I 1 Bathroom I 1 parking bay I Secure Complex I $640 per week<br/><br/>Start your morning with a walk along the river, grab a coffee on Mends Street or take the ferry into the city. Set in a well-maintained complex, this well-presented two-bedroom apartment puts some of South Perth’s best spots within an easy stroll.<br/><br/>The spacious living area has split-system air conditioning and opens onto a private balcony. A separate kitchen offers plenty of bench and cupboard space, along with electric cooking and a dishwasher.<br/><br/>Property features<br/>- Two bedrooms, both with robes<br/>- One bathroom with a bathtub<br/>- Separate kitchen with electric cooking, a dishwasher and ample storage<br/>- Spacious living area with split-system air conditioning<br/>- Private balcony off the living area<br/>- Undercover parking for one car<br/><br/>Walk to the South Perth foreshore, Mends Street cafés and shops, and the ferry at Mends Street Jetty. Enjoy easy access to the Perth CBD, freeway and public transport.<br/><br/>Register your interest to be notified of the next home open.<br/><br/>ontact Emerald Property Estate<br/>08 6112 2688<br/>emeraldprop@email.propertyme.com<br/><br/>www.emeraldprop.com.au<br/><br/>Disclaimer:<br/>Emerald Property Estate has made every effort to ensure the information in this advertisement is accurate and reliable. However, we accept no responsibility and disclaim all liability for any errors, omissions, inaccuracies, or misstatements. References to local schools do not guarantee enrolment eligibility. Distances are approximate and sourced from Google Maps. Prospective buyers are encouraged to make their own enquiries with the relevant authorities to confirm the details provided. All boundary lines and land sizes shown in imagery are approximate only.",
+  "showAgencyLogo": true,
+  "title": "South Perth Apartment Just Steps from the Foreshore",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6112 2688",
+      "website": "http://mresidential.com.au/;http://emeraldprop.com.au/",
+      "phoneNumber": "08 6112 2688",
+      "powerProfile": false,
+      "name": "Emerald PropertyEstate",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/93a043b4b9913bfa6dd2b7a288c46ff5ece89579cdb2ebf9f2388a917bba1d1e/main.jpg"
+      },
+      "id": "3721424",
+      "email": "admin@emeraldprop.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$640 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f6435f05de993197a4e5dbfe5f6f3eb4323a56d680547cf34660b9cf0030e9a7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61f64803b4338e1d096df5287cd5e4a7e0d626222ef03859a3748635215b798c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0f1a57e82050ec3f06990930a4c42c58f4511031ad019ac6dac3b28436f05e6a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/172c0d536e3eb89e0458e6c6652f2353653d3dde1964d3f64c42a0d5283da409/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4267a520917ed4db2bcaf56cd7137a6c725a497a7ec0ca93436583f577344b41/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e1c088b9b51c9035f71a4a5aa4e3598d7b5029071c6eb1c33bb31f653c013756/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4311504d46306825f896695501666a4f288d53cd9f40b60d96bc38099244450d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e53c1e29a3ddd96fd5efba016569e43734820bc75f67c97b982105770ea8a2a4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c697e655170e536b409e8e5617f187aabc862d3f66b5eaa4b2d5a953c4e9c42f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/830bb4c517ce69381486d078f68d4cfc02d95e8c63623a8bcc1b87383d9fd8fe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/02eb1aa44e0e57d9aef7ff9b3f5e1888edde1cc84d03b7a4e09f9689dca07462/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4341765baea3226be6ac8971975c2d4adcf895fa9e90267f2bf3cef11051aacc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bc72ace93e8c66e1dbb1d2dadae5c7f8f7ac5b3b3a64f60cb18c716c73a855e3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/603e0d5cd44c453b35d7cf5576c74b877b7dc232f4c4480a9b77d33bc33264c2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19a029b5563105d9ea190d7bfb95383e9617494c50c99fc290027d00ba172950/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/62c0d5cf89267691e220e34b0a9cfa75edfc343fd1f7ef1c780ff17ac96bb01a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "11/3 Darley Street",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97328589,
+      "longitude": 115.85370149
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://mresidential.com.au/;http://emeraldprop.com.au/",
+    "address": {
+      "streetAddress": "Po Box 3366",
+      "postcode": "6027",
+      "suburb": "Joondalup",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6112 2688",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#335b48"
+    },
+    "name": "Emerald Property Estate",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2f4a7ec64cec7568f569f6b108e0396e1963fef9df5c855c2ee854c7e0606210/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2f4a7ec64cec7568f569f6b108e0396e1963fef9df5c855c2ee854c7e0606210/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2f4a7ec64cec7568f569f6b108e0396e1963fef9df5c855c2ee854c7e0606210/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/4ef190079010f7bc129990d5d3a60c77697dccacdb9556a1f95508be84847678/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2f4a7ec64cec7568f569f6b108e0396e1963fef9df5c855c2ee854c7e0606210/logo.jpg",
+        "hero image": "/1536x800/4ef190079010f7bc129990d5d3a60c77697dccacdb9556a1f95508be84847678/main.jpg",
+        "default": "/160x30/2f4a7ec64cec7568f569f6b108e0396e1963fef9df5c855c2ee854c7e0606210/logo.jpg",
+        "large": "/170x32/2f4a7ec64cec7568f569f6b108e0396e1963fef9df5c855c2ee854c7e0606210/logo.jpg"
+      }
+    },
+    "agencyId": "XPNSOU",
+    "email": "laura@emeraldprop.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b50d009e93694548a10d9fd8ac3f9873",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445615900",
+  "bond": {
+    "display": "$2,560",
+    "value": 2560
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/dfcff9e15da2208de3f8cdc15b1d602cf5c7d031d580661f84823d07931cf9c9/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "18 Dec 2026",
+    "dateDisplay": "18 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 2 Dec",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:15 PM",
+      "startTime": "2026-12-02T12:00:00",
+      "endTime": "2026-12-02T12:15:00",
+      "auction": false
+    },
+    {
+      "dateDisplay": "Inspection Fri 4 Dec",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:15 PM",
+      "startTime": "2026-12-04T12:00:00",
+      "endTime": "2026-12-04T12:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

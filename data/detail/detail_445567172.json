@@ -1,0 +1,286 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445567172",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0422916555",
+    "website": "http://www.beaucottproperty.com.au",
+    "phoneNumber": "0422916555",
+    "powerProfile": false,
+    "name": "Carolyn Dawson",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3953988",
+    "email": "carolyn@beaucott.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Nestled close to Bardon Park and the River this large 2 bedroom ground floor villa size apartment offers both comfort and convenience in an unbeatable location. Enjoy a seamless connection between indoor and outdoor living, with an open-plan design that flows effortlessly to a private courtyard nestled among the trees.<br/><br/>Inside, you'll find two good-sized bedrooms, both with built-in robes, a neat and functional bathroom, and a kitchen that makes the most of its garden views. The open-plan living and dining space flows seamlessly to the courtyard, creating an inviting indoor-outdoor connection.<br/><br/>With a dedicated car bay close to your front door and a pet-friendly complex, this home is all about easy, relaxed living.<br/><br/>Location-wise, it doesn't get much better; it's in the Mount Lawley High School zone and just a short stroll from the buzzing Eighth Avenue café strip, Maylands Train Station, Bardon Park, the river front, and the Maylands Golf Club.<br/><br/><br/>DISCLAIMER: All information provided is considered reliable but not guaranteed and should be independently verified. Prospective tenants are encouraged to make their own enquiries. Availability is subject to change without notice. To ensure you receive updates or notifications of any cancellations, please register your interest to attend viewings.",
+  "showAgencyLogo": true,
+  "title": "GORGEOUS GROUND FLOOR RIVERSIDE APARTMENT!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0422916555",
+      "website": "http://www.beaucottproperty.com.au",
+      "phoneNumber": "0422916555",
+      "powerProfile": false,
+      "name": "Carolyn Dawson",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3953988",
+      "email": "carolyn@beaucott.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/963dd474d07630f9bfc423339c4d7863fa5adcccf73d2b410a3d95e4c4717e24/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ef74a27016eb9e3bde1b7f661233139fd7ed0be733bbe6a75779d776e855736c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2fdb28e8ca3c7622453497157748d5854030a7fca66ef890f2782e2e3b735496/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/528c2277def84c49905fbc20d063e9ea810c2685e79ddb5701cec01c2d8d4e20/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/da72a9d78ab93cea61233c6c88adf0a54a9a63440eb7804931b7f93504296e43/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/80079ac78384e8e01d5387bcf511636d9cf391542c7b931a6f3cb1dcb4fc35ba/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9512e919bf5a1cbdbd31e5e56c3bfd88908f2d119236ffec82e85ec85696083b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3e4ce6acaa586db0167a8f4314a82c4a339a73246204c561330c3fc7a3465f06/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/256c88faceb24954f10d7d81b00c542ba1af9d3229314291d07652e7ec33c3aa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b6e0f095248068e86ec56cb63a7f6174590f132f62885e3dc37ef59fdc74237/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4ff0b8c95826249744b0d95ca7ceab45a8b53a3d0bde9df556bb62faa86ab655/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f15b6205734b64e7faeac615588511b4c30dbce01be9a2e963b04d563570b426/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eca4180d0ab5ca81f38af86771f001273dc1fdf256cebca1330c2913cb0b9192/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/270484e7664368b98e22125456ee44472ef76f42f36fdacaebd91c16da4d66d3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5beaa6cfedfb54c04c08c2093b1628ddb4a11afa809c7d1747755c59bdf2cccc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/728e4b459db79b530da2b6214a2013c94b2290de481edf29e379ea1733c6e9c6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/59ec5a768fd8e1d12237a77407bb1b8f0dfcb31aab5c5988272de11283fb40d6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d3b5bb563fecbcd3a82d5ee28ae7ecd8b697a17b5a1439584894a91ccccbb784/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e9d0dc686c808a57ce8beee9174fde54e4b9be7efe6ec3d55a10264a7aa78040/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a83316d20bf29395144d2770f4eb04a1ce959915b9cae5bdea373858a2faaf2e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/7f71e2d50e078d2d365ab4ddd416f3ea94e08ab58088355fcf04d91b2a60f2fb/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "3/14 Conroy Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93353661,
+      "longitude": 115.8906407
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.beaucottproperty.com.au",
+    "address": {
+      "streetAddress": "Suite 2, 678 Beaufort Street",
+      "postcode": "6050",
+      "suburb": "Mount Lawley",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9272 2488",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Beaucott Property - MOUNT LAWLEY",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/7d17383baccebd7bda71ab64fdb84d5f628fff48dd45e5952eaa8064d991a48d/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg",
+        "hero image": "/1536x800/7d17383baccebd7bda71ab64fdb84d5f628fff48dd45e5952eaa8064d991a48d/main.jpg",
+        "default": "/160x30/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg",
+        "large": "/170x32/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+      }
+    },
+    "agencyId": "AEAMOU",
+    "email": "reception@beaucott.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R4555190",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445567172",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/b7bbefa2b69a5ed1fdce82e3c46b701b6f9d95bdbf2762403b2ac62c6655c13d/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "08 Dec 2026",
+    "dateDisplay": "08 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

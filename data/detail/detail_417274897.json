@@ -1,0 +1,223 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-417274897",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "powerProfile": false,
+    "name": "PHANNY",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "4119484",
+    "email": "nong_phanny@hotmail.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "***Looking for a serious tenant***<br/> Maylands 2-bed unit with huge balcony<br/>$680 per week | 2 Bed | 1 Bath | 1 Car Bay <br/>****No agency****<br/><br/>Freshly presented and move-in ready, this upstairs two-bedroom unit sits in a quiet, well-kept complex close to Maylands’ cafés, parks and public transport. <br/>Catchment of Maylands Primary school and Mount Lawley high school.<br/><br/>Two bedrooms – main bedroom with built-in robes and ceiling fan <br/><br/>Renovated bathroom with frameless glass walk-in shower and modern vanity <br/><br/>Laundry area with bench, sink and cabinetry <br/><br/>Modern kitchen with gas cooktop and oven, dishwasher, subway-tile splashback and plenty of storage <br/><br/>Separate dining area off the kitchen <br/><br/>Light-filled living room with split-system reverse-cycle air conditioning <br/><br/>Large covered balcony with decorative privacy screens – perfect for entertaining <br/><br/>One allocated car bay under carport plus storeroom <br/><br/>Quiet, small strata complex with established gardens <br/><br/>Unfurnished – maximum two occupants",
+  "showAgencyLogo": false,
+  "title": "Maylands $680 per week | 2 Bed | 1 Bath | 1 Car Bay",
+  "listers": [
+    {
+      "powerProfile": false,
+      "name": "PHANNY",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "4119484",
+      "email": "nong_phanny@hotmail.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$680 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/259bc05e91b0f5e17c897ba07e27987b6dcd4ede95bd239feec58409ceb0b980/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9336ab84ae26e196ccdaa34e250da0a61be73913363b90bd9049b7474c8e3a22/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8fe3c64b9d274c8a6925b1810f58d744f609c4aa6e0acb19dfda932757f59b36/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d1e8b690b1b699b2116a8b3d6d4f1a0c2cad9a0634418a7a55075624ed346710/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f3c24d6544886519464e9902567eeef9259154d22e902c1b3f37e897ccdf05d3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/93088c4e0f39ff36c746bea0dc40db6e280be047311b22c52b30bd57f58d99e1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d4bdc2e2b822fecbfaffa5b9148c8933ce90869c05661cd0bff34a4b530d0904/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/03dd7744d8f805838f9c578aadc35f582879f0d45062b2fe82a3e5b0e4bacf67/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "6/25 Elizabeth Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.9348966,
+      "longitude": 115.8950807
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "511 Church St",
+      "postcode": "3121",
+      "suburb": "Richmond",
+      "state": "VIC"
+    },
+    "phoneNumber": "1300134174",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#333F48"
+    },
+    "name": "Property Owner",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "default": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "large": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+      }
+    },
+    "agencyId": "TFKZUA",
+    "email": "customercare@reasupport.zendesk.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "0480bc6a-e65f-4121-8517-095b717f29cd",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Dishwasher"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Pets Allowed"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "417274897",
+  "bond": {
+    "display": "$1,360",
+    "value": 1360
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/f78aa21d5e153398bf82fc70b227f0ddbc493745443e240b3a72bacec4f4812f/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "30 Nov 2026",
+    "dateDisplay": "30 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

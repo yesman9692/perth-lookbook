@@ -1,0 +1,209 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-417133450",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "website": "http://www.bassigroup.com.au",
+    "phoneNumber": "0411142520",
+    "email": "aman@bassigroup.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Catering to a leisure-driven lifestyle, this top floor apartment boasts stylish interiors in an enviable river precinct.<br/><br/>Walk to work in the morning and then return in the evening to finish the day with a drink at the Royal Hotel beside the glistening Swan River and dinner at one of the many nearby cafes and restaurants.<br/><br/>During the week you'll relish spending time at home in the open plan living space with a gourmet granite kitchen to cook in and a balcony to barbecue on.<br/><br/>Featuring quality stainless steel appliances, the kitchen also boasts an integrated dishwasher, retractable pantry, fridge recess with inbuilt recipe book storage and wine rack and nero smooth black granite benchtops.<br/><br/>Each of the bedrooms are queen sized and both feature double sliding mirrored robes with additional overhead storage while the master also boasts semi-ensuite access and its own private balcony.<br/>Other features of this light filled apartment include security access, off street parking, reverse cycle air conditioning and timber parquetry flooring.<br/><br/>Getting to wherever you need to go from here is a breeze with the train line nearby, free CAT buses to the city and easy access to the Freeways nearby.<br/><br/>The stellar location and excellent presentation of this First floor apartment make it the ideal home for the city lovers!!<br/><br/>- Off street parking<br/>- Walk to cafes, work, river, city<br/>- Parquetry timber flooring<br/>- Two large bedrooms with BIR<br/>- Small balcony and Basement parking<br/>- Secure entry and R/C air conditioning<br/><br/>CALL HOME AGENCY TODAY ON 0411142520<br/>",
+  "showAgencyLogo": false,
+  "title": "ALL ABOUT LIFESTYLE!!!",
+  "listers": [
+    {
+      "website": "http://www.bassigroup.com.au",
+      "phoneNumber": "0411142520",
+      "email": "aman@bassigroup.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8721fe2064413e8c13ec80315289c989815b076fe7b0db323d14d30d0aa4f844/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2631c67ef60b4ef693760ae9fdc38c7f7fca03421dff3c9b8093690ae7020193/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7603b9b4e03630ea81cebdeb11be784234e6f9bfc311fffa0ed0edb03068707c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d2e4f3a74206f1c4b7e47a9fd678ffeae933262e6c9cf2f0688f127c32f0b5ce/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/47f37168ae0dd20ccc5377c24b03b74aa0183d120d037b85372b80fbb557d3f3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1dd4fdf1a8692a36988cd46c93f2e054ba509966c739943b6fdbb672d71889c6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/089c47609bc78c7283694ad743371176e2e0d7c731be2255b6c7934f550ea5a7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/68a476406053a1724ce74c511d5eb3f099b7d26394add8700c36c84d0cfcb344/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/33cbc2c5ad46836111b540b1417d517fdb3202d7681b4232dadd485c49cb1fd3/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "4/20 Saunders Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.951576,
+      "longitude": 115.874375
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.bassigroup.com.au",
+    "address": {
+      "streetAddress": "4/1159 Albany Highway",
+      "postcode": "6102",
+      "suburb": "Bentley",
+      "state": "WA"
+    },
+    "phoneNumber": "0411142520",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#374b85"
+    },
+    "name": "Aim Realty - BENTLEY",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/0bdbd85318c428cc829bf509ba43888f100f3dff8e8031bf3c19145a7318d84f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/0bdbd85318c428cc829bf509ba43888f100f3dff8e8031bf3c19145a7318d84f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/0bdbd85318c428cc829bf509ba43888f100f3dff8e8031bf3c19145a7318d84f/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/0bdbd85318c428cc829bf509ba43888f100f3dff8e8031bf3c19145a7318d84f/logo.jpg",
+        "default": "/160x30/0bdbd85318c428cc829bf509ba43888f100f3dff8e8031bf3c19145a7318d84f/logo.jpg",
+        "large": "/170x32/0bdbd85318c428cc829bf509ba43888f100f3dff8e8031bf3c19145a7318d84f/logo.jpg"
+      }
+    },
+    "agencyId": "EUOUSV",
+    "email": "aman@bassigroup.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "417133450",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Garage: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Floorboards"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "417133450",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/1e593afa5cc93d52c02a4ad71d216a2d8c1d900114cec4ac0e14f37ce498dc45/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "27 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

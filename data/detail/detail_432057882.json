@@ -1,0 +1,278 @@
+{
+  "prettyUrl": "property-unit-wa-south+perth-432057882",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9474 2200",
+    "website": "http://www.lally.com.au",
+    "phoneNumber": "08 9474 2200",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Mari Baseley",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/bcb0d2c3bd69739633a8351b53a172f74b3b22ca22875f84e203e7489d3e7251/main.jpg"
+    },
+    "id": "1399606",
+    "email": "mari@ianhutch.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Three bedrooms, 1-bathroom Unfurnished Unit.<br/>This unit is located in \"Windsor Towers\". Features: communal swimming pool, Stunning views over Melville Waters and 1 secure car bay. <br/>Living areas comprise of open plan living / dining, floating floorboards, kitchen with dishwasher. <br/>Master bedroom with built-in robe, Bedroom 2 with built in robe, bedroom 3 can be used as study if preferred or as a bedroom. <br/>Main bathroom, separate toilet & internal laundry. Ideally located just a short walk to the Ferry, Mends Street Cafes, and public transport. <br/><br/>Available to rent from 02/11/2026. Minimum of 12 months lease at $700 per week.<br/>Please note that this property has no air condition. <br/><br/>For all inquiries regarding this property or any similar properties please call Mari on 08 9474 2200 or email mari@lally.com.au or to arrange a viewing please register: <br/>**To ensure your inspection of this property, you must register. If you do not register, the inspection may not be confirmed. By registering you will be automatically advised of any changes, updates or future inspections.** **Please follow the steps below:**<br/>Step 1: Click on Book Inspection button above,<br/>Step 2: Fill in your details,<br/>Step 3: Click 'Register Details<br/>Step 4: You will receive immediate confirmation by Email/SMS.<br/>",
+  "showAgencyLogo": true,
+  "title": "3 Bedrooms 1 bathroom Apartment with STUNNING VIEWS!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9474 2200",
+      "website": "http://www.lally.com.au",
+      "phoneNumber": "08 9474 2200",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Mari Baseley",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/bcb0d2c3bd69739633a8351b53a172f74b3b22ca22875f84e203e7489d3e7251/main.jpg"
+      },
+      "id": "1399606",
+      "email": "mari@ianhutch.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/97438136c411424336ea4aa9ca83afad2cb6fc01fe1a4843de91934dd24df624/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/89311e7634ef4b11fa68949459ec2df8ea1a96d5ebc1c0ffb44ddcdc811eae34/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e7ce25e9371e155a4499d0e82e471b6f54a00ecf5c655f7e352229a892b6113f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b7a41cc4756826e23c3fe3011ad71c2b8c6e9dd6e62142e0ff4288d1d78090e1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/188d7220ff865831945a7fd22315ac6b174a8912bfbe6060a1673df43cb488b1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/877ea6cf8453ff9bb883a11270b8aed95ef2061fc75ddb60179141b4fe92e5f8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9b0288c6394bb02a7e61c72cbbaf461cfc411de587c95f881ecc1939bd17588c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7ddb178105916af97cf25e2c2fb4e8b5e1ed49c483e2f0039f7d79db4475f802/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/701a8292da2075ce7771c011a1ce1c5c63f7e3b6d4425f09b9025642955801da/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dd118dcaf3c5b11e521d695034483e8e8670a444655245b5aafdaa75823a8bb7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/35684c047e3ece8078a3355e0679c150ca5d51021257d752ef5c16e1aa407945/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4a2f2360a0629e1740af97017787b25deec1ac817f8d6f773b5d3e85007091d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/01726b9b687f9b071cb15c3a41c1e9f080823e7981dd6a79c438efd413c069e6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b15bc9b8d38e84c8caadd4cac5f818f0cdbc4408b3a26eb394093d3b560f155/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8418b261fb9277f013580c905e0fc7001c4cdd155350d5c987c10910deb9ff68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4d36254a2a1b64cdbda4ff6d19e0b80491dedc490f872442017e5c69a0efcfb/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "15S/9 PARKER STREET",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97347818,
+      "longitude": 115.85507405
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.lally.com.au",
+    "address": {
+      "streetAddress": "South Shore Centre 2, 3 & 4, 85 South Perth Esplanade (Enter off Mends St)",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9474 2200",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#cf4520"
+    },
+    "name": "Lally Real Estate",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/4e98e07ccc5d0953c8d3dab5321577ac6a7642295382080621bc5e82017d4ded/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg",
+        "hero image": "/1536x800/4e98e07ccc5d0953c8d3dab5321577ac6a7642295382080621bc5e82017d4ded/main.jpg",
+        "default": "/160x30/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg",
+        "large": "/170x32/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+      }
+    },
+    "agencyId": "IARSOU",
+    "email": "sales@ianhutch.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R692650",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Secure Parking",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Floorboards",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "432057882",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/bc162161f189945c24b417550c066537931b4b29c162ba09bbef70fe2daab762/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "02 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "12:15 PM",
+      "endTimeDisplay": "12:30 PM",
+      "startTime": "2026-11-28T12:15:00",
+      "endTime": "2026-11-28T12:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 3",
+      "type": "bedrooms",
+      "value": 3
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

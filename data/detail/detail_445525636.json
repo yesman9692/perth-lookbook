@@ -1,0 +1,274 @@
+{
+  "prettyUrl": "property-unit-wa-south+perth-445525636",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9307 0999",
+    "website": "http://www.listedea.com.au",
+    "phoneNumber": "08 9307 0999",
+    "powerProfile": false,
+    "jobTitle": "Portfolio Manager",
+    "name": "Olivia Dean",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/bd07c98fedda76a645076e85c51c3e4d1f4bb0a453e7ccd98c43b2d30bfcf088/main.jpg"
+    },
+    "id": "2796714",
+    "email": "leasing@listedea.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Enjoy the lifestyle and convenience of South Perth with this fantastic rental opportunity!<br/><br/>Perfectly positioned in a sought-after location, this fully furnished property offers comfortable living with easy access to local cafes, restaurants, shopping, public transport and the beautiful South Perth foreshore.<br/><br/>Whether you're looking for convenience, lifestyle or a place to call home, this property is well worth inspecting.<br/><br/>Property Features:<br/><br/>Convenient South Perth location<br/>Comfortable and practical living<br/>Close to local shops, cafes and restaurants<br/>Easy access to public transport<br/>Minutes from the South Perth foreshore<br/>Convenient access to Perth CBD<br/>Fully Furnished<br/><br/>HOW TO BOOK AN INSPECTION FOR THIS PROPERTY:<br/><br/>If you would like to book an inspection for this property, then simply scroll down past the description and click the ‘Book an Inspection Time’ button and select from one of the available times.<br/>Home open dates and times are subject to change so it is essential you register so that we can keep you informed.<br/>If no time is currently available, register your interest and you will be alerted when the next inspection time is scheduled.<br/><br/>DISCLAIMER:<br/><br/>The information provided in this rental property advertisement is for general informational purposes only. While we strive to ensure the accuracy and completeness of the details, we make no representations or warranties, express or implied, about the accuracy, reliability, or suitability of the information contained herein. All prospective tenants should independently verify all information, including but not limited to property features, availability, rent, and lease terms. The property may be subject to prior rental agreements and availability may change without notice. We reserve the right to make changes to the property and its terms at our discretion. The inclusion of any images, descriptions, or amenities does not constitute a guarantee of their existence or condition",
+  "showAgencyLogo": true,
+  "title": "IN THE HEART OF SOUTH PERTH",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9307 0999",
+      "website": "http://www.listedea.com.au",
+      "phoneNumber": "08 9307 0999",
+      "powerProfile": false,
+      "jobTitle": "Portfolio Manager",
+      "name": "Olivia Dean",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/bd07c98fedda76a645076e85c51c3e4d1f4bb0a453e7ccd98c43b2d30bfcf088/main.jpg"
+      },
+      "id": "2796714",
+      "email": "leasing@listedea.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$665 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe3c046808c418545af2a9b2e83a049a68a039d86c30418c832f60b21f7c4bb5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3991862f8fc83db1fe0e203e9fc7e511205ba94a4ab9610aefe9c5ec33d711f5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/26447323aef7293a4e391861192ba169bdad7abf9b74c8af0ac67c1863abb555/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2664f82f69cdf7887f5fb9510d3f80402e0b4bb3c8ce31426ea617b6a2c4d100/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a2a6d3421ac893d9dd3e320dbe49dbda334f33e63bf01c710eea618af6f238e5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/23d22432e4a8c1a08293d3e7558d9f1743d2fe2a9f3bfd148b162bc85bc6e5a8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/139ec5c3628f7a294ada6bcc00e55fd34a3e7b866f694a07b33a6c6ce7f80b05/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/062b1ca9bed7f246c5a58a5ded4a3ede809a2bd3721669a91408eb8fd4bbefa3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ffcf0c2539a55e173c1353cfb4a1b3a84c3e36b20e96bbc03ae1f7a6ab207b33/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6fa804a29d358a2a18212f269551c714d5db115de56a177513c0028ffe3140ac/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/784729ab5c01133a6311c51d1f3758ced31c6253f14464d8b2eadf763a7c5ff5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8a365e2044161093b54f0f26683d2d0c3cbcee9ef4e568b205fe6365b1d8846c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/80d06dcd5c3c8661fff0abb9741bd76d6bb15fdd5712137f22ec20d38f666a0e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b1dc01ed778055399903151528cde60aed0ead4e66fcdb1b0147240eb28e231/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/df5fc1758aa3391ad9785bf817022f98c82bf7d93478f40d9d472e14a5eb56d7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/be8dc0fb150cef55f73b3c7b4c92e52b1a9c14a4b7bc8a464aa3c4957e23fa30/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "23/55 Elizabeth Street",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.98397661,
+      "longitude": 115.87376071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.listedea.com.au",
+    "address": {
+      "streetAddress": "C4, 32 Endeavour Rd, Endeavour Business Centre",
+      "postcode": "6025",
+      "suburb": "Hillarys",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9307 0999",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#07575d"
+    },
+    "name": "Listed Estate Agents - HILLARYS",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/94b11b261a967e62ba4f11a18be87b340ea0772e7cbbe587d1d41fee9f81132b/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg",
+        "hero image": "/1536x800/94b11b261a967e62ba4f11a18be87b340ea0772e7cbbe587d1d41fee9f81132b/main.jpg",
+        "default": "/160x30/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg",
+        "large": "/170x32/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+      }
+    },
+    "agencyId": "XRXLEA",
+    "email": "paula@listedea.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "3176953",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445525636",
+  "bond": {
+    "display": "$2,660",
+    "value": 2660
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/565a4f79461999602a898014144603a9d22282c9c2e07ee8674a8d368beb301e/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "18 Dec 2026",
+    "dateDisplay": "18 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Mon 30 Nov",
+      "startTimeDisplay": "12:30 PM",
+      "endTimeDisplay": "12:45 PM",
+      "startTime": "2026-11-30T12:30:00",
+      "endTime": "2026-11-30T12:45:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

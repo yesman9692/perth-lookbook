@@ -1,0 +1,259 @@
+{
+  "prettyUrl": "property-apartment-wa-west+perth-445522192",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9307 0999",
+    "website": "http://www.listedea.com.au",
+    "phoneNumber": "08 9307 0999",
+    "powerProfile": false,
+    "jobTitle": "Portfolio Manager",
+    "name": "Hannah Connor",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/f03f082fd377a8d62b1289e6b3f8a72d4ef9e7b04fec483312ad5f87f9e5e3ac/main.jpg"
+    },
+    "id": "3316412",
+    "email": "leasing@listedea.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This neat and tidy two bedroom, two bathroom apartment in prime location is available to move into just before Christmas! Enjoy the facilities that the apartment complex has to offer, like the below ground swimming pool, spa, sauna, gym & BBQ area!<br/><br/>Get in quickly as this property will not last!<br/><br/>FEATURES INCLUDE BUT NOT LIMITED TO:<br/><br/>* Two bedrooms<br/><br/>* Two bathrooms<br/><br/>* Open plan living & kitchen<br/><br/>* Air con to the living area<br/>* Facilities include pool, spa, sauna, gym & BBQ area<br/>* 1 x under cover parking bay<br/><br/>* Storage room<br/><br/>HOW TO BOOK AN INSPECTION FOR THIS PROPERTY:<br/><br/>If you would like to book an inspection for this property, then simply scroll down past the description and click the ‘Book an Inspection Time’ button and select from one of the available times.<br/>Home open dates and times are subject to change so it is essential you register so that we can keep you informed.<br/>If no time is currently available, register your interest and you will be alerted when the next inspection time is scheduled.<br/>DISCLAIMER:<br/><br/>The information provided in this rental property advertisement is for general informational purposes only. While we strive to ensure the accuracy and completeness of the details, we make no representations or warranties, express or implied, about the accuracy, reliability, or suitability of the information contained herein. All prospective tenants should independently verify all information, including but not limited to property features, availability, rent, and lease terms. The property may be subject to prior rental agreements and availability may change without notice. We reserve the right to make changes to the property and its terms at our discretion. The inclusion of any images, descriptions, or amenities does not constitute a guarantee of their existence or condition.",
+  "showAgencyLogo": true,
+  "title": "TWO BEDROOM TWO BATHROOM APARTMENT IN PRIME LOCATION!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9307 0999",
+      "website": "http://www.listedea.com.au",
+      "phoneNumber": "08 9307 0999",
+      "powerProfile": false,
+      "jobTitle": "Portfolio Manager",
+      "name": "Hannah Connor",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/f03f082fd377a8d62b1289e6b3f8a72d4ef9e7b04fec483312ad5f87f9e5e3ac/main.jpg"
+      },
+      "id": "3316412",
+      "email": "leasing@listedea.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$750 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ddbbd79622a49a56be56394b4ae5bdffb71fc840b0c8ae7a9058c378c60788dd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a0616f12280e5353c3c3989cf52bd945164e1a3dce6b2f61cbf4fa7ea24d27ae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/22e23d8e8f5b8aecfbd29b900c6699ea24933d4149e5c349f999a5b8a049c4fe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/91dfd40e25de96407a716fee52e67583301453ffca9d32ca38eaab7f6593adfe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7ccdc508e30766796e12de3292cf6808b0be1d79b214d6ed8cac2a251f3253e9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8fdc46f8d44e5aee2b2906eb4fd928cafe2bc7a8498aad2a98fe7baaedda59ef/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f3ad6fceea3d1479b8f35152dd847938df7498ad7395f89aab9506cdd1ba62bb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f9a9c11cf4d32750c1dd8feb12a66a2f7af92106d9c77f6df3f5d09753d73f1a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1a8426f89b4d771985f3f995554be5265108ba24b4e64810f422d41fc77ac6c3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/99abc649ccb627f4dc1d9c06f3ae8f8380fa8b389b1e5594445aa3d41a82ae6a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4764545781cae36cf3dc14b12cf2dfaed578b0f86bf9dca119d1c353ba3b1fe6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/14ac325981973bdf893c36285964e9b03888f89f59941ccb75710b922778559e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/78bca1ada606882213a12f1fb605bed99d62aad78c434f942ba2a57d86d5c43f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/049c948e8153b569095ef8337067d31fc75e6e578df02459b2ac2a7922f63298/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d5585aeddf3a44fb7632c8926926ab1f429d82c638ba62a88c55ccad04f6755d/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "14/15-19 Carr Street",
+    "locality": "West Perth",
+    "postcode": "6005",
+    "suburb": "West Perth",
+    "postCode": "6005",
+    "location": {
+      "latitude": -31.94126462,
+      "longitude": 115.85382298
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.listedea.com.au",
+    "address": {
+      "streetAddress": "C4, 32 Endeavour Rd, Endeavour Business Centre",
+      "postcode": "6025",
+      "suburb": "Hillarys",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9307 0999",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#07575d"
+    },
+    "name": "Listed Estate Agents - HILLARYS",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/94b11b261a967e62ba4f11a18be87b340ea0772e7cbbe587d1d41fee9f81132b/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg",
+        "hero image": "/1536x800/94b11b261a967e62ba4f11a18be87b340ea0772e7cbbe587d1d41fee9f81132b/main.jpg",
+        "default": "/160x30/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg",
+        "large": "/170x32/5830de6f1ff422c29d3bd8b379c28209cdc241d45e0a44e2cbc3cb726a8c7e90/logo.jpg"
+      }
+    },
+    "agencyId": "XRXLEA",
+    "email": "paula@listedea.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "3176855",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Ensuite: 1",
+        "Toilets: 2"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445522192",
+  "bond": {
+    "display": "$3,000",
+    "value": 3000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/43e1e02f35aff0b982c7b9ade4931fbf3d03d38bf23214f256fe6a5dc14513fe/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 2",
+      "type": "bathrooms",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

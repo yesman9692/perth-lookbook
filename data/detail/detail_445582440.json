@@ -1,0 +1,241 @@
+{
+  "prettyUrl": "property-villa-wa-south+perth-445582440",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0417188715",
+    "phoneNumber": "0417188715",
+    "powerProfile": false,
+    "jobTitle": "General Manager",
+    "name": "Amy Dawson",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ffcc5926e9f4aad0cda8e3d57d7aae1a3b5bd49956465860ad340512e3bc1a93/main.jpg"
+    },
+    "id": "446046",
+    "email": "amy@ianfraserandco.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Well maintained two bedroom, one bathroom unfurnished street front villa. <br/><br/>Spacious lounge, dining with air conditioning. <br/><br/>Electric cooking. <br/><br/>Built in robe to master bedroom. <br/><br/>Front courtyard with garden shed. <br/><br/>Double carport. <br/><br/>Conveniently located to local shops, public transport, City and freeway access.",
+  "showAgencyLogo": false,
+  "title": "NEAT AND TIDY VILLA",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0417188715",
+      "phoneNumber": "0417188715",
+      "powerProfile": false,
+      "jobTitle": "General Manager",
+      "name": "Amy Dawson",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ffcc5926e9f4aad0cda8e3d57d7aae1a3b5bd49956465860ad340512e3bc1a93/main.jpg"
+      },
+      "id": "446046",
+      "email": "amy@ianfraserandco.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$520 per week"
+  },
+  "propertyType": "villa",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fdc38aef42b272822a1248c5fdb51329e1f200721c578e1529053ff6e4a97f2e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a86c5a2ba228e7c130ccdbb2837b29e529dcc6193242220adbfb23e008960594/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8af1bf6635f4ba326bec8bfc621008ca04ea8e47dd850a6f77810348b36b1f75/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/da1d94b638a792604bd2b0a57468c1c1b3dfce78ce45c1c72555d297012da78d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c5e22bb0ab49489342e7114227d96678871253b333900894881e1fab329e0707/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe5e970f8ed8aabbdda6f3770f5c5392e8191e102d4a4a2d13476bd1da1be7f3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0dc3515303e520ff9e4b51038ccc81207391dec8460186247d4fc0d8c98e1f9f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/93ef965f091eda9165848d5ced8da69c30156077496c4620cb52775d847b80c1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0591b14867b9a8b0b0f36e34bc21f2ba084ae87568f49c1207600be32b89da84/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/371691fc137ac4a01ae7bb5194db941464c54e4c5a760478820713ae9b279801/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94b3a501700c8f2e6f54de117ca021df367d0c04a8211c8f33da1992251506de/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1/33 Milson Street",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.98478661,
+      "longitude": 115.87212071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "3 Belhus Drive",
+      "postcode": "6029",
+      "suburb": "Trigg",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9448 7661",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Ian Fraser & Co - Western Australia",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/9e6581127719c59406e07b2fce4b576967d95a5cc6dbd4095a2e524601c80ea2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/9e6581127719c59406e07b2fce4b576967d95a5cc6dbd4095a2e524601c80ea2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/9e6581127719c59406e07b2fce4b576967d95a5cc6dbd4095a2e524601c80ea2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/20f200c79894fb543f6af343d29d6e28c33fdb57bde6729a05ad421aa2f51407/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/9e6581127719c59406e07b2fce4b576967d95a5cc6dbd4095a2e524601c80ea2/logo.jpg",
+        "hero image": "/1536x800/20f200c79894fb543f6af343d29d6e28c33fdb57bde6729a05ad421aa2f51407/main.jpg",
+        "default": "/160x30/9e6581127719c59406e07b2fce4b576967d95a5cc6dbd4095a2e524601c80ea2/logo.jpg",
+        "large": "/170x32/9e6581127719c59406e07b2fce4b576967d95a5cc6dbd4095a2e524601c80ea2/logo.jpg"
+      }
+    },
+    "agencyId": "YFTNVA",
+    "email": "amy@ianfraserandco.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "c5ac0cc4-a069-4718-904a-0daf88838fb4",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 2"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445582440",
+  "bond": {
+    "display": "$2,080",
+    "value": 2080
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/56d937ede69fe75f01bc8d90a270bc6f2565e05390b03b67f83e6b130d96fe5d/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "09 Dec 2026",
+    "dateDisplay": "09 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

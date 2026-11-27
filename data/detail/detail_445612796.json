@@ -1,0 +1,297 @@
+{
+  "prettyUrl": "property-house-wa-leederville-445612796",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0468039397",
+    "website": "http://www.hereproperty.com.au",
+    "phoneNumber": "0468039397",
+    "powerProfile": false,
+    "jobTitle": "Business Development Manager & Sales Executive",
+    "name": "Meagen Crump",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/fcaf39935c567f42107446b6254fce96f497bec709aa6fc4f65344a12e8e4000/main.jpg"
+    },
+    "id": "3904204",
+    "email": "meagen.crump@hereproperty.com.au,4825.72820@leaddrop.rexsoftware.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Enjoy the best of inner-city living at 173 Carr Place, Leederville! Set in one of Perth's most vibrant and sought-after suburbs, this charming home offers comfortable living with plenty of space and an unbeatable location.<br/><br/>Featuring three bedrooms and one bathroom, this property is ideal for those looking to enjoy a relaxed lifestyle while being moments from Leederville's popular cafes, restaurants and entertainment precinct.<br/><br/>Why you will love living HERE:<br/>- Three comfortable bedrooms offering plenty of space<br/>- Functional kitchen with ample cabinetry and storage<br/>- Light-filled living and dining area<br/>- Outdoor access through sliding glass doors<br/>- Plenty of opportunity to enjoy the character and charm of an established home<br/><br/>Pets: Considered on application<br/>Lease Term/Commencement: To be discussed with the HERE Team at viewing<br/>Parking: Street parking<br/><br/>The Location...<br/>- Enjoy being moments from the vibrant Oxford Street cafe, restaurant and shopping strip<br/>- Convenient access to Leederville Train Station and public transport<br/>- Close to local parks, recreational facilities and Leederville Oval<br/>- Easy access to the Perth CBD, approximately 3km away<br/>- Enjoy the convenience of having some of Perth's best dining and entertainment options right on your doorstep<br/><br/>What to do next:<br/>It is essential that you register for a home open, or to be advised when a viewing time becomes available. Please visit www.hereproperty.com.au and click the 'Book Inspection' button.<br/><br/>Please ensure you are registered for all viewings so we can keep you updated on any changes.<br/><br/>Once you have viewed the property, you will be sent an SMS and email with a link to apply.",
+  "showAgencyLogo": true,
+  "title": "Character, Space & Lifestyle in the Heart of Leederville!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0468039397",
+      "website": "http://www.hereproperty.com.au",
+      "phoneNumber": "0468039397",
+      "powerProfile": false,
+      "jobTitle": "Business Development Manager & Sales Executive",
+      "name": "Meagen Crump",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/fcaf39935c567f42107446b6254fce96f497bec709aa6fc4f65344a12e8e4000/main.jpg"
+      },
+      "id": "3904204",
+      "email": "meagen.crump@hereproperty.com.au,4825.72820@leaddrop.rexsoftware.com"
+    },
+    {
+      "mobilePhoneNumber": "0419521033",
+      "website": "http://www.hereproperty.com.au",
+      "phoneNumber": "0419521033",
+      "powerProfile": false,
+      "jobTitle": "Leasing Coordinator",
+      "name": "Juliet Illich",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/8cf4029d684dd31dffc54201fb60e1e8d732efde54e9b6bfac1985f32b8694af/main.jpg"
+      },
+      "id": "3700112",
+      "email": "Juliet@hereproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$750 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/07312d328d954fbd2dc75d58dc9d4f3523f0a4f7cc345c5b5b9f9c71af683cf0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7c50972648f9f05426aa45dea25f539af8b0eb9c038d15f04bebecbd9bc17008/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dae96639f50e88f49f83a4566db2671800efd43ac46cad58b9f9e8909ffeb233/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f9094957108a2ee734463b82d32cae6fbc29d3c73ea2a534d2c2c16c73773397/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/156040c4b4ab6a9bd69978cc316a00a1bd61ee839be736bfc3d90548b65106ed/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/409cf7dfd0e6ca1f0c3f98df379eb874eab43eca1fd4d63aa04f91416fc6f8fb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cc3ebc0467fe70cc57cc15370f1ad73d41359da52593f4722071e94d295e1872/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a43432001816690a9cc5d81ee95a763bc3288711d6c28bf4f7537801fc2c03f4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/901ce09a82f8996785fb180261f333c823916324f913ec003956c9d312014485/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2bfec380a6012694ca2fa97a625dc48bf741be4e4cf8ccdfd3732ff7e459af97/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9beabd47427addefc83c2d8c5c2bfedf81e15f263d12026780b3760547bd7162/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/23dbaa60f8a35e5a88cda92f470a94e088e8fa4bc2080b8ed6c1afebc0d48f0e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/06e881b68650071ddde406b15cc0e580152e5bf10a2b183fadf31d9aa70d99b8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/68cbd4120acc68f933151ed6b2695641a5e297e38f61e7f6b66a340311801bd0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/629af547688fb76826b0c85768a896c8253793d8067bd3e1f9725363247ef5da/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2d64d9a1b4550f6974c059513e45eadc32232a4ae860cf6211ebbef07932aa43/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/44a016c64a40adb005a8e0d7b7878955c9228a271ff9bca5993d66c20019fa30/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/7832dfdab42529609b9fad65cd4a510be5cd0cf15a5a9d6b94ffe611977865ad/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "173 Carr Place",
+    "locality": "Leederville",
+    "postcode": "6007",
+    "suburb": "Leederville",
+    "postCode": "6007",
+    "location": {
+      "latitude": -31.93776661,
+      "longitude": 115.84536071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.hereproperty.com.au",
+    "address": {
+      "streetAddress": "356 Oxford Street",
+      "postcode": "6007",
+      "suburb": "Leederville",
+      "state": "WA"
+    },
+    "phoneNumber": "1300 077 005",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#252525"
+    },
+    "name": "HERE Property - LEEDERVILLE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/0c64ccc1336a5d9b912df62542c648485828d92680c9710f4db027184dc7e9a4/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg",
+        "hero image": "/1536x800/0c64ccc1336a5d9b912df62542c648485828d92680c9710f4db027184dc7e9a4/main.jpg",
+        "default": "/160x30/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg",
+        "large": "/170x32/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+      }
+    },
+    "agencyId": "ABCLEF",
+    "email": "hello@hereproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5355753",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445612796",
+  "bond": {
+    "display": "$3,000",
+    "value": 3000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/437e75f62076777447c46837813877863303b38918b6fdec05c6f776e756ec51/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "27 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Mon 30 Nov",
+      "startTimeDisplay": "4:30 PM",
+      "endTimeDisplay": "4:45 PM",
+      "startTime": "2026-11-30T16:30:00",
+      "endTime": "2026-11-30T16:45:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 3",
+      "type": "bedrooms",
+      "value": 3
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

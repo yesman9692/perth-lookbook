@@ -1,0 +1,211 @@
+{
+  "prettyUrl": "property-unit-wa-maylands-445306924",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9325 0700",
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "phoneNumber": "08 9325 0700",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Kayleigh Fox",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+    },
+    "id": "3920532",
+    "email": "leasing.cityresperth@ljhpxp.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Unfurnished: Be the first to see this Spacious ground floor unit. Great Maylands location, close to swan River, the Maylands Peninsula Golf Course, public transport and Perth's CBD a short drive away.<br/><br/>Features Include:<br/>* 2 Bedrooms, <br/>* Combined bathroom/laundry, <br/>* Spacious living area <br/>* Secure Complex<br/>* Large car park however there is no allocated car bays. <br/><br/>***Please note the lessor makes no representations about the availability of telephone lines, internet lines or any other communications services to the premises. The tenant must make their own enquiries regarding the availability, cost and/or installation of those services.<br/> <br/>***TO ARRANGE A VIEWING PLEASE CLICK ON THE 'CONTACT THE AGENT' BUTTON OR THE 'BOOK INSPECTION' BUTTON AND YOU WILL BE SENT AN INSTANT REPLY TO REGISTER FOR THE SCHEDULED VIEWING/S***<br/> <br/>***BEWARE OF SCAMS ONLY ARRANGE PROPERTY VIEWINGS THROUGH US, NOT DIRECTLY WITH ANYONE CLAIMING TO BE THE OWNER.<br/> <br/>***HOME OPEN TIMES ARE SUBJECT TO CHANGE WITHOUT NOTICE.*** Please be on time so you have sufficient time to fully view the property and ensure that it meets your requirements as viewing times cannot be extended, so as not to cause delays for the next home open. See You There.**<br/> <br/>***ARE YOU A LANDLORD? If you are looking for property management services, we would love to hear from you. Contact our office at 9325 0700 or hello@ljhpxp.com.au for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "Spacious Ground Floor Unfurnished Unit!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9325 0700",
+      "website": "http://propertyexperience.ljhooker.com.au",
+      "phoneNumber": "08 9325 0700",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Kayleigh Fox",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+      },
+      "id": "3920532",
+      "email": "leasing.cityresperth@ljhpxp.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dc928a716eb3e84f10b92ad0a4e86028c3f37b9515b6b83c4f6dde2e972eaa92/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/effcaa6ae212a70f6972fb40c50b4530cda53a9a0c6e2714e80c3c970af7dc5b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/09f2f3d92950c8ea723eed05a254f158e0ea36b4a81bcfbfa5149973cc0564d4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d31289c81e3477fdced0d424f61dcc5cfdf8341742ea5598ec2d733cd9500dfe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8bfa99027fd462aac0a609a32fbc1d228fd6e144506b91ec29a8962750d7e66f/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/19 Joseph Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93473865,
+      "longitude": 115.90040031
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "address": {
+      "streetAddress": "30/82 Royal Street",
+      "postcode": "6004",
+      "suburb": "East Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9325 0700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FFFAEB"
+    },
+    "name": "LJ Hooker - Property Experience",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/e7f2ada8853a0bcade47f47d4e8f4f9dc1d18c86b2a332cb6b76b83a2d720575/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "hero image": "/1536x800/e7f2ada8853a0bcade47f47d4e8f4f9dc1d18c86b2a332cb6b76b83a2d720575/main.jpg",
+        "default": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "large": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+      }
+    },
+    "agencyId": "RYKWCH",
+    "email": "hello@ljhpxp.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5301540",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445306924",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/4d086b56f63d93ecfaa79668df5056dcc70cb5f3d8c5af70abc078a53662e210/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "25 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

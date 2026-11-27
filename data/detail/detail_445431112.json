@@ -1,0 +1,245 @@
+{
+  "prettyUrl": "property-villa-wa-mount+lawley-445431112",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0416371300",
+    "website": "http://https://www.vividpropertyperth.com.au/",
+    "phoneNumber": "0416371300",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Michele Langley",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/8db774b66db6e2954267ff0c06479c6b79c5f497657b6b8224db3bfcd4f14c1a/main.jpg"
+    },
+    "id": "2283986",
+    "email": "leasing@vividpropertyperth.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This villa is perfect for those seeking a comfortable, low-maintenance lifestyle in a prime Mount Lawley location. Don't miss the opportunity to make it your new home!<br/><br/>THE PROPERTY<br/>* Two bedrooms<br/>* One bathroom<br/>* Neat and tidy kitchen <br/>* Open plan meals area<br/>* Formal lounge<br/>* Internal laundry<br/>* Private courtyard<br/>* Single carport<br/><br/>THE FEATURES<br/>* Overhead cupboards to kitchen<br/>* Built in robe to main bedroom<br/>* Ceiling fans throughout<br/>* Carpets to bedrooms<br/>* Built in storage in courtyard<br/><br/>THE AREA<br/>* Easy access to public transport<br/>* 600m from Mount Lawley Train Station <br/>* 200m from Coode Street Cafe <br/>* Approx. 4 minute drive to St. John of God Hospital<br/>* 650m to the local IGA<br/><br/>IMPORTANT INFORMATION<br/>Please be aware that we encourage online applications however, the applicant must have completed a registered viewing of the property with a Vivid Property Perth representative prior to making any such application.<br/><br/>If the property contains images which contain furniture the prospective Tenant must not consider the property as furnished unless expressly stated as furnished in the advertisement and if so, must also understand that the furniture and furnishings may differ from that contained in the images.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "Low Maintenence Lifestyle",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0416371300",
+      "website": "http://https://www.vividpropertyperth.com.au/",
+      "phoneNumber": "0416371300",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Michele Langley",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/8db774b66db6e2954267ff0c06479c6b79c5f497657b6b8224db3bfcd4f14c1a/main.jpg"
+      },
+      "id": "2283986",
+      "email": "leasing@vividpropertyperth.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$680 per week"
+  },
+  "propertyType": "villa",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1201b590568fb64fd0e287d53cf5e831416d9001c65dfb99622f5360615bd779/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dce617cd55d2df2c353ae6fb92d880ecad7f24248fc04c62a33133a5f9bc8079/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a2d133a23bb9d62396d325a593b7a7164ac925c1930d1f1d2d7f8694778307f1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1b2a034f5827584ea9391f105ad63d74c768239708c2d57463ecaa40661c680a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/463030cc02dd6a983e2c861dbfb6e18badb1e7a896c9a959fcd0ec265037c1ff/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/32400a99872fc6751e1cb85e901978875f1ecccb11f7da50a7ea257621372940/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bab4cc56d42c684487b176c5895e5aed876b1983d0dfb87dc343f25c8d98f523/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d61786c595404d317af6c4b279fbb87b1a9c450eca8c42a00d7d6689ec53d444/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94ea870124d416689aeaa70bfdac227b4d3e20aa0fd4ce3e134a31c7dcd8bfdf/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0f3e2762e14a863709348eccaa42cb35d2e021bcaf61b05c1aef8c7299d4d55a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "8/13 Second Avenue",
+    "locality": "Mount Lawley",
+    "postcode": "6050",
+    "suburb": "Mount Lawley",
+    "postCode": "6050",
+    "location": {
+      "latitude": -31.93206403,
+      "longitude": 115.882166
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://www.vividpropertyperth.com.au/",
+    "address": {
+      "streetAddress": "7 Sleat Road",
+      "postcode": "6153",
+      "suburb": "Applecross",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9310 0444",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#212322"
+    },
+    "name": "Vivid Property Perth Pty Ltd",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/a529cca4f5af396076d41936c4ea1e274ea0e35d975b15cb5f41f5f22d7b6422/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/a529cca4f5af396076d41936c4ea1e274ea0e35d975b15cb5f41f5f22d7b6422/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/a529cca4f5af396076d41936c4ea1e274ea0e35d975b15cb5f41f5f22d7b6422/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/e9c75b943890607f69cfd61fecb9fc17ef04f02ee332ce5f166591848fbd9521/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/a529cca4f5af396076d41936c4ea1e274ea0e35d975b15cb5f41f5f22d7b6422/logo.jpg",
+        "hero image": "/1536x800/e9c75b943890607f69cfd61fecb9fc17ef04f02ee332ce5f166591848fbd9521/main.jpg",
+        "default": "/160x30/a529cca4f5af396076d41936c4ea1e274ea0e35d975b15cb5f41f5f22d7b6422/logo.jpg",
+        "large": "/170x32/a529cca4f5af396076d41936c4ea1e274ea0e35d975b15cb5f41f5f22d7b6422/logo.jpg"
+      }
+    },
+    "agencyId": "EZMSAF",
+    "email": "service@vividpropertyperth.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6896085",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Living Areas: 2",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Pets Allowed"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445431112",
+  "bond": {
+    "display": "$2,720",
+    "value": 2720
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/6102ca5f55c452af88e8938da7ae382d72d6212603a6dd8e39e00addf098d97c/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "19 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

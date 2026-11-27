@@ -1,0 +1,253 @@
+{
+  "prettyUrl": "property-house-wa-maylands-445585972",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0475000309",
+    "website": "http://www.ntypropertygroup.com",
+    "phoneNumber": "0475000309",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Maylene Joanne Suresh",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/bf28e2d109c70f9ca038f38b7469872986f714025e16aea2947678445716854f/main.jpg"
+    },
+    "id": "4056040",
+    "email": "pm3@ntypropertygroup.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This low maintenance home is located at the rear of three properties. Close to all amenities and public transport.<br/><br/>Features Include: <br/>- 2 Bedrooms<br/>- Built in wardrobe in master bedroom<br/>- Split system A/C - In both the lounge and master bedroom<br/>- Roller shutters to windows<br/>- Solar panels installed<br/>- Gas cooking <br/>- Dishwasher <br/>- 1 Bathroom with bathtub <br/>- Private and secure courtyard<br/>- 1 Cover car bay<br/>- 1 Undercover car bay<br/>- Secure storeroom<br/>- Short walk to restaurants, cafes and Coles supermarket",
+  "showAgencyLogo": true,
+  "title": "Idyllic Location Low Maintenance Home",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0475000309",
+      "website": "http://www.ntypropertygroup.com",
+      "phoneNumber": "0475000309",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Maylene Joanne Suresh",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/bf28e2d109c70f9ca038f38b7469872986f714025e16aea2947678445716854f/main.jpg"
+      },
+      "id": "4056040",
+      "email": "pm3@ntypropertygroup.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$690 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/66c6648a2c93e143ad221506402f89eea1a92c8f80720270c7476b0887eefc60/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/728dc1c4a7e2e7ca9dc9dc345ad4c2e50bc71f9b105ed792c7b2a35062fdd514/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0aa20884a4e8a8cee89c189ff17d1b84d7378e7071f100a3d10579120f6ff76c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/228642fb0f789ecd80f8e6aba356f7ffedb9a0d0415ab1678f92c87e747a47f2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19b32a62d1add86278be02eaa34af5fee210deda962bc24a20e0ba03126efdb0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19fe378ed598f9eebdf97991103c1f6d96911d1851d9a42ef77cb5f215dd262a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f3132244cd122f0cab4177ce555e2d242d98c22fde25e4d6580c1480b0b54518/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4235f05672fb8ec23732454846429198881ae7f30b5a19a99c3d779c1d990e96/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2d4b9721f9557bf527a558bc2ec197b84fbb04331f26a781f536aa002e3e09d1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/492c80c72a6cce3fb5e8471decadf33c9bf6dfe9e7e84a111390a1b798b2fc95/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9a3cc8aeb3643a2b306542be62b3732627fd603f3c0502118ddf85fbeb94aae7/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "3/4 Foundry Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.9283866,
+      "longitude": 115.8976007
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ntypropertygroup.com",
+    "address": {
+      "streetAddress": "170 Whatley Crescent",
+      "postcode": "6051",
+      "suburb": "Maylands",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9271 2777",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#003973"
+    },
+    "name": "NTY Property Group Maylands - MAYLANDS",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/eb7565d94077096fd7eb75fca227bb2f27688a611c593566cca6bd209b7ae75f/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg",
+        "hero image": "/1536x800/eb7565d94077096fd7eb75fca227bb2f27688a611c593566cca6bd209b7ae75f/main.jpg",
+        "default": "/160x30/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg",
+        "large": "/170x32/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+      }
+    },
+    "agencyId": "NTYEAS",
+    "email": "salesadmin@ntypropertygroup.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5357071",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 2"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445585972",
+  "bond": {
+    "display": "$2,760",
+    "value": 2760
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c7dc85a072265b1544fc163a1ed4f90442a55ed8c174431af4777a5d5749744b/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "16 Dec 2026",
+    "dateDisplay": "16 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 2 Dec",
+      "startTimeDisplay": "4:45 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-12-02T16:45:00",
+      "endTime": "2026-12-02T17:00:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

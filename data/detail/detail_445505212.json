@@ -1,0 +1,224 @@
+{
+  "prettyUrl": "property-unit-wa-south+perth-445505212",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0481241250",
+    "website": "http://www.wb-re.com.au",
+    "phoneNumber": "0481241250",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Kristen Rowe",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/8d4ca82129723345acc9fc4a0c186726d62c0158e64308754f8c2d0110108776/main.jpg"
+    },
+    "id": "2455126",
+    "email": "rentals@wb-re.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Enjoy a relaxed lifestyle in this conveniently located ground-floor, two-bedroom, one-bathroom apartment, perfectly positioned next to the beautiful Sir James Mitchell Park and just a short stroll from the Swan River.<br/><br/>Property Features:<br/><br/> <br/><br/> <br/><br/> - 2 good sized bedrooms with built in wardrobes<br/><br/> <br/><br/> - Air conditioning for year-round comfort<br/><br/><br/><br/> - NBN internet connectivity<br/><br/><br/><br/> - Water included in the rent<br/><br/><br/><br/> - Plenty of cupboard and storage space in the kitchen<br/><br/><br/><br/> - Open plan living/dining/kitchen area<br/><br/><br/><br/> - Lawn area available for tenant use<br/><br/><br/><br/> - Secure gated parking with your own allocated car bay<br/><br/><br/><br/>Fantastic Lifestyle Location<br/><br/>Enjoy the convenience of having everything close by! The apartment is within walking distance of Wesley College, public transport with connections to Curtin University, and the popular riverside cafés and coffee strips.<br/><br/>Enjoy a leisurely bike ride into the city or CBD. The nearby ferry crossing also provides easy access to Elizabeth Quay.<br/><br/>Don't Miss Out!<br/><br/>Opportunities to secure a property in such a sought-after location are not to be missed. Enjoy the convenience of riverside living with easy access to parks, cafés, transport and the Perth CBD.<br/><br/>E-mail rentals@wb-re.com.au to secure your viewing time.<br/><br/>Property Code: 944<br/>",
+  "showAgencyLogo": true,
+  "title": "GREAT LOCATION – GROUND FLOOR TWO-BEDROOM APARTMENT!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0481241250",
+      "website": "http://www.wb-re.com.au",
+      "phoneNumber": "0481241250",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Kristen Rowe",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/8d4ca82129723345acc9fc4a0c186726d62c0158e64308754f8c2d0110108776/main.jpg"
+      },
+      "id": "2455126",
+      "email": "rentals@wb-re.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$630 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6eb572aa80ba136bd76cea862d72ccd6c702ed54137ad353ab5e46ef16474265/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e9d7165348e3d648312febd159cadfc409f911e2577e483e4ddf1c38b2c50e8a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eaeb43786978918311b1d8ab341f33fbccc3e2312b0c3cb615a53be973360734/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1330650e5ee1b0bb48e3ad918a2bccf96bbbe66fbd8f22b8a191735ebcf6b904/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/84b70f574db065f2b0e04bcf08ab69b1043e95b03d7b210a784b8302714a4492/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d706bb07d1decea6ee5a3e20c7a74763de9fad2bbce3f33cff71781872cddefe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c8b1c853cb11ebd4f0e0ecddd5476a1877ab294931ba2eace33924a63e075a5f/image.webp"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fc77138c732cbb1093216fc1fa0473d1b38b65fc0438d8d75c5ac24b210b91c0/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1/240 Mill Point Road St",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97698286,
+      "longitude": 115.86540246
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.wb-re.com.au",
+    "address": {
+      "streetAddress": "2/22 Alaska Crs",
+      "postcode": "6110",
+      "suburb": "Southern River",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9455 6588",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#C2D82B"
+    },
+    "name": "Wellington Barber Real Estate",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4ba1f05584aff3a37c7ba979b491de6ee70c6daeec3a4d027fc6499050e9a6f1/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4ba1f05584aff3a37c7ba979b491de6ee70c6daeec3a4d027fc6499050e9a6f1/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4ba1f05584aff3a37c7ba979b491de6ee70c6daeec3a4d027fc6499050e9a6f1/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/922ebc37853d0a39bbbc4bf497a1d9bb9ec472f8c55814a5f58062e8894d327d/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4ba1f05584aff3a37c7ba979b491de6ee70c6daeec3a4d027fc6499050e9a6f1/logo.gif",
+        "hero image": "/1536x800/922ebc37853d0a39bbbc4bf497a1d9bb9ec472f8c55814a5f58062e8894d327d/main.gif",
+        "default": "/160x30/4ba1f05584aff3a37c7ba979b491de6ee70c6daeec3a4d027fc6499050e9a6f1/logo.gif",
+        "large": "/170x32/4ba1f05584aff3a37c7ba979b491de6ee70c6daeec3a4d027fc6499050e9a6f1/logo.gif"
+      }
+    },
+    "agencyId": "VHRYKI",
+    "email": "admin@wb-re.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "wellington_1_106510754",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445505212",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/07d653994ae23498f408b77bc3bf611d1a0f5ddd57a87feddb81bdbe3970937a/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "24 Dec 2026",
+    "dateDisplay": "24 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Sun 29 Nov",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:15 PM",
+      "startTime": "2026-11-29T12:00:00",
+      "endTime": "2026-11-29T12:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,230 @@
+{
+  "prettyUrl": "property-unit-wa-maylands-445168936",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "1800234397",
+    "website": "http://www.rentbetter.com.au",
+    "phoneNumber": "1800234397",
+    "powerProfile": false,
+    "jobTitle": "",
+    "name": "RentBetter",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/fceac892064355b30cf5ede9ff4eaa67a2223e475c88fa9b1761929b502207ba/main.jpg"
+    },
+    "id": "1486286",
+    "email": "rea@reply.rentbetter.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "RentBetter Property ID: 437901 (quote when calling)<br/><br/>APPLY: Send through an enquiry and you'll receive the link to apply<br/><br/>Comfortable in a Great location and Partially Furnished <br/><br/>The comfortable unit is in very good location in Maylands with bus services and near the swan river. Shopping precinct and train station within a few minutes’ away.<br/>Convenient for people working in the city, metro area and airport just 10 minutes away.<br/>Two-Bedroom unit with bathroom.<br/>Partially furnished with Lounge, Dining setting, Beds, etc.<br/>Security building, two secure parking areas, Carpark with visitor’s car bays, swimming pool and laundry (coin operated).<br/>Available<br/><br/>Please contact property manager to arrange inspection. Mob: 0419043550",
+  "showAgencyLogo": false,
+  "title": "Great unit - Comfortable and Partially furnished",
+  "listers": [
+    {
+      "mobilePhoneNumber": "1800234397",
+      "website": "http://www.rentbetter.com.au",
+      "phoneNumber": "1800234397",
+      "powerProfile": false,
+      "jobTitle": "",
+      "name": "RentBetter",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/fceac892064355b30cf5ede9ff4eaa67a2223e475c88fa9b1761929b502207ba/main.jpg"
+      },
+      "id": "1486286",
+      "email": "rea@reply.rentbetter.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$570 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6eb17a9e9caf00a548b6911ddd3006386496be539af5daaba5392c92145013d2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d3ea758f7f1edd20503ee5ff07cc194196d3f63c8de74529eae59db034a1cf45/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/878e22db5a13377a4b56c229a44ce42610b3cf9027b263cf87d03db25c7f95b9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/38bae6433610a80ecd2fba85689e3ab334aefac80ca92fbc1212076935ee5393/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/21e0b96c3597de5da8dd173fd784e7c7d9a76b9dae7df8a4306923e9e06c1b18/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a8f50df5f23f8974bcefc8dbc52abc1781c94ed2d32be67f0e6fdb53fc0a6af3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a6be34051bdc7057841f7f331d6f80503b952d52102ee74c0ee1cff036bc6e92/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2ecc933a059701867f6e28ef558b157d1e08c140663fb1a8a371249a86ae67e2/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "48/50 Kirkham Hill Terrace",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93704974,
+      "longitude": 115.89838548
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.rentbetter.com.au",
+    "address": {
+      "streetAddress": "-",
+      "postcode": "2026",
+      "suburb": "Bondi",
+      "state": "NSW"
+    },
+    "phoneNumber": "1800 234 397",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#082642"
+    },
+    "name": "RentBetter",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/2b88d73bceb509a5b7d3f0c98ea039f1cec824a07db2b98ea2f32f1e60f90d84/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg",
+        "hero image": "/1536x800/2b88d73bceb509a5b7d3f0c98ea039f1cec824a07db2b98ea2f32f1e60f90d84/main.jpg",
+        "default": "/160x30/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg",
+        "large": "/170x32/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+      }
+    },
+    "agencyId": "AWOVDV",
+    "email": "rea@reply.rentbetter.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "rb:live:8a80f15e",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Secure Parking",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Intercom"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445168936",
+  "bond": {
+    "display": "$2,280",
+    "value": 2280
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/82bd512beebf2a4475aa69b39b689414410bb80f778cc0a06719c52d12cec064/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "07 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

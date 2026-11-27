@@ -1,0 +1,247 @@
+{
+  "prettyUrl": "property-house-wa-west+leederville-432228646",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "(08) 9325-3555",
+    "phoneNumber": "(08) 9325-3555",
+    "powerProfile": false,
+    "name": "Kristel Supsup",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "4073300",
+    "email": "pm@cpropertygroup.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This well maintained older style character home is available for a SHORT TERM LEASE. <br/>Features include: <br/><br/>- Standard layout with all rooms off a central hallway and bathroom and sleep-out at rear.<br/>- Large kitchen has gas cooking and room for a good size dining table.<br/>- Jarrah floorboards and lots of character features<br/>- Parking for 2 cars accessed off ROW at rear<br/>- Tons of easy care back yard so pets are not a problem. <br/>- Terrific location close to transport and all the shops, cafes and services on Cambridge Street and a wonderful local community. <br/><br/>Before submitting your application, you will need to inspect the property. <br/><br/>BOOK YOUR INSPECTION -> To schedule a property inspection, send us an inquiry. We will reply to you by email. Once your inspection is scheduled, you can complete your lease application online. Please ensure the accuracy and completeness of the application.",
+  "showAgencyLogo": true,
+  "title": "Short Term Only - 2 BED COTTAGE IN GREAT LOCATION",
+  "listers": [
+    {
+      "mobilePhoneNumber": "(08) 9325-3555",
+      "phoneNumber": "(08) 9325-3555",
+      "powerProfile": false,
+      "name": "Kristel Supsup",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "4073300",
+      "email": "pm@cpropertygroup.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$675 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1dec18e13fb31fb7cb87cc0a228a475a6538ab1905d49d60b1a9cb8e65d57702/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d5fe8772fb8611eeea4cfbcb3bab26937209b3cdb4d2ade2a78eedcc39ec6bae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a6e1a26d2984c5f542b62307e759ff69864514b437a5f49e5c78d2784be48336/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5f6eb0061980b36816d77d098aec18390a862d7e92365d4906761f8eefc97939/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/17282e8fba5ea42d9045f9958284719870f75ae18e12eea507405ab7f4a9eb7f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/10e53ad99df863ccd07c2c909ad8ef0e7caca5ebdfc65500edd7296f228c6b1a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4b570bfd3ee093774ec727a65da5321ad02e6840ffdb84e32835bb9cfd480a25/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7c63a43c4665918d82f91d1d0d7497568244695d73dd6a53da731dad1f878d33/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9528f55656757273fc401dda33b7bc98e0d99559101d460443b6e4cc4576bd43/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d865743fac03b9aa9c445dd67581667a567a709bd316c6528b5bf097ffbc9da4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cab9a0a49ee0761a30f31f28eda538c8f28962aa7b2a4cdd7d7cbb85eef9379d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c6275d79454394b94dc19a52fe7e8aaf6afb784daf036de428bf25ab694fc9ea/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/316c48169df0d419ade23011dab8bfcada28f2d384cc4d92cb0efe5c2b557677/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "45 McCourt Street",
+    "locality": "West Leederville",
+    "postcode": "6007",
+    "suburb": "West Leederville",
+    "postCode": "6007",
+    "location": {
+      "latitude": -31.94034,
+      "longitude": 115.82736
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "Level 3, 59 Parry Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "(08) 9325-3555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#3d484d"
+    },
+    "name": "Centrepoint Property Group - Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/3c21961a0c250665a85a42df0307b5a1533f8cb20b95d1128c22c455b275d360/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/3c21961a0c250665a85a42df0307b5a1533f8cb20b95d1128c22c455b275d360/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/3c21961a0c250665a85a42df0307b5a1533f8cb20b95d1128c22c455b275d360/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/d33efdcf1cf3f3c9d39d2f5846ccf7d378fafbb0f1d20e383646e212c0094614/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/3c21961a0c250665a85a42df0307b5a1533f8cb20b95d1128c22c455b275d360/logo.jpg",
+        "hero image": "/1536x800/d33efdcf1cf3f3c9d39d2f5846ccf7d378fafbb0f1d20e383646e212c0094614/main.jpg",
+        "default": "/160x30/3c21961a0c250665a85a42df0307b5a1533f8cb20b95d1128c22c455b275d360/logo.jpg",
+        "large": "/170x32/3c21961a0c250665a85a42df0307b5a1533f8cb20b95d1128c22c455b275d360/logo.jpg"
+      }
+    },
+    "agencyId": "ODZIJT",
+    "email": "accounts@centrepointrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R592551",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 2",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Floorboards",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "432228646",
+  "bond": {
+    "display": "$2,700",
+    "value": 2700
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/beda7035c2d43bc29a61c1681b841e9c579b8b5d5e98fbe7ead2010c6bc44419/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "02 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

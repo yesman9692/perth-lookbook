@@ -1,0 +1,274 @@
+{
+  "prettyUrl": "property-unit-wa-south+perth-435620540",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9217 2000",
+    "website": "http://www.raywhitesouthperth.com.au",
+    "phoneNumber": "08 9217 2000",
+    "powerProfile": false,
+    "name": "Semra Buzeski",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/1fa07e26dc4ffab93fa4b123df5b493b94323422b9ef668784c85d0a29f52d8e/main.jpg"
+    },
+    "id": "4023472",
+    "email": "pm1.southperth@raywhite.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Situated on the top floor in a secure gated complex, with uninterrupted views of the Perth city skyline is this two bedroom unit. With a private corner balcony, brand new bathroom, swimming pool in the complex and in a quiet yet convenient location, this home is one not to miss!<br/><br/>Feauturing;<br/>• Two bedrooms, both with built in robes<br/>• Open plan living and dining area<br/>• Balcony over looking Perth city skyline <br/>• Kitchen with ample bench and cupboard space and full sized pantry<br/>• Modern freshly renovated bathroom<br/>• Keyless entry to the front door with access code<br/>• Internal laundry facilities<br/>• Single allocated car space in secure gated complex with remote access<br/>• Swimming pool in complex<br/>• Easy access to public transport and local amenities",
+  "showAgencyLogo": true,
+  "title": "Secure and Convenient!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9217 2000",
+      "website": "http://www.raywhitesouthperth.com.au",
+      "phoneNumber": "08 9217 2000",
+      "powerProfile": false,
+      "name": "Semra Buzeski",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/1fa07e26dc4ffab93fa4b123df5b493b94323422b9ef668784c85d0a29f52d8e/main.jpg"
+      },
+      "id": "4023472",
+      "email": "pm1.southperth@raywhite.com"
+    },
+    {
+      "mobilePhoneNumber": "08 9217 2000",
+      "website": "http://www.raywhitesouthperth.com.au",
+      "phoneNumber": "08 9217 2000",
+      "powerProfile": false,
+      "jobTitle": "Director - Property Management",
+      "name": "Diem Whiteman",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/32b521ae59558d0e3ab96bcb9bf584299252eb759b75b34e5ff2e161e13fbf80/main.jpg"
+      },
+      "id": "2835650",
+      "email": "diem.whiteman@raywhite.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$590 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d877f4659dc5f8d947cce5a0d4f232b5a0023251c3300d991e6d3bc16edd0cb3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1cde9834fad8d706d7cdae5f2922b849d07e38a6b2d138f218b26e0ae8eacab2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/66bae4b6a0e29cc37fd6344ca1d99dc344ed15b7ab0c12c645274b25728a5654/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a953c5ed3e0e53eb03ae203723b1387fec44b403fd9934adb52b51e8ed1cff0d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/26603da3d41d8086a58a5724bc3de9fd8f6d9a19b0b78f77137e723d48c28b89/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/405e3c668a414d52209050578a9b608bd90200277e448a17d7b22c3699f9ba3a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ec63e3f6315065db90b39eaf5822ba4825421be7cb81f370fde1ac73868553ce/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94310faa740b3c199a80585524cda572d0562e1cabc33ab4adca0910400ebc66/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/30a55c2d10028233b7381487da78ae4523215773404c8a6f3718662b0363da3e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/920210168a400bb468e45418087769f15eedf7495ab7b92dd3c6b162047b05e0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/59b73d2b85fdf33b19d40486ff8c88b428355c6c2833fadf47e42fc4a793e05a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6fd40a1dfd0ae51cf94cf64727ad755e7f0e74dffbad9d63cc7be5255639c4cf/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/22df8cb2226505762068f4d5bacf3c9488744efef3ad62dd31bad66e7fbf5331/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fde97761864b4509803ca6ea6137c2ae97f251c0ea71a6695a035ef1fe510356/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "21/19 Delamere Avenue",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97524,
+      "longitude": 115.87763
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.raywhitesouthperth.com.au",
+    "address": {
+      "streetAddress": "78 Angelo Street",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9217 2000",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffe512"
+    },
+    "name": "Ray White South Perth - SOUTH PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/a06538cb0bfa9c7b3a7e5e1af52cb3ed3ebd61f873ba2bc76e6b6d2d0d203bbe/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg",
+        "hero image": "/1536x800/a06538cb0bfa9c7b3a7e5e1af52cb3ed3ebd61f873ba2bc76e6b6d2d0d203bbe/main.jpg",
+        "default": "/160x30/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg",
+        "large": "/170x32/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+      }
+    },
+    "agencyId": "AEIAIE",
+    "email": "Jannine.Blum@raywhite.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2951132",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "435620540",
+  "bond": {
+    "display": "$2,360",
+    "value": 2360
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/95939fbecbc98a723ba0b2acc6f404118909c3e2a77ccf6a32f565ab9f2b9c0f/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "07 Dec 2026",
+    "dateDisplay": "07 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Mon 30 Nov",
+      "startTimeDisplay": "4:30 PM",
+      "endTimeDisplay": "4:45 PM",
+      "startTime": "2026-11-30T16:30:00",
+      "endTime": "2026-11-30T16:45:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

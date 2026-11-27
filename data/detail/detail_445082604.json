@@ -1,0 +1,241 @@
+{
+  "prettyUrl": "property-unit-wa-victoria+park-445082604",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0402138992",
+    "website": "http://www.newedgere.com.au",
+    "phoneNumber": "0402138992",
+    "powerProfile": false,
+    "jobTitle": "Business Owner / Licensee",
+    "name": "Schiona Swart",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d66b07007b16cb81db57dda53f1ecb231dfcac9446d1ff7e61536b456132511c/main.jpg"
+    },
+    "id": "2016458",
+    "email": "5971.69540@leaddrop.rexsoftware.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "PLEASE NOTE THIS IS SHARED ACCOMMODATION. SINGLE PERSON ONLY.<br/><br/>This partly furnished private bedroom offers the ideal setup for students or professionals looking for a low-maintenance lifestyle in a vibrant, central location. <br/><br/>Inside the apartment, you'll enjoy a light-filled bedroom with a bed and 2 x bedside tables (Bedding/linen not included) including block out roller blinds and ceiling fan.<br/><br/>The modern layout features an open-plan kitchen and living area, complete with split-system air conditioning to keep you comfortable year-round. The shared bathroom is tidy and practical, and there's a balcony that captures great airflow and stunning views - the perfect spot to relax after a long day.<br/><br/>Laundry facilities are separate, and secure parking is available if you need it.<br/><br/>' Location Perks:<br/>Just a 3-minute walk puts you on the buzzing Albany Highway strip, filled with cafes, restaurants, shops, and essential services. You'll be close to public transport for an easy commute to Curtin University or the Perth CBD, and surrounded by local parks, gyms, and everything else you might need.<br/><br/>' Affordable rent at $350 plus 50% of all accounts (electricity/gas/water/internet), 6/12 month lease terms , and a friendly shared living environment, makes this a standout option in a sought-after suburb.",
+  "showAgencyLogo": true,
+  "title": "1 X ROOM AVAILABLE IN SHARED ACCOMMODATION - 2 BEDROOM UNIT (50/50 BILL SHARE)",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0402138992",
+      "website": "http://www.newedgere.com.au",
+      "phoneNumber": "0402138992",
+      "powerProfile": false,
+      "jobTitle": "Business Owner / Licensee",
+      "name": "Schiona Swart",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d66b07007b16cb81db57dda53f1ecb231dfcac9446d1ff7e61536b456132511c/main.jpg"
+      },
+      "id": "2016458",
+      "email": "5971.69540@leaddrop.rexsoftware.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$320 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/733dcc640d6fcf73d28e014cb75a40c447fdf7d078142589e5ca7d5767ab56ff/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7ffb5bed959b257d9a7eb5092bb4ccb3320a10dcaea3597d0e27533fc3f00ab0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/32ff0d69da942ed03ba7fdba15290f2f678b53adafd3256ceabb1d9d89673025/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2b32ebbdbc3f43c3c3a2f877762645c54212ce1e46693f1824cb47d0a97d5177/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7ba1a88cee066fec61d3adb4ee384c3348ba93c28ea679e6b641128cb5146354/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bfa24180ba51a3542298a21bd21202c6ff8e9e06dddfb9a427c51b35d50cf555/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4f57589a70701c1d4f1f91c056636551cad57ec0f72b9ccc664f070561ebcd25/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1059f956c1f493c0d0ca44d4463e533dacabac42af1cb6177679b2feb3e843af/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/594796b610d23aa6ae1fe60cb535be8d2ab5758f81108534698eea6cddc1adff/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e04f3c51494c5f270b5351ac9c24646e06824893142ff926e64cd66505cedc8f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/17abf95dbb31cdf07174c3858ffe1aa2c55500b27748335ccd6b9aefcfa2756e/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "18/59 King George Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97737661,
+      "longitude": 115.8907807
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.newedgere.com.au",
+    "address": {
+      "streetAddress": "PO Box 266",
+      "postcode": "6122",
+      "suburb": "Byford",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6186 6448",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#258d5f"
+    },
+    "name": "New Edge Real Estate",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/51f6da4a74bebb5a5059650e954d59a054fbfabe5db4c6a979874e49e50826ad/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/51f6da4a74bebb5a5059650e954d59a054fbfabe5db4c6a979874e49e50826ad/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/51f6da4a74bebb5a5059650e954d59a054fbfabe5db4c6a979874e49e50826ad/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/024a01c5748dcb4095551b369c1b003eeb69db2b505f2d8128b800605836dc03/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/51f6da4a74bebb5a5059650e954d59a054fbfabe5db4c6a979874e49e50826ad/logo.gif",
+        "hero image": "/1536x800/024a01c5748dcb4095551b369c1b003eeb69db2b505f2d8128b800605836dc03/main.jpg",
+        "default": "/160x30/51f6da4a74bebb5a5059650e954d59a054fbfabe5db4c6a979874e49e50826ad/logo.gif",
+        "large": "/170x32/51f6da4a74bebb5a5059650e954d59a054fbfabe5db4c6a979874e49e50826ad/logo.gif"
+      }
+    },
+    "agencyId": "XRXEIT",
+    "email": "admin@newedgere.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5263710",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445082604",
+  "bond": {
+    "display": "$1,280",
+    "value": 1280
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/7cd8206a0057f61ae6ea44f85556707a699583951e606f2fae0ff0f47985b7d8/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "01 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

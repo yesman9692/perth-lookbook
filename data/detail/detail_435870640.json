@@ -1,0 +1,267 @@
+{
+  "prettyUrl": "property-house-wa-east+perth-435870640",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0861544700",
+    "phoneNumber": "0861544700",
+    "powerProfile": false,
+    "name": "Lewis Tippett",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/87e5514d73ebddfa81416500cda276a0d8e1cf83e30ad37f87d9eb154e7962a4/main.jpg"
+    },
+    "id": "3587868",
+    "email": "lewis.tippett@harcourts.com.au,ESCWD5OH@mail.snug.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "* 2 bedrooms (both with robes)<br/>* 2 bathrooms<br/>* large living room<br/>* open plan kitchen, family and dining<br/>* laundry + 3 toilets<br/><br/>Features:<br/><br/>* ducted reverse cycle air conditioning<br/>* remote garaging for 2 vehicles (tandem)<br/>* dishwasher<br/>* front courtyard<br/>* balcony off second bedroom<br/>* Large separate ground floor space with separate entry, perfect for an office !!<br/><br/>Located within walking distance to the Swan River, East Perth shopping and restaurants with an easy commute to Perth City. Enjoy this easy care property.",
+  "showAgencyLogo": true,
+  "title": "Lovely Townhouse",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0861544700",
+      "phoneNumber": "0861544700",
+      "powerProfile": false,
+      "name": "Lewis Tippett",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/87e5514d73ebddfa81416500cda276a0d8e1cf83e30ad37f87d9eb154e7962a4/main.jpg"
+      },
+      "id": "3587868",
+      "email": "lewis.tippett@harcourts.com.au,ESCWD5OH@mail.snug.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a0379b5be286f0ff0cb295059fbf2609c42b6cb90175a45cf310aa178061f9ae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7d77ca9e0eb9ca948230551e3c80d2bb24e17cfa66cbcc11fac359e39b60c29a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/52915d1c2794c4933319b7b2e4b9c2d04302246c3ecb1e5785f78949963c5271/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d4ad12cbcc646ba5a1229f25e7b1279670285194c1cd0727bbcca8b3eb7d486/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cc7c2626fdda81babf5709a38d0c3ad708a1b3e4bfdd13718599925037612d12/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/049af42ba92c7bd25469b0d2fd014c622578e10c2b0844c71a622d22a20d1312/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9e9ef943a63963f435cc4bdc59acd38ed89bba9ce70427b85be361442ca61a8a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/069f3115869358d41771cf2cdddd3d9049bd33f9548c3e1c5dce8b62dfc56daf/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/faa31a2bb7a0b1b2f9321833be95b08ca7398d31644c05b56070fb5a60905b3d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4ad7372a64d942432c35d068d489db0bea9f95283aa50d7c6e36d035b9cdc912/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2ad83d21bf70f972e60a3381926d27ff35315ca6c112cbfdaa627a1217145225/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61cac99bce8b63f9956e69bf86bf95b57bf0ccbcc1ff3671250786843412e6d4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/91991e2a6cee9ecbd93518fb7c50e94e69f45152f5b7f4dee429d8f2ea77ac96/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a116af4d01a10d53211114bee6dde5e5481e4f951de166b06402abfad236f883/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ef378489511b52378dc49319584d036c357ce8d69f297a45ca4e9d3ef08ae2a3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6c0b37c744100fa96cda00a2f9dff9e7b453cdd2f6db55d0d77fcd8aefdfbb1b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c06929fd7ad0d8d0ccaf5f7551fa38504b63d44313dc4bc76eb820dab249b8dc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8545220907ed4da2905c07c225d2b6b19f3721c2e2ac0d3dfdef212ef3f25a2c/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1/26 Kensington Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.94982,
+      "longitude": 115.87862
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "5/23 Bonner Drive",
+      "postcode": "6090",
+      "suburb": "Malaga",
+      "state": "WA"
+    },
+    "phoneNumber": "0861544700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#001f49"
+    },
+    "name": "Harcourts Initiative - MALAGA",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2fc08e7e017055bb532e6e55fda29780a9773994bfdf29847f1af9381609afcf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2fc08e7e017055bb532e6e55fda29780a9773994bfdf29847f1af9381609afcf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2fc08e7e017055bb532e6e55fda29780a9773994bfdf29847f1af9381609afcf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/5245f5bc056b6fc87e734150c15411dd679cc477200e0bbdd05fbb22c666845d/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2fc08e7e017055bb532e6e55fda29780a9773994bfdf29847f1af9381609afcf/logo.jpg",
+        "hero image": "/1536x800/5245f5bc056b6fc87e734150c15411dd679cc477200e0bbdd05fbb22c666845d/main.jpg",
+        "default": "/160x30/2fc08e7e017055bb532e6e55fda29780a9773994bfdf29847f1af9381609afcf/logo.jpg",
+        "large": "/170x32/2fc08e7e017055bb532e6e55fda29780a9773994bfdf29847f1af9381609afcf/logo.jpg"
+      }
+    },
+    "agencyId": "YUWGAT",
+    "email": "john.tran@harcourts.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2982129",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 2"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "435870640",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/e7d6467af3eccfad07480a11828287a0d83341935b314bcc9922f2523df1814c/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "30 Nov 2026",
+    "dateDisplay": "30 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 2",
+      "type": "bathrooms",
+      "value": 2
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

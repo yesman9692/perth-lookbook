@@ -1,0 +1,221 @@
+{
+  "prettyUrl": "property-villa-wa-south+perth-433641503",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9470 5556 ",
+    "website": "http://https://www.belleproperty.com/south-perth",
+    "phoneNumber": "08 9470 5556 ",
+    "powerProfile": false,
+    "jobTitle": "Tenant Matchmaker",
+    "name": "Betty Polini",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/e23252a658ecaaeb8ead59af0f17a60cca8b273a20358fe899a4eb8b90cc2c27/main.jpg"
+    },
+    "id": "1638326",
+    "email": "victoriapark.leasing@belleproperty.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "To arrange a viewing please follow these instructions...<br/>1. Click on the 'EMAIL AGENT' or BOOK AN INSPECTION TIME\" button<br/>2. Register to join an existing inspection/viewing time or propose your own time<br/>3. If no viewing times are currently available, your registration will enable us to contact you when a new time is arranged<br/>PLEASE NOTE: If you do not register, we cannot notify you of any time changes, cancellations or future inspections.<br/><br/>Two-bedroom, one-bathroom unfurnished villa in a quiet complex of 7. Ideal location with easy access to the river, cafes, restaurants, public transport, parks and the foreshore. <br/><br/>Features include:<br/>- Secure lockup single garage<br/>- Open plan lounge and dining area with ducted cooling and NBN connection. <br/>- Cute kitchen with jarrah benchtops and electric cooking.<br/>- Laundry with storage. <br/>- Two bedrooms, large enough for double beds and main bedroom having double built in robes and secondary bedroom having single built in robe. <br/>- One bathroom with separate shower & tub.<br/>- Separate toilet. <br/>- Delightful rear paved courtyard with patio and storeroom.<br/>- Easy care reticulated gardens (Strata maintains front gardens)<br/> <br/>",
+  "showAgencyLogo": true,
+  "title": "Lock and leave legend.",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9470 5556 ",
+      "website": "http://https://www.belleproperty.com/south-perth",
+      "phoneNumber": "08 9470 5556 ",
+      "powerProfile": false,
+      "jobTitle": "Tenant Matchmaker",
+      "name": "Betty Polini",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/e23252a658ecaaeb8ead59af0f17a60cca8b273a20358fe899a4eb8b90cc2c27/main.jpg"
+      },
+      "id": "1638326",
+      "email": "victoriapark.leasing@belleproperty.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "villa",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1aae2a3ff4cc5be0d4ed82f824a8ab424074f73d4b2421a801daa5266b3a8123/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/03cd4272b9c10621a719cd3b4d4f9e228db5991398906ed77b8d0691177a5bdb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0ccda4dfe333dd1ea2dcf2ac7ce5a1464997ed60c79c2c6fa7b5fc2f057a96f1/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2a3eeff04759c6f7310486828276de00d35b583adf94a9076564d55fa2b2174d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/514d7b5a3bdf8c1270d2398c13313b49a17ae35ce3fa99651adfe4ec3c9f2908/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cb96e2f5818b3bd38f9ae0ede288d86dd2f9765142fef272e7d1d977e722963b/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "5/11 King Edward Street",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97761968,
+      "longitude": 115.85802517
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://www.belleproperty.com/south-perth",
+    "address": {
+      "streetAddress": "890 Albany Highway",
+      "postcode": "6101",
+      "suburb": "East Victoria Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9470 5556 ",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#38614F"
+    },
+    "name": "Acton | Belle Property South Perth and Victoria Park",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/55e36a8deaba8ff15fb68af0f71109249971aba17aef0be61f8fe7bbfdfa1969/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/55e36a8deaba8ff15fb68af0f71109249971aba17aef0be61f8fe7bbfdfa1969/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/55e36a8deaba8ff15fb68af0f71109249971aba17aef0be61f8fe7bbfdfa1969/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/f4e42792266921165f916c8a2e73f5ce08228e7011efabbfac9d492960420e57/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/55e36a8deaba8ff15fb68af0f71109249971aba17aef0be61f8fe7bbfdfa1969/logo.jpg",
+        "hero image": "/1536x800/f4e42792266921165f916c8a2e73f5ce08228e7011efabbfac9d492960420e57/main.jpg",
+        "default": "/160x30/55e36a8deaba8ff15fb68af0f71109249971aba17aef0be61f8fe7bbfdfa1969/logo.jpg",
+        "large": "/170x32/55e36a8deaba8ff15fb68af0f71109249971aba17aef0be61f8fe7bbfdfa1969/logo.jpg"
+      }
+    },
+    "agencyId": "ZSRWWQ",
+    "email": "victoriapark@belleproperty.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R602783",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "433641503",
+  "bond": {
+    "display": "$2,200",
+    "value": 2200
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/769329df56af37e1b0cf9d4dc3c7f7cff01d0e2d82a385af8c71217d18e3c7d3/image.png"
+  },
+  "dateAvailable": {
+    "date": "15 Dec 2026",
+    "dateDisplay": "15 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

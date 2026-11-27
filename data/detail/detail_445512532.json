@@ -1,0 +1,235 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445512532",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0411227740",
+    "website": "http://www.timeconti.com.au",
+    "phoneNumber": "0411227740",
+    "powerProfile": false,
+    "name": "Paris Slack",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3905992",
+    "email": "rentals@timeconti.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Beautifully presented two bedroom one bathroom (semi ensuite) unfurnished apartment in secure modern building, in sought after location near Boans Warehouse.<br/><br/>Polished floors to lounge and kitchen, modern decor throughout, ample cupboard space and dishwasher to kitchen, reverse cycle split system air conditioning.<br/><br/>Spacious bedrooms with built in robes, large bathroom/ laundry with dryer included. Secure complex with undercover garage parking for one car and storeroom.<br/><br/>Close to Royal Street cafe strip and shops, GFF entrance and CBD, public transport within walking distance.<br/><br/>* ****************************** ****************************** ******************************<br/><br/>Important notice:<br/><br/>In order that we can provide you with personalised communication as to viewing times, cancellations and other notifications register your details through the “Book a Viewing” button above.<br/><br/>This will ensure that you will be notified if a viewing time has been changed or is cancelled. Thank you.<br/><br/>* ****************************** ****************************** ******************************",
+  "showAgencyLogo": false,
+  "title": "BEAUTIFULLY PRESENTED APARTMENT IN MODERN BUILDING",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0411227740",
+      "website": "http://www.timeconti.com.au",
+      "phoneNumber": "0411227740",
+      "powerProfile": false,
+      "name": "Paris Slack",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3905992",
+      "email": "rentals@timeconti.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$675 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1282e217657e56a25e74795fb4d8ffdb07e375a28fac9b15d2312ea08bed7116/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/45956682d7d973b0066c95567b4547de3fe02edd52bf6ad2a4a10981cfb44118/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/99710093795d25e160622361c4198fdaa97c1b153aa99cb1fefe9c07c2ab0a5b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5096a06a117e319c2288b3f9a6dfea6c9fdccaefcaf6c3ed96d49101474b4de7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4ae339e6cbc90ecc13d3fa5a80ecd2a10b8352350ce4ec212da014a85dd7ace/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e918197d3befbd8928dabd7683a8e3dfe875c2ec596e10acb8c77534259ebbaa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fd96163686304440fd6ecf116ef0aded3e921a8dfe80b069d97a929385a255ed/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ccd4294d4d65cd408a8d2e34549a0b9745b8f725260eb0efb3c9b1b6ac0b3d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9fb975db30910052e97204cbd064ab906a30abbde6a13a197f8086433e986d85/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "5/24 Saunders Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95163399,
+      "longitude": 115.87414122
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.timeconti.com.au",
+    "address": {
+      "streetAddress": "338 Albany Hwy",
+      "postcode": "6100",
+      "suburb": "Victoria Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9362 5333",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#882345"
+    },
+    "name": "Time Conti Sheffield - VICTORIA PARK",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/ed62e7d54ad7df7f384dcbc769a78a148336cbcde8b50f7a736ea2c5d6e0d294/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif",
+        "hero image": "/1536x800/ed62e7d54ad7df7f384dcbc769a78a148336cbcde8b50f7a736ea2c5d6e0d294/main.gif",
+        "default": "/160x30/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif",
+        "large": "/170x32/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+      }
+    },
+    "agencyId": "ZWQVTU",
+    "email": "cknight@timeconti.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6897997",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Secure Parking",
+        "Shed"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445512532",
+  "bond": {
+    "display": "$2,700",
+    "value": 2700
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/9a52eb6ddcc6372e355a6a53c6f400384281eb4e8f3a6cdadfc8939b4372e409/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "01 Dec 2026",
+    "dateDisplay": "01 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

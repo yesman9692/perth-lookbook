@@ -1,0 +1,272 @@
+{
+  "prettyUrl": "property-apartment-wa-mount+lawley-445550936",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0433998975",
+    "website": "http://www.blackburnepropertymanagement.com.au/",
+    "phoneNumber": "0433998975",
+    "powerProfile": false,
+    "jobTitle": "Leasing Executive",
+    "name": "Dana Cirulis",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/5225d0ea2cae56894938e89b3f291219fabc671fac675ddfa31bc7cfb8c56699/main.jpg"
+    },
+    "id": "3046315",
+    "email": "leasing-perth@blackburne.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This two-bedroom, one-bathroom apartment is conveniently located in the popular suburb of Mount Lawley, close to local cafes, restaurants, shops and public transport, with easy access to the Perth CBD.<br/><br/>The apartment offers a simple and practical layout, featuring an open-plan living and dining area with easy-care flooring and a functional kitchen with good storage and bench space. The kitchen includes 600mm appliances, an integrated rangehood and provision for a dishwasher or washing machine.<br/><br/>Both bedrooms are well-sized, with the main bedroom offering comfortable space and the second bedroom suitable as a guest room or home office. The bathroom includes a bath, shower, vanity and WC.<br/><br/>Conveniently positioned close to Mount Lawley's popular cafe and restaurant strip, local shopping and transport options, this apartment offers practical living in a great location.<br/><br/>Features<br/>- Split system air conditioning to the living area<br/>- One secure allocated car bay<br/>- Secure complex<br/><br/><br/>*Note: It is important that you select the 'Book Inspection Time' button and register your details to ensure you receive updates on any unforeseen changes or cancellations of viewing times. Alternatively if no 'Book Inspection Time' option is shown, please send through an enquiry with your details and you will be emailed the available inspection times<br/><br/>The images shown are for illustration purposes only and may not be an exact representation of the fixtures and fittings currently in the property.<br/><br/>Do you own a property and need a managing agent? We would love the opportunity to talk with you! Call our BDM Giselle on 0497 977 738 or email her at giselle.nash-smith@blackburne.com.au for further information or a complimentary appraisal.<br/><br/>Blackburne Property Management are the highest-rated property management company in Perth, delivering exceptional Perth Property Management Services across Perth and metropolitan areas.",
+  "showAgencyLogo": true,
+  "title": "Prime Beaufort Street Location",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0433998975",
+      "website": "http://www.blackburnepropertymanagement.com.au/",
+      "phoneNumber": "0433998975",
+      "powerProfile": false,
+      "jobTitle": "Leasing Executive",
+      "name": "Dana Cirulis",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/5225d0ea2cae56894938e89b3f291219fabc671fac675ddfa31bc7cfb8c56699/main.jpg"
+      },
+      "id": "3046315",
+      "email": "leasing-perth@blackburne.com.au"
+    },
+    {
+      "mobilePhoneNumber": "0497977738",
+      "website": "http://www.blackburnepropertymanagement.com.au/",
+      "phoneNumber": "0497977738",
+      "powerProfile": false,
+      "jobTitle": "Business Development Manager",
+      "name": "Giselle Nash-Smith",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/0379988863154400c417db9284b101864b4c1e0f9121d2c052f347bc49646fbc/main.jpg"
+      },
+      "id": "3568868",
+      "email": "giselle.nash-smith@blackburne.com.au,380.62102@leaddrop.rexsoftware.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$660 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a75f7c192d6a578637393ef174263ae7fa002ff654f5d19cbacedc795cf76b26/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6f75a0bb41d51dfeb86cc62dffbcda7fc2dd0638e5d27d68f940fc7a547ecac3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4c0a794f5f3fc9d7704ea931d2803e7f3f67062d6bda0b262d805b605add39f2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9763db536d7f1c83312f18f80cff0bbb0ab125fe09ab241faafe1972397dc3bb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/92401f6880053c56013ebc25eba121a5897bb5929b151d0884b6c03269ecc262/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/676f5db2f84ad770e48e9b64f5332a01a72df45808611a3f4c656927b5b43a4c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/201dd44705d114f014901beaceaed6cec2c3fbf19ae0b87bcda33264a5bd3662/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/95b5d5c78e3d09ffdf48e3aa6171039ff1391943364c08aa6e1e3f59341d91da/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f485a7fa8aeb225a9c472ffb25046304e8ca08df12ea388aab4c39bb42498715/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/068c8502fcac5fcb94f1ecdeb16be6ad840556f2d5695f784200c1145fed6588/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/338707cf0afad0f0cf8e05588bafc5abdf6dd5dd4d05876ce8a5530c497b79b9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5d5b6b53e9e2f61aadb5db07f03b520ba66429da647e875675f23c1bf43c7f69/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ea0b5ad4230b0290e57d3fd4f93ac65d20bcc05cbfc439944ea3dcd3b213f857/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5371647b3a9bc3911be87eb974ce30fd42527685ef972211a197a883553b40d6/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/746 Beaufort Street",
+    "locality": "Mount Lawley",
+    "postcode": "6050",
+    "suburb": "Mount Lawley",
+    "postCode": "6050",
+    "location": {
+      "latitude": -31.92861841,
+      "longitude": 115.87789102
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.blackburnepropertymanagement.com.au/",
+    "address": {
+      "streetAddress": "Level 1, 10 Rokeby Road",
+      "postcode": "6008",
+      "suburb": "Subiaco",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9429 5777",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#222222"
+    },
+    "name": "Blackburne   - Subiaco",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/5762e3680ef36631db83ba5f8b88983c5a01b967533b84e05ad4ce94a7e07e07/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/5762e3680ef36631db83ba5f8b88983c5a01b967533b84e05ad4ce94a7e07e07/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/5762e3680ef36631db83ba5f8b88983c5a01b967533b84e05ad4ce94a7e07e07/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/d1587a37c4a56bb9fea29b341bc165c2db75e518f962fba9ee33a445b9e235bc/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/5762e3680ef36631db83ba5f8b88983c5a01b967533b84e05ad4ce94a7e07e07/logo.jpg",
+        "hero image": "/1536x800/d1587a37c4a56bb9fea29b341bc165c2db75e518f962fba9ee33a445b9e235bc/main.jpg",
+        "default": "/160x30/5762e3680ef36631db83ba5f8b88983c5a01b967533b84e05ad4ce94a7e07e07/logo.jpg",
+        "large": "/170x32/5762e3680ef36631db83ba5f8b88983c5a01b967533b84e05ad4ce94a7e07e07/logo.jpg"
+      }
+    },
+    "agencyId": "BLJWES",
+    "email": "pm@blackburne.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5351999",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Floorboards"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445550936",
+  "bond": {
+    "display": "$2,640",
+    "value": 2640
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/74b75cc5aee25170cc104e68fff1f4ee4f0378230bcacc1ef0ac6f75ba613b87/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "27 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

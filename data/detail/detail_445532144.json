@@ -1,0 +1,316 @@
+{
+  "prettyUrl": "property-apartment-wa-subiaco-445532144",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0497639515",
+    "website": "http://www.airey.com.au",
+    "phoneNumber": "0497639515",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Nikki De Gaye",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/f5fbb7317eed216346dd896fabf42d3a1cd05e0e2bc4eb55870526ef3e8c582a/main.jpg"
+    },
+    "id": "3484392",
+    "email": "assistant@airey.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Perfectly located 2-bedroom FURNISHED apartment. <br/><br/>This modern apartment is set in a quiet cul-de-sac in beautiful leafy Rupert Street. Walking distance to shops, theatre, bars, restaurants and transport.<br/><br/>Property features:<br/>FURNISHED PROPERTY and partly equipped<br/>Two spacious bedrooms - QS bed and Single bed <br/>Built-in robes to master bedroom<br/>Ceiling fans and Air conditioner <br/>Modern renovated bathroom<br/>Contemporary kitchen with quality finishes<br/>Separate private laundry for exclusive use of tenant<br/>Polished timber floors to the bedrooms<br/>Positioned on the second level corner apartment on a quiet street <br/>Easy parking!<br/><br/>Perfect for students, young professionals, or anyone looking to enjoy the Subiaco lifestyle.<br/><br/>WOULD YOU LIKE TO VIEW THIS PROPERTY? Book Inspection NOW<br/>Please register for inspection details and more information.<br/>Simply go to our website www.airey.com.au and click on the Book Inspection button for the property. Enter your details and register!<br/>By registering, you will receive an instant response and can select an inspection time that suits YOU. If no times are currently available you will be INSTANTLY informed when they do become available and you will also receive INSTANT notification if there are any changes or updates to the inspection. If there are no registrations, then that inspection time may not proceed.<br/><br/>Disclaimer: <br/>The details shown are for information only and may contain errors or omissions. Please check all details and measurements and do not rely solely on the information contained herein.",
+  "showAgencyLogo": true,
+  "title": "Easy Living in Vibrant Subiaco - 2 x 1 FURNISHED APARTMENT",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0497639515",
+      "website": "http://www.airey.com.au",
+      "phoneNumber": "0497639515",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Nikki De Gaye",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/f5fbb7317eed216346dd896fabf42d3a1cd05e0e2bc4eb55870526ef3e8c582a/main.jpg"
+      },
+      "id": "3484392",
+      "email": "assistant@airey.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/536c970fc50a1cbc268b4447521820587d09055ad1679384d9099961bb0f7101/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/99479698e2e4ecef86b2309be63181918e0ab6283845f9973876445313d6b277/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c316ae33083443752d67b07a04ded7dd0a8b48cd5183024c0de2356a74c51323/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7df7b8c5f896ce3c1b90db00c62113318e2a15b769aac26bbb15c1be02da1e2a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d3f0f5d7d789cb93f6833b7ae01dd1e6a313999c2379430e70d02b2a04351896/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/022de7a5433c095e3942955f23c75b9e5d71309e286f69111934171a4f86da91/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8d275e4415510335fcb83140c4d3b67dee1ef9c49f6795c7d531f15dbb5b5e45/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5f72c1a06bc027b6598847c99830ff81d55e1330007d75dde79cc81d7a0d1313/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ae52cb6663ffff54dd8fe89b6b54815f3b881b1465c218ee32605fd6a2bfe32f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d4e5bb61672514e8a90b7bbadff896e6b3d1264f8666ee6f6025bd5eca127445/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8a544db2e9efb6ae995567b8a7b53d213fd6dc01708728fe9af6a89c6b0c8486/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ac51ff916ea53d02e59d471b1987bc2a64cfe0398cff62b086b195a7bd2f6b67/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/27d5e89a832aefdbdb5cdcc7caaace88b8c99fb54c38907ed11f7983293da449/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/63ee88a0de08c68f9b3b71a2d6ada5aaf6c6b01a2f904582f5c3373e9a48401e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bd05f0a00f6b39502c1b4482012ffb582f518cd9498417f1827feb9ca98c4c5d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/263d8fc73ae651e6f5d39310924a926f6d6ce9732628cd0054086ba92408751b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/42fc75c2be9bc1398e5786afe67e12c52209cb68d71e9096953e0f7df625302c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/08b526a31aee30114f66728a968e1e631f160e96500eb1d89a358d17275e284f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9392a0f4748630c497d4ded637e2e238334aed2eb9ec80b5260f3e580d692ca3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/14206456319fddaa9e285531ad674f5319b7bace75d412c628804274e7dd44ba/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/705cf5d262b9ca1052aa8bd26f82a9ad85ff7e584aceda08e8ee2b52ad20c2e3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b9ecfdc68be4c14ba38f818a5374caa2b423b6b9424e33da8978a3b024dd1ed/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b2e51eed4df7ee2db85bdd1eb933b9066c41ac1762108067a2fae269f2791a15/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d42967eec6bc2e1b6c6a5abf9cc064a6b25bf65c6ee5630a968068354e2ec911/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "8/10 Rupert Street",
+    "locality": "Subiaco",
+    "postcode": "6008",
+    "suburb": "Subiaco",
+    "postCode": "6008",
+    "location": {
+      "latitude": -31.95105866,
+      "longitude": 115.82539197
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.airey.com.au",
+    "address": {
+      "streetAddress": "1/355 Stirling Highway",
+      "postcode": "6010",
+      "suburb": "Claremont",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9384 0077",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#172f38"
+    },
+    "name": "Airey Real Estate - CLAREMONT",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ab77622c6b112ed28427a358ebefcb097cf645ac1fd86e69fa2975be5ca3024d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ab77622c6b112ed28427a358ebefcb097cf645ac1fd86e69fa2975be5ca3024d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ab77622c6b112ed28427a358ebefcb097cf645ac1fd86e69fa2975be5ca3024d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/1ac875eb999862ba3b02a8985193372e96cf7345091aea9670cceaaca2e8b32a/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ab77622c6b112ed28427a358ebefcb097cf645ac1fd86e69fa2975be5ca3024d/logo.jpg",
+        "hero image": "/1536x800/1ac875eb999862ba3b02a8985193372e96cf7345091aea9670cceaaca2e8b32a/main.jpg",
+        "default": "/160x30/ab77622c6b112ed28427a358ebefcb097cf645ac1fd86e69fa2975be5ca3024d/logo.jpg",
+        "large": "/170x32/ab77622c6b112ed28427a358ebefcb097cf645ac1fd86e69fa2975be5ca3024d/logo.jpg"
+      }
+    },
+    "agencyId": "ELDCLB",
+    "email": "sales@airey.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5350056",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Floorboards",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445532144",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/0b01356978d02634cc7b5afe9c6c7de17cba63783b94f11f11d100afc5540715/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "09 Dec 2026",
+    "dateDisplay": "09 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

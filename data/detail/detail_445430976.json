@@ -1,0 +1,248 @@
+{
+  "prettyUrl": "property-apartment-wa-mount+lawley-445430976",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9380 9655",
+    "website": "http://www.lpwa.com.au/",
+    "phoneNumber": "08 9380 9655",
+    "powerProfile": false,
+    "jobTitle": "Property Management Team",
+    "name": "LPWA Property Management Team",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/08ed2ed3dd3f114fb5d5458158dc8eb8696351bfc924a674a40f7702b12d9f60/main.jpg"
+    },
+    "id": "1310957",
+    "email": "pm3@lpwa.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This low-maintenance, two bedroom apartment is conveniently located just meters from Beaufort Street, for those wanting to take advantage of an array of cafés, restaurants and other attractions such is surrounding parks. <br/><br/>This freshly painted property offers ducted reverse cycle air conditioning throughout, an electric cooktop, skylights in the bathroom and toilet, built in robes within both bedrooms, timber floorboards to living room, great storage capabilities plus a private balcony.<br/><br/>This property also includes one undercover car bay. <br/><br/>Please send through your enquiry today to arrange a viewing of this two bedroom apartment.",
+  "showAgencyLogo": true,
+  "title": "MOUNT LAWLEY LIFESTYLE!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9380 9655",
+      "website": "http://www.lpwa.com.au/",
+      "phoneNumber": "08 9380 9655",
+      "powerProfile": false,
+      "jobTitle": "Property Management Team",
+      "name": "LPWA Property Management Team",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/08ed2ed3dd3f114fb5d5458158dc8eb8696351bfc924a674a40f7702b12d9f60/main.jpg"
+      },
+      "id": "1310957",
+      "email": "pm3@lpwa.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e65a333015ffb4a4bd7cbc516bae39c8f1ee204801d4b6134fec0084d3bad749/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/094cf15367388e592c87c8c29722b7d86ed0e18ce1680cb4e4d84f6e4df6374e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e923d1f7f2656739e3b907fa346e601913511ccd2b2a0c75adea8789ed4eeecb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/effe81de64086b15e813fd90e9b2ca2ac2e753bc59cf2c8daf1c1e62395a0f30/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d2e6826ebf2a43d09c53d0b1f4cbdef04aa6705388530ca9504073f19fdd7bde/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a830a35fef92815e691e0b0af0d6e3bb4836dc3bd7e86f297a8e6ed94c2995ef/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/056c1cf79c39e79e24202f3a7dd007e00501807d52dff33f9ae4ca1e926a5aee/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/acf17c0915eef08844116674ecc08ab9b18859e06d85ea78b1056a7b576aa67f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4516d355af1477a58ef944355f2180be70544b881f481710d75fd2e31bc31713/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/396ee76752a7c9f046521e13e46b69124ea39da9187fbbdb66ee7be3694043bd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7732fec35ea6b897b15202964865f2be6c82b29ca448da7b6ae490693ca9ec1b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/811779439b1b664ecaf8533f09b4483f629db28e84052133e8c07a6a94c11e5b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c152d0e1ea55942571c0581ce3362f3ddcd067f89c35b5b66b4249f6fa4fce96/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/48 Queens Cres",
+    "locality": "Mount Lawley",
+    "postcode": "6050",
+    "suburb": "Mount Lawley",
+    "postCode": "6050",
+    "location": {
+      "latitude": -31.931181,
+      "longitude": 115.87304576
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.lpwa.com.au/",
+    "address": {
+      "streetAddress": "Suite 12/5 Hasler Road",
+      "postcode": "6017",
+      "suburb": "Osborne Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9380 9655",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#000000"
+    },
+    "name": "Leasing Property WA Pty Ltd",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2853c2a97ee7faaa958b4e5dd2fd6ecfc250bc11fec13927650dfd28542e274c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2853c2a97ee7faaa958b4e5dd2fd6ecfc250bc11fec13927650dfd28542e274c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2853c2a97ee7faaa958b4e5dd2fd6ecfc250bc11fec13927650dfd28542e274c/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2853c2a97ee7faaa958b4e5dd2fd6ecfc250bc11fec13927650dfd28542e274c/logo.jpg",
+        "default": "/160x30/2853c2a97ee7faaa958b4e5dd2fd6ecfc250bc11fec13927650dfd28542e274c/logo.jpg",
+        "large": "/170x32/2853c2a97ee7faaa958b4e5dd2fd6ecfc250bc11fec13927650dfd28542e274c/logo.jpg"
+      }
+    },
+    "agencyId": "LEISUB",
+    "email": "pm@lpwa.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b4e801595bf04a56ab9ad29c41ec2a8d",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Floorboards",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445430976",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/989147ed9052a8cd4835b2684ad7357feed53b16ef080534c716b0c5e90ce8ed/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "30 Nov 2026",
+    "dateDisplay": "30 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

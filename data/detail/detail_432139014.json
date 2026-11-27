@@ -1,0 +1,275 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-432139014",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6118 2766",
+    "website": "http://https://www.platinumpropertyco.com/",
+    "phoneNumber": "08 6118 2766",
+    "powerProfile": false,
+    "jobTitle": "Leasing Agent",
+    "name": "Leasing Agent",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/57c5eaba65898cad1d5f27f7d93f5dd8c4969a9aa672e63d23293bdbd30678db/main.jpg"
+    },
+    "id": "3942996",
+    "email": "leasing@platinumpropertyco.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This semi-furnished 2 bedroom, 1 bathroom apartment delivers the ultimate inner-city lifestyle with everything at your fingertips. With a café at your doorstep, a supermarket across the road, public transport right outside, and an endless choice of dining and entertainment within walking distance, this is the perfect lock-and-leave home for professionals, couples, or tertiary students.<br/><br/>LEASE:<br/>* $650 per week<br/>* 12 Month lease to commence <br/>* Partly furnished as per photos <br/><br/>KEY FEATURES:  <br/>* King-sized master bedroom with a walk-in robe<br/>* Queen-sized second bedroom with built-in robe<br/>* Semi-ensuite bathroom for added convenience<br/>* Light-filled open-plan living, dining and kitchen area<br/>* Generous balcony with city views, perfect for a morning coffee or evening unwind<br/>* Security at all entry points for peace of mind<br/>* Secure basement parking bay<br/>* Swimming pool, spa, sauna and gym<br/>* Communal outdoor entertaining area<br/>* NBN FTTB modem provided, ready for you to connect your internet<br/><br/>AREA HIGHLIGHTS: <br/>* Café at your door and supermarket across the road<br/>* Bus stop right outside for easy commuting<br/>* Walk to dining, nightlife, and everyday services<br/>* Ideal for students and professionals with quick access to the city and major hubs<br/><br/>To be updated when an inspection time is available, please request one through realestate.com. <br/><br/>If you would like to apply and have the chance to secure this rental, press the apply link on the realestate.com advert. You are welcome to apply before viewing. <br/><br/>Own your own investment property? If you are looking for property management services, we would love to hear from you. Contact Caleb Felton on 0484 127 255 or pm1@platinumpropertyco.com for a no-obligation and confidential conversation.<br/>",
+  "showAgencyLogo": true,
+  "title": "Inner-City Lifestyle Living | Pool, Gym & Secure Parking",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6118 2766",
+      "website": "http://https://www.platinumpropertyco.com/",
+      "phoneNumber": "08 6118 2766",
+      "powerProfile": false,
+      "jobTitle": "Leasing Agent",
+      "name": "Leasing Agent",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/57c5eaba65898cad1d5f27f7d93f5dd8c4969a9aa672e63d23293bdbd30678db/main.jpg"
+      },
+      "id": "3942996",
+      "email": "leasing@platinumpropertyco.com"
+    },
+    {
+      "mobilePhoneNumber": "08 6118 2766",
+      "website": "http://https://www.platinumpropertyco.com/",
+      "phoneNumber": "08 6118 2766",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Caleb Felton",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3b4ce08a2cb59cf93adf45b971ec0d27330817fbe971eafa43df96ac639fbbe6/main.jpg"
+      },
+      "id": "2889710",
+      "email": "pm1@platinumpropertyco.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/149153b91f077a3bccc501afaf89a9201d3b22af7718a7a050e2ea6492636247/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8060709bb1d1a4cdeb740095e0a2e9b856c28609005b1248e113fe7df9b0ff77/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cb7f785c0bb00f864111225b52af847e17ffa4616765f8e91f5502f7da0a9fd6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a794bb8fecece55674859c6c4099c30f40a2f5e157273ea5e300726d73a54d26/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe5df585a08b806445080726c288a8c805c7b50b4fae02378b9b2ed081260861/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cf67d7a8a086424e9bd13ba6a9d73313b26f6432f55b880af262a51f3f7d4e54/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ce3893c5e2dfff6b2b29952bdbbf986239a6e31f535118e38cdb52f6ef355f27/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e39accf78f6bf7a573f84db76d6c596a79a9820b58709a30c477d8ca5a3a0147/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/54718e309239fe4f668328bbb95dd0c6031c40fbedbd0062501b812eb41d4edb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0c0a508656c716ab4571be8634ea0c0d6eed1713e4980fe535ba762a940fa6a4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/9891324aaf10fca6a710c6e832e1778fa8e39b086e32dc77c6a947c60bcab972/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "43/273 Hay St",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95830704,
+      "longitude": 115.87026438
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://www.platinumpropertyco.com/",
+    "address": {
+      "streetAddress": "1/18 Kearns Crescent",
+      "postcode": "6153",
+      "suburb": "Ardross",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6118 2766",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#fffffe"
+    },
+    "name": "Platinum Property Co",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/9a1c1f94dc9b03d9e85d2f9d470cfcf61c8a8f3d7a1550c8ff9370428908a18c/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg",
+        "hero image": "/1536x800/9a1c1f94dc9b03d9e85d2f9d470cfcf61c8a8f3d7a1550c8ff9370428908a18c/main.jpg",
+        "default": "/160x30/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg",
+        "large": "/170x32/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+      }
+    },
+    "agencyId": "HZAMDK",
+    "email": "ella@platinumpropertyco.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6e04cdc4-e56b-4e26-84b1-ead498d7ce55",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Garage: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Broadband Internet Available",
+        "Built-in Wardrobes",
+        "Gym",
+        "Indoor Spa",
+        "Intercom"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "432139014",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/113132ec9907a9faa2d70f91c6225d022f1160357a056d151c5bd09feb70511e/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "04 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "4:45 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-11-28T16:45:00",
+      "endTime": "2026-11-28T17:00:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

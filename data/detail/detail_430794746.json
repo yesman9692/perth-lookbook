@@ -1,0 +1,308 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-430794746",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0437513744",
+    "website": "http://www.peakpropertyinvestments.com.au",
+    "phoneNumber": "0437513744",
+    "powerProfile": false,
+    "jobTitle": "Licensee",
+    "name": "Elise Walters",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/0d724c566e973ba0e8d85f791d512a60f15958745f5b6eb43b6e4bd5238f1d35/main.jpg"
+    },
+    "id": "1217619",
+    "email": "elise@peakpropertyinvestments.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Be quick to secure this UNFURNISHED well presented spacious two bedroom, one bathroom ground floor apartment in a great complex on the river.<br/><br/>At 77sqm this is larger than your average 2x1 in the area. Having been freshly painted, this fresh and clean property features:<br/><br/>- Open plan lounge and dining<br/>- Reverse cycle aircon to lounge and master bedroom<br/>- Spacious modern kitchen with dishwasher, new cupboard doors and plenty of storage<br/>- Security screens and doors throughout<br/>- Walk in robe to master bedroom<br/>- Large combined bathroom and laundry<br/>- Close to Tranby on Swan, Bath Street reverse & bus 42 on Peninsula Road, this is a great lock & leave apartment<br/><br/>Located on the ground floor with an easy care garden and alfresco area to entertain during the summer months, the beautiful Swan River is literally metres away from the front door. Just bring a BBQ and an outdoor setting. This apartment has its own private access from the allocated undercover car bay.<br/><br/>Located in the first block of the Tranby on Swan complex and being the first in the complex (located left of the entry), this unit and the immediate neighbours sits away from the rest of the complex.<br/><br/>For a viewing please call Elise Walters on 0437 513 744 or email elise@peakpropertyinvestments.com.au",
+  "showAgencyLogo": true,
+  "title": "River front spacious air conditioned ground floor apartment.",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0437513744",
+      "website": "http://www.peakpropertyinvestments.com.au",
+      "phoneNumber": "0437513744",
+      "powerProfile": false,
+      "jobTitle": "Licensee",
+      "name": "Elise Walters",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/0d724c566e973ba0e8d85f791d512a60f15958745f5b6eb43b6e4bd5238f1d35/main.jpg"
+      },
+      "id": "1217619",
+      "email": "elise@peakpropertyinvestments.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eab637128cff82f46bb1f7e6941ea1baa31f1247640c76eba7de4df222f36b48/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a9e623c4f451c4ef47f7186f5e2b46ab9ec6ebebb7ab843f15decf5675e1f710/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/edc8852c7afd3555b47f11d81dc2211e7837db75da14805ebd2bdb9ea4d9c28b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a0a064bcbed3d00a6b9bed6ae4b044492524676c0ff30d87f91025520a016b2a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e65b62d2599b4e23ec7876467a4e87c73cde655fa4b0a81006cf2f2f8c6493a4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/022f324219b7ed8e4f55796dc70ae7bd78ab6037a519cf49ec743f310cafbd68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/28f064113a9f3b63fde37e05807bfb034cba2199e01319cc30f3bee72245b6d7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6ad4543b0a6c177c7549318af8739bfe8a0e668d1a8312cc9222ece85448355d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ce020a5e22e11aca97f83958e6680393523a1b73bb1400e8043677be07e6e20b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/33b386f7ef685d58ce68558b1a0298b99d4bec6e40802d74f059a4778c6046af/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cf6393cfce9d2c345dfe60a9e29410a31a9bcc7f5d1f1b50159ff01133de6eaa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fb443a0499e0e463b909671353d22b48e157bf73f1327e641216a8b285f030a1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6461e1cd4fe33aeead384678e27af4e5b43ddd75c9b651248a5c1e903396f44/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fafe3a7f6395d6f3d632edf9cb9d38e90b4f108798a646d7b7e2997df0d0ffab/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2d3a838deaba80aecbb33a7ec98adf1995078d249afde8717195941da4b691bc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9c5db5c4381c1ffd7374c3415d92d23d5d340aca8408d70d3174aefdffaf66a3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a189d924103031f278ce7e42ad64bbe499d5e6678f22d123f41fcbf0d7d10325/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6dba3dd607c923a19563ad6eb7c9670372bffd3264f8cb47a049f4354a369a67/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c80a1e0eaa83dab76e935d0fa91dfcc01dba3e78535f78868151276217f863e9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5b4fde2ae2174447a6b88c68b99e38580e24be14df2a21f32f77e85d0ae013d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f91972b1a4189552ee2377a7f900ee6067771d9fc2e9a57bcfb3be6d50747c52/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8884c6bf9a6639ce030738e3fee602bdcccf76681ffe90f90f6a74eb31261e97/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1/12 Wall Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.94123126,
+      "longitude": 115.9074318
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.peakpropertyinvestments.com.au",
+    "address": {
+      "streetAddress": "7/47 Monash Avenue",
+      "postcode": "6152",
+      "suburb": "Como",
+      "state": "WA"
+    },
+    "phoneNumber": "0437 513 744",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#080075"
+    },
+    "name": "Peak Property Investments - BAYSWATER",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c99c9f2b5588ae25ad35412948a25a88dfbf6aaa269ea1befa467454b469886f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c99c9f2b5588ae25ad35412948a25a88dfbf6aaa269ea1befa467454b469886f/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c99c9f2b5588ae25ad35412948a25a88dfbf6aaa269ea1befa467454b469886f/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c99c9f2b5588ae25ad35412948a25a88dfbf6aaa269ea1befa467454b469886f/logo.jpg",
+        "default": "/160x30/c99c9f2b5588ae25ad35412948a25a88dfbf6aaa269ea1befa467454b469886f/logo.jpg",
+        "large": "/170x32/c99c9f2b5588ae25ad35412948a25a88dfbf6aaa269ea1befa467454b469886f/logo.jpg"
+      }
+    },
+    "agencyId": "CTQELQ",
+    "email": "elise@peakpropertyinvestments.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "78d6f104-7d56-46cc-9ab3-ce2ef53bda63",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard",
+        "Outdoor Entertaining Area"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Living Areas: 1",
+        "Reverse-cycle Air Conditioning",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "430794746",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/81a01bd5740cde9088d4344bbc0d5f760156f7568dcda8bee6671d6c5ebb23f0/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "04 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Mon 30 Nov",
+      "startTimeDisplay": "5:15 PM",
+      "endTimeDisplay": "5:30 PM",
+      "startTime": "2026-11-30T17:15:00",
+      "endTime": "2026-11-30T17:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "prettyUrl": "property-house-wa-como-438662604",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9474 2200",
+    "website": "http://www.lally.com.au",
+    "phoneNumber": "08 9474 2200",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Ceri Byrne",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d9a359a5125495addf52079e9cd544ce7180d7f3c9c85e757212aeeb15adb75e/main.jpg"
+    },
+    "id": "1808414",
+    "email": "ceri@ianhutch.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "An attractive villa in a quiet small complex location, freshly painted throughout, open plan living with reverse cycle split system air conditioning. Good sized kitchen with gas stovetop, oven, granite benchtop and cupboard space. Two good sized bedrooms, each with built in robes, upgraded bathroom with shower and separate toilet. Parking for 2 cars (tandem), front courtyard, rear courtyard and storeroom<br/><br/>A short stroll to (Johnny's fish Shop) or a brief drive away from the vibrant Preston Street shopping precinct, where you will find everything you require including; The Karalee Hotel, cafes, speciality shops and IGA. The location ensures easy access by public transport or car whether you're commuting to the CBD or studying at Curtin University, UWA, Murdoch University, or a FiFO worker with easy access to Perth Airport and easy access to freeways south and north.<br/><br/>Do not miss out please email ceri@ianhutch.com.au or call Ceri on 9474 2200<br/>**Register to view NOW**<br/>**To ensure your inspection of this property, you must register. If you do not register, the inspection may not be confirmed. By registering you will be automatically advised of any changes, updates or future inspections.**<br/><br/>**Please follow the steps below:**<br/>Step 1: Click 'Book Inspection'<br/>Step 2: Fill in your details<br/>Step 3: Click 'Register Details'<br/>Step 4: Receive immediate confirmation Email/SMS<br/>",
+  "showAgencyLogo": true,
+  "title": "2 BEDROOM 1 BATHROOM 2 CAR TANDEM PARKING",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9474 2200",
+      "website": "http://www.lally.com.au",
+      "phoneNumber": "08 9474 2200",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Ceri Byrne",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d9a359a5125495addf52079e9cd544ce7180d7f3c9c85e757212aeeb15adb75e/main.jpg"
+      },
+      "id": "1808414",
+      "email": "ceri@ianhutch.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$690 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/39caac43eef996c7bac88f950d281d69c6207456159f8ca3a74632792c445374/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/517248142925e5399fdbbae0f123260d6ed3344110d8ba8127ef1757bcb6d536/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d98ba9ffc4cf268cca113ad2d48daadca537dae2f556e8252076072fbd5c8981/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ae336bd7a59ebf4af4af492d843711bc0ae6d1b6d62cc01f03354d75e93a2242/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/91debc312bffea1bb8c09c5f1381791a788180aa562faa6b0b302f523b0bc50f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e5bb6789d5994850448020c4cbbae0c7efcd2194bb6567c6f37a99542208213a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8a276360cadd1c081778531b7e3d5bcfe5988ab0ea366d5e65b5f8edf7a4f580/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e47af11bc41c79160fdd3e1aa03797967029af0c9da99d49657bc8b14128c9be/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5cf324364242b4154b18db7fc49ddad87d5259c51244effba3ca6ed9f941614b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5aa056fc92c0072a249232a07354041af20afa26cf966fc10d4bdb7e7b064197/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f6254eb873d7436177c039c34d87e80eaf8f0f5c672de44c81385d84e25c1bcc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/68c29008cd63941e3ceac5befa7d935fdc672aabaf54793d5c0b41c1b9d1e31b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d3d288f768b7b54e08507882702e0e13a78121cacc73215e27e78f7e4ee06229/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/65ceec13367015c63579403ab9c56c103befb45da78bef6b973bd7dc94c8f433/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a0f7a4e20d42a233e412f004a0ef325d952d980e1728d7bc17de9bbca9053f33/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b0c72f81c5a9ae9eb742a74055285d589013054bd052278906c8dac8fcd23ac6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f1283f9ed5bbbdcb751d972ffe050b8cb963ca0189723f39eb27a688c04bc972/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/aa90eccb9ad4c04d02436c959adc7b11a6917330cd4062abb65b2abaf50968af/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4b0f8e4e99d68a885290c60d65ef37d164d651ec28b75ca4b9766529a5af330/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2d31680b1541b3e1849902e7d4661583201e01f541e2d487c37765c887de7c7c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8061549e080a5cda5a4fb36598803e6ea71e13b4ac20cfadef137691050ab869/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1/13 BRITTIAN STREET",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -31.99767,
+      "longitude": 115.86687
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.lally.com.au",
+    "address": {
+      "streetAddress": "South Shore Centre 2, 3 & 4, 85 South Perth Esplanade (Enter off Mends St)",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9474 2200",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#cf4520"
+    },
+    "name": "Lally Real Estate",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/4e98e07ccc5d0953c8d3dab5321577ac6a7642295382080621bc5e82017d4ded/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg",
+        "hero image": "/1536x800/4e98e07ccc5d0953c8d3dab5321577ac6a7642295382080621bc5e82017d4ded/main.jpg",
+        "default": "/160x30/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg",
+        "large": "/170x32/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+      }
+    },
+    "agencyId": "IARSOU",
+    "email": "sales@ianhutch.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3390042",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 2"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "438662604",
+  "bond": {
+    "display": "$2,760",
+    "value": 2760
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/f5e6bc91bba1bb51deb6fd1704266d0f8a957ea19126cc2ee26c674f9ffa2491/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "18 Dec 2026",
+    "dateDisplay": "18 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

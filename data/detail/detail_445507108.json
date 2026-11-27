@@ -1,0 +1,231 @@
+{
+  "prettyUrl": "property-apartment-wa-subiaco-445507108",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0416884276",
+    "website": "http://https:hohmproperty.com.au",
+    "phoneNumber": "0416884276",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Katherine Windebank",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/8089abb53cf2365d4ab57b2b4f4fe91b55b6b1d39a5096d7b4d4600edbd8528f/main.jpg"
+    },
+    "id": "4074388",
+    "email": "leasing@hohmproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Welcome to your new home! Situated on one of Subiaco's iconic leafy streets, this two bedroom apartment has refurbished, giving it fresh low maintenance feel.<br/><br/>Enter through to the open plan living, with a large kitchen offering ample storage space, natural light, and a dishwasher. Next, you'll find the Bathroom/Laundry which offers oodles of storage, a large mirror and a spacious shower recess. Both bedrooms come with built in robes and offer plenty of natural light. And, you'll be spoilt with the leafy view from your Master Bedroom, where you can enjoy a cup of tea on your very own private balcony.<br/><br/>Nestled in a small complex of only 5 units, with the famous Rokeby Road café precinct on your doorstep, you are only minutes away from Kings Park, Daglish Train Station and UWA. Enjoy lounging in the communal alfresco area to the rear of the complex and live the ultimate Subiaco lifestyle!<br/><br/>Features you will love:<br/>- Two bedrooms<br/>- One bathroom<br/>- Ducted reverse cycle Air Conditioning<br/>- Large Kitchen with dishwasher<br/>- Built in Robes to the Bedrooms<br/>- Private Balcony off Master Bedroom<br/>- NBN connected<br/>- Dedicated Parking space<br/>- Storeroom <br/>- Communal washing line <br/>- Communal Alfresco area upstairs<br/>- Close to UWA, Subiaco Precinct, and Kings Park<br/><br/>What's Next? <br/>Please register for the inspection by clicking \"Book Inspection\" on the property listing. Registered attendees will be notified of any changes or cancellations.<br/><br/>After attending the inspection, you'll receive an SMS and email containing a link to submit your application.<br/><br/>Disclaimer: <br/>Photographs are provided for advertising and marketing purposes only. Prospective tenants are encouraged to inspect the property and satisfy themselves as to its condition, features, fixtures and inclusions prior to submitting an application.<br/>",
+  "showAgencyLogo": true,
+  "title": "LIGHT & BRIGHT",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0416884276",
+      "website": "http://https:hohmproperty.com.au",
+      "phoneNumber": "0416884276",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Katherine Windebank",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/8089abb53cf2365d4ab57b2b4f4fe91b55b6b1d39a5096d7b4d4600edbd8528f/main.jpg"
+      },
+      "id": "4074388",
+      "email": "leasing@hohmproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0d967ea49e45f11862ccd854813991afea39b1719a0a474d3b8768901174922c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8529c61dd874f9678a1143b178b13e60762162c7ffee49d15a82a0ecdb6b6ef9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bf4ca8ef34ede5ca1ea94e3f72fbd0d1fb585c6a7074a2544d4b536b8925fb56/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3f559d67a8b111d954bb006176fc26622403c2e116a402f397d4e5ef8fce1d22/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/60f43b99717d90aabce09c6789967b76070776969bbca062f8de862782740bf8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6087cdcb822b350594daad13d003facb11c91be06c21eb6d90a52086378797cf/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3fd10b8f0af5376d20a2b19293d028841017800228dc503e218cefe9113c4142/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e5377a603a24bd0f7a6b3fa9e0d030634f170a33e4263b04fd7aba4040be384d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/941195981f80de10747d18622ba1849661732d0ed9a436b9bf1b790a4e06ea70/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "5/105 Rupert Street",
+    "locality": "Subiaco",
+    "postcode": "6008",
+    "suburb": "Subiaco",
+    "postCode": "6008",
+    "location": {
+      "latitude": -31.95531962,
+      "longitude": 115.82462724
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https:hohmproperty.com.au",
+    "address": {
+      "streetAddress": "303 Stirling Highway",
+      "postcode": "6010",
+      "suburb": "Claremont",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9286 3655",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#4F7081"
+    },
+    "name": "hohm Property Group",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/8ebb1bb9d67fcd19f10d3fe42820223594274fed712b35e910aca442ba54211d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/8ebb1bb9d67fcd19f10d3fe42820223594274fed712b35e910aca442ba54211d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/8ebb1bb9d67fcd19f10d3fe42820223594274fed712b35e910aca442ba54211d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/2c7d513661fdb9bf626014f34ced009c7f81f183f1b8aa9fed6e374a58f49e99/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/8ebb1bb9d67fcd19f10d3fe42820223594274fed712b35e910aca442ba54211d/logo.jpg",
+        "hero image": "/1536x800/2c7d513661fdb9bf626014f34ced009c7f81f183f1b8aa9fed6e374a58f49e99/main.jpg",
+        "default": "/160x30/8ebb1bb9d67fcd19f10d3fe42820223594274fed712b35e910aca442ba54211d/logo.jpg",
+        "large": "/170x32/8ebb1bb9d67fcd19f10d3fe42820223594274fed712b35e910aca442ba54211d/logo.jpg"
+      }
+    },
+    "agencyId": "ABGCLA",
+    "email": "kylied@edisonmcgrath.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "100P15803",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445507108",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/d2765bc0ac63b08b77f3864446376ae20cdd2859fc40cc52c6b1a608c3efd4bf/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "21 Dec 2026",
+    "dateDisplay": "21 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

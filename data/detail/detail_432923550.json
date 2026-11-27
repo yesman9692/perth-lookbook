@@ -1,0 +1,311 @@
+{
+  "prettyUrl": "property-unit-wa-south+perth-432923550",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9453 1888",
+    "website": "http://www.stirlingclark.com.au",
+    "phoneNumber": "08 9453 1888",
+    "powerProfile": false,
+    "name": "Stephanie Musca",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/8feb5c7f8992aef881d5470c87c5420228d3b5606dd461093bab05cdead5de82/main.jpg"
+    },
+    "id": "3879336",
+    "email": "inspections@stirlingclark.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "You could be the envy of all your friends in this 2 bedroom, 1 bathroom unit. Located in a quiet complex, North facing top floor unit, offering city views and a balcony. Close to schools, curtain university with weekday public transport on the door step and within walking distance to the river! Go for a stroll and try out the trendy cafes, with scenic views for the avid fitness guru to get their daily dose of steps in.<br/><br/>Features Include;<br/>- Built-in Robes to bedrooms<br/>- Renovated Kitchen<br/>- Open family & dining<br/>- Renovated bathroom<br/>- Split system air conditioner to the lounge and master bedroom<br/>- Communal Swimming pool <br/>- Single under cover parking bay allocated to the property<br/><br/>Furniture as follows;<br/>Washing machine and dryer<br/><br/>PLEASE NOTE: YOU MUST REGISTER TO ATTEND ALL APPOINTMENTS<br/>PLEASE DO NOT GO ONTO THE PROPERTY WITHOUT AN AGENT FROM OUR OFFICE.<br/><br/>PROFESSIONALS STIRLING CLARK ACCEPT APPLICATIONS THROUGH REALESTATE.COM.AU<br/><br/>WE TAKE THE SAFETY AND HEALTH OF OUR CLIENTS, STAFF AND THE COMMUNITY VERY SERIOUSLY SO PROFESSIONALS STIRLING CLARK RESPECTFULLY ASK THAT IF YOU HAVE ANY SYMPTOMS OF THE COVID-19 CORONAVIRUS, HAVE TRAVELLED INTERSTATE OR OVERSEAS IN THE PAST 14 DAYS PLEASE NOTIFY US OF THIS BEFORE ARRANGING AN INSPECTION ON THIS PROPERTY.<br/><br/>Disclaimer: Whilst every care has been taken in the preparation of this advertisement, accuracy cannot be guaranteed. To the best of our knowledge the information listed is true and accurate however may be subject to change without warning at any time and this is often out of our control. Prospective tenants & purchasers should make their own enquiries to satisfy themselves on all pertinent matters. Details herein do not constitute any representation by the Owner or the agent and are expressly excluded from any contract<br/><br/>SCAMMERS ARE ACTIVELY TARGETING REAL ESTATE TRANSACTIONS. DUE TO THE INCREASING NUMBER OF ATTEMPTED FRAUDS IN OUR INDUSTRY AND IN THE INTEREST OF PROTECTING YOUR FUNDS WE WILL NOT PROVIDE OUR TRUST ACCOUNT DETAILS VIA EMAIL. PLEASE CONTACT OUR AGENCY TO CONFIRM DEPOSIT DETAILS PRIOR TO DOING ANY TRANSFERS.<br/>AGGRESSIVE BEHAVIOUR AND ANY FORM OF VERBAL OR PHYSICAL ABUSE TOWARDS OUR EMPLOYEES WILL NOT BE TOLERATED. OUR TEAMS ARE WORKING AS HARD AS THEY CAN, PLEASE BE PATIENT AS WE DO OUR BEST TO ASSIST YOU.",
+  "showAgencyLogo": true,
+  "title": "ARE YOU LOOKING FOR THE PERFECT LOCATION?",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9453 1888",
+      "website": "http://www.stirlingclark.com.au",
+      "phoneNumber": "08 9453 1888",
+      "powerProfile": false,
+      "name": "Stephanie Musca",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/8feb5c7f8992aef881d5470c87c5420228d3b5606dd461093bab05cdead5de82/main.jpg"
+      },
+      "id": "3879336",
+      "email": "inspections@stirlingclark.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/270027fbcbac1cc5dbb580d584139745031e7786dac0b03772dc7d6109bd5bb2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/847a30ca53ecaef5e47547ae832e6c72e9ae2bc145dd674dc0d79eb92da3a89d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9bc0535083d818204b9217dbae0800a8fb9695fd9c5c25d201b505e081bab759/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b5cad388517c3de720f1044253a46d0ebe0ab01fc3673c91c3ed72db0f1b6efb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bb42d2e5b2955b6324399652d1b488194bb9e54d0ff93d2a6b246b0051d885c5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1b1b6ed8fb0e587965b4bb461a52aedc532400fb5ed36e4c9dad0012fd7bf030/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/03903702e3d49947477d774bd92fd0d384c211a9ca6feec3a78e064a92d0fe45/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0601cc0442c4ae196ae6003395160cdac0db3e2708c38a520491b1729a8789b5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/942f5cebfcc45bdfd3af31d513561688edffd4f6798474d2fb3487107c63a620/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0be31cf475cfc2dd5d22fa6b3d8095f53ba370d624d10744eefbf95d33cba0e1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/97393cb0fa8f19499347d6eb46378669e92534f1182430e10bea0b090425a271/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5f94dd304515309a1e4545b7447a4e3704ae075d71196e361bffef1cc0788f66/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/887919804773405fa3c30f4cfe3fa6c6ae70c1b5a3bd64bf421ab75d372bfd75/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/708f71c65ccc291b28f44cdfbe3ec8aa04db997af0dfcafd6db14d09a9727490/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9fabcae9737116aead4068bcb576f1890fafae7bced5e6351b0bc1a677b21df4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0d66312575813cd16c8e0ce0ce63cf4ef56f937422ddfe0ac59598280dde1e15/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94458e20f992943ecf82e46ebc983cb84839c20e16d33ae44422e39b5995325c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f2373ea91938e829dabe9f17d11ee847308188bd5cf22352b17675687e0b85ab/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/34df8a09d4fcdefcfd39f40ba3d6941250ffe0c48b1d429042fdb66cb98a5305/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5d6255fb22a1b5a6d2e20ae6187dc3f865759c9e1733150aa62bf9c2822df1f7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ccf43dbd5745172505fbbd195d4e7cad4dbb80587e5735d3621bff50258be669/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f877a093dc84a3189574492a51024e0b5f73bdf9d8f4b83743ebb6e26614ad14/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/975de514489e7943c9aace5b36a809a83699c47b2f30914fa441acdd335ebe9c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ec6967377cd34da862859b7333e7b3814758704fd85ce6e75430b54060e47c68/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "12/1 Brookside Avenue",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.9745564,
+      "longitude": 115.87493166
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.stirlingclark.com.au",
+    "address": {
+      "streetAddress": "Shop 31M, Hawaiian's Forrestfield, 20 Strelitzia Avenue",
+      "postcode": "6058",
+      "suburb": "Forrestfield",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9453 1888",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#373D40"
+    },
+    "name": "Professionals Stirling Clark",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/8b654beea09fee64eb7462f0dfd1429c62f73b0f76f0ec2b5c00f821dc7d5f33/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg",
+        "hero image": "/1536x800/8b654beea09fee64eb7462f0dfd1429c62f73b0f76f0ec2b5c00f821dc7d5f33/main.jpg",
+        "default": "/160x30/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg",
+        "large": "/170x32/c5722373d3e172f022f3a2946eb7cbd398a12aa5803c37a79d463f6d36f32000/logo.jpg"
+      }
+    },
+    "agencyId": "XPNFOR",
+    "email": "info@stirlingclark.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R538659",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "432923550",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/88cbacb76676e2ea98dceb3d9e8c8ee9687e54abb62042b1ab0d14806c8552c5/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "29 Dec 2026",
+    "dateDisplay": "29 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

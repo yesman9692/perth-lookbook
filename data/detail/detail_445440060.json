@@ -1,0 +1,264 @@
+{
+  "prettyUrl": "property-apartment-wa-mount+lawley-445440060",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0419536954",
+    "website": "http://www.bourkes.com.au",
+    "phoneNumber": "0419536954",
+    "powerProfile": false,
+    "name": "Leasing Manager",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/b1a47c6f48b40e5593f8037eae55822127ca2f2cb8b2a844dba7725dd2b783e1/main.jpg"
+    },
+    "id": "3544300",
+    "email": "leasing@bourkes.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This beautifully presented, light-filled ground-floor unit offers spacious, comfortable living in a highly sought-after Mount Lawley location.<br/><br/>Featuring two generously sized queen bedrooms, both complete with built-in robes, this property offers a spacious open-plan living and dining area, a central bathroom and split-system air-conditioning in the main lounge for year-round comfort.<br/><br/>The well-appointed kitchen includes a dishwasher, while a separate laundry comes complete with a washing machine for added convenience.<br/><br/>Step outside to your own private, spacious rear courtyard – the perfect spot to relax, entertain friends or enjoy summer BBQs.<br/><br/>Location is everything! Hyde Park is just three blocks away, with the popular Beaufort Street café and shopping strip only a short stroll from your doorstep. Northbridge is within easy walking distance, with Perth CBD just a little further on. Public transport is conveniently located around the corner, while local schools, shops and other amenities are all close by.<br/><br/>Situated within the well-maintained Grosvenor Mews complex of just thirteen units, you can enjoy a private and peaceful setting while still being close to everything the inner city has to offer.<br/><br/>Additional features include a fully covered carport conveniently located almost at your doorstep.<br/><br/>An excellent opportunity to enjoy comfortable, low-maintenance living in one of Perth's most popular inner-city locations!<br/><br/>Please register your details by clicking the button to \"book an inspection\" or \"register for an inspection\". You will then receive an email with a link to apply.",
+  "showAgencyLogo": true,
+  "title": "LIGHT, BRIGHT & SPACIOUS LIVING IN THE HEART OF MOUNT LAWLEY",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0419536954",
+      "website": "http://www.bourkes.com.au",
+      "phoneNumber": "0419536954",
+      "powerProfile": false,
+      "name": "Leasing Manager",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/b1a47c6f48b40e5593f8037eae55822127ca2f2cb8b2a844dba7725dd2b783e1/main.jpg"
+      },
+      "id": "3544300",
+      "email": "leasing@bourkes.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$680 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ac24d5fc5a3a2c80e8e2d6b8f33f56ec9a1a15e7ccfdb477ec480a3b8bfa99e1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c4a3979088686465634fbda21ae7a67761b0c11edf4018c90e5091db34ff5509/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b029771c51a26715211a3f2e72c1ad2b3eadaa8a743116dd13bf1bf813d4578/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cb80946843ce3a5d52ee7c729bb1409ecdfcf13acfd19cadb948d9d6823647e7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/29e9dd38b86b45ed54168c2fe9f1b5e58b096cc748f72ad4067d489ebf30375e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/85a7168928775b683c157590581a83e93ef6149714032f748aef365088ef32aa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/86ef4683b1cbe9c2e81034fad717638ba148ddb045fa7f812f3a9f78f69060ab/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6d10f6acf1fa497a8e8950adcda8f19a785ea6235284b94217af3a54929a4dbb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0957cc59854d32025ff3e2141489c3516c95c2bdbb5997e713040b7fc9605a84/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9ed073cae4935a064c4dea1e7391eba674ddf88ecef22f1a90979ab5c5d6977d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/437e44fadd5e891f9f8565d262ae10d3f865a63eaaca9e0d3baeca81330fa957/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a7afbe893a4b2312c59c2b678d1492d706c54cf167ba9e7a0116f2d0c92d4aa4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2193bfa69337c997aeb26cc646a32c64062a48db0edf4f41dba0de0a80dff3fd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/684a3c0a093e298f7312c8658df346e828b0490e84bf736f74fc9fb72e0e0f9a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8577dbc7043858610c9adb26c1545bf4dce02cee313b0577c6793113900e4ddc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/23d2ebd6c669116a7348b7d231103b1905382857291b815486c8c7706ed1bf76/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "2/555 William Street",
+    "locality": "Mount Lawley",
+    "postcode": "6050",
+    "suburb": "Mount Lawley",
+    "postCode": "6050",
+    "location": {
+      "latitude": -31.93451661,
+      "longitude": 115.8661107
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.bourkes.com.au",
+    "address": {
+      "streetAddress": "272 Canning Highway",
+      "postcode": "6152",
+      "suburb": "Como",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9474 2000",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#383839"
+    },
+    "name": "Bourkes - South Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/56565f750bdb3cabea2662a058ca9d3640488f7a9c50fdb3c645c8be25ee4a1a/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg",
+        "hero image": "/1536x800/56565f750bdb3cabea2662a058ca9d3640488f7a9c50fdb3c645c8be25ee4a1a/main.jpg",
+        "default": "/160x30/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg",
+        "large": "/170x32/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+      }
+    },
+    "agencyId": "OPRVGJ",
+    "email": "sales.admin@bourkes.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6897961",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Dishwasher"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445440060",
+  "bond": {
+    "display": "$2,720",
+    "value": 2720
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a47b66ff2861589618f78956065e023b19fe364891bf6abcede301999e5fe9fd/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

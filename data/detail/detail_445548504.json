@@ -1,0 +1,312 @@
+{
+  "prettyUrl": "property-apartment-wa-highgate-445548504",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6166 9129",
+    "website": "http://deximal.com.au",
+    "phoneNumber": "08 6166 9129",
+    "powerProfile": false,
+    "jobTitle": "Inspections Manager",
+    "name": "Daniel Fehr",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/053b69f65b26663f6510f4954606fcf9df4dc4a6197fb7d3a1b58130495a571d/main.jpg"
+    },
+    "id": "3990456",
+    "email": "inspections@deximal.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Enjoy inner-city living in this two-bedroom Highgate apartment, just a few minutes’ walk from Beaufort Street and within walking distance of Northbridge and the Perth CBD. East Perth Station is also nearby.<br/><br/>The apartment features an open-plan kitchen, living and dining area, two balconies and an allocated undercover parking bay. Residents also have access to a shared swimming pool, tennis court and garden within the secure complex.<br/><br/>Features include<br/><br/>🔹 Open-plan living<br/><br/>🔹 Two balconies<br/><br/>🔹Washing machine and dryer included<br/><br/>🔹 One allocated undercover parking bay<br/><br/>🔹 Secure complex with a shared pool, tennis court and garden<br/><br/>Please be advised that inspections may be cancelled if no attendees have registered.<br/><br/>**Please note Deximal Property Services WILL NOT request any fee/money/deposit to be paid at the time of application or to process an application. Request for funds will only be requested from the successful applicant/s at which time this will be done verbally/phone before issuing correspondence. If you are ever concerned of any communication through our agency, we advise all persons to make enquiry to satisfy themselves in all respects.**<br/><br/>WANT TO VIEW THIS PROPERTY?<br/>Click the BOOK INSPECTION button to register your details and be advised of any home open times, cancellations including advising us if our home open time is suitable so we can contact you to re-schedule if required.<br/><br/>DISCLAIMER: Whilst every care has been taken with the preparation of the particulars contained in the information supplied, believed to be correct, neither the Agent nor the client nor servants of both, guarantee their accuracy. Interested persons are advised to make their own enquiries and satisfy themselves in all respects. The particulars contained are not intended to form part of any contract.",
+  "showAgencyLogo": true,
+  "title": "Secure Living, City Convenience",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6166 9129",
+      "website": "http://deximal.com.au",
+      "phoneNumber": "08 6166 9129",
+      "powerProfile": false,
+      "jobTitle": "Inspections Manager",
+      "name": "Daniel Fehr",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/053b69f65b26663f6510f4954606fcf9df4dc4a6197fb7d3a1b58130495a571d/main.jpg"
+      },
+      "id": "3990456",
+      "email": "inspections@deximal.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$660 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4a8f0aa9efe6b3f1638531be242879edb117c3b20beda840312867bdc773e43/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/36f600064f45df3d55cdfd2946c4d2551ea34c79678939d2c4d418520993f7ea/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ed510f6f6ef142c4648980cae84ce0b3132f43a17cccddd9648e9bbacb48235/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8e5ea6d6db1646f03312e89f57e9deadd6623c54a464dec3c533642cf05093bc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3105d3763ede53a44356626a32cb86cd3c11f4159a95141eca40cc04035ea2c9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/38284fd0e51c7a5040f9c6be980cf1673049d8ae880ae85142ad7c954f6562df/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/76c333327f15bc6fbeaaa72f9aecae024e37bd4b00390fedb1a7c2ea6bbb5085/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7d6f08ab1c87d07a36a64ab138f2548069a2928737c9ee1b67ea511c0ad43ea7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/957d68a583206d03eb12b63f0366d1a1019d06fbdaf5a5364ef48e30f5096b2f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1fac27644011e246ff3f409ae86c46eaad0657b501a117f289ce81d46193ca22/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/98f8e4428a237d661ce6dfa53109b97b3d2353afbedebc74f793de4136cdf501/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/02d9b51c7aa700ff3337da4bccf770bd296fbdb85cc9a718ffac07616d89488f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9b5392e8062d9ac0d0ad8015ed64249759e7e998d4fdfc041fe86c493e607295/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/201e3e91b377185fd9b3dda17eecb76cee2485e2cdf30aede822a714bda367a7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/910d1f362c44f12417223b21cf602a88e918bbce56b5ffa340672fa6316715fa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2775fd3441b8e83a4c26d0d6303d1849c539e43a2ef3241a27b193500040ac29/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5049d1bdde38d01f3d0ddcc9b00dc0c9e8c80717d2d34d76c7e991e7575c2aad/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fbb1d8ec7572c80492cee049ca70ef7f6e38f858027868bc7d0b9445fe1b1421/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe2d1298bb3a33d51c044ae0bb4018cb032bbd2a40deb40e1fdb19afc9289f5c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d058f837a450085f4afce507f77c37ac59c78b87eabc2853f691d6a7888c45fd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/841876d0fea62d9b4ad0af187f5b38ec44a4a2e39d730fff0665c1a189bbb254/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2d284c19af7f3af6d14b8f7fa4dd51b5bf5f8f11ecb5e7106cf4d2de56bbbc81/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1becf3a67584c96086a309d2f4532b91d586cea6209fb9fce2604250742ea477/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/001ad139690312cca55367961381cf20477030ad1a4daacb0ee965a85f5d29cd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/06e573e30a17546febce3d1356e5d154df36061a5b0127407df09c4bd50cbeaa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/02aed0555120a3ddb88f1302316cf1d27737c258d27b184211860cde5f9a5a27/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/89092b85c53ab2d3666e1a2543a3f6f9cca3fafd0b688cb97dada41fa1e6f2a2/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "Address available on request",
+    "locality": "Highgate",
+    "postcode": "6003",
+    "suburb": "Highgate",
+    "postCode": "6003",
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": false
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://deximal.com.au",
+    "address": {
+      "streetAddress": "26 The Circus",
+      "postcode": "6100",
+      "suburb": "Burswood",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6166 9129",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#22293b"
+    },
+    "name": "Deximal Property Services - Burswood",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/439d577010de8114f510c934bbb2206e38b742f77a86868e89eabdaf1e3e3847/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/439d577010de8114f510c934bbb2206e38b742f77a86868e89eabdaf1e3e3847/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/439d577010de8114f510c934bbb2206e38b742f77a86868e89eabdaf1e3e3847/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/2038dadccfeb14562d0780ab5ba1058af893c3f720a0350e58e1e5ef7da8258f/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/439d577010de8114f510c934bbb2206e38b742f77a86868e89eabdaf1e3e3847/logo.jpg",
+        "hero image": "/1536x800/2038dadccfeb14562d0780ab5ba1058af893c3f720a0350e58e1e5ef7da8258f/main.jpg",
+        "default": "/160x30/439d577010de8114f510c934bbb2206e38b742f77a86868e89eabdaf1e3e3847/logo.jpg",
+        "large": "/170x32/439d577010de8114f510c934bbb2206e38b742f77a86868e89eabdaf1e3e3847/logo.jpg"
+      }
+    },
+    "agencyId": "YQEKIZ",
+    "email": "info@deximal.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6916018",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Swimming Pool - Inground",
+        "Tennis Court"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445548504",
+  "bond": {
+    "display": "$2,640",
+    "value": 2640
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/44c3be88a25af1a84b26b95bc335c3cc8c56dc11ad796e81da4bd531a76cddf7/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "27 Nov 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

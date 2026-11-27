@@ -1,0 +1,236 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445412108",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9271 2777",
+    "website": "http://www.ntypropertygroup.com",
+    "phoneNumber": "08 9271 2777",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Robyn West",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/88fe974d309a7c4afa80d69483f6ac13e0e85286c9799bb60ec197f05ca8a3ab/main.jpg"
+    },
+    "id": "3947152",
+    "email": "pm2@ntypropertygroup.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Located just 500m from the Swan River, this great renovated two bedroom apartment gives you some of the best lifestyle options available in the inner city. Riverside walkways, cycle paths and parklands along the Maylands Peninsula are some of the best in Perth and access is close by via. Milmoe Lane. You're also just 1.1kms from the renowned Maylands Café strip, 2.5kms to the Mount Lawley Café Strip, 4kms to the restaurants at Claisebrook Inlet, 5.5kms to Optus Stadium, and around 5kms from Perth City center.<br/><br/>Features include: <br/>- 2 Bedrooms <br/>- 1 Bathroom <br/>- Open plan kitchen/dining/living <br/>- Gas cooking<br/>- Split system A/C<br/>- Internal laundry <br/>- Balcony <br/>- Secure parking <br/>- Complex pool <br/>- Unfurnished <br/>- SORRY NO PETS<br/><br/>Primary Schools:<br/>Maylands Peninsula Primary School (0.8 km)<br/>Bayswater Primary School (2.2 km)<br/><br/>Secondary Schools:<br/>Mount Lawley Senior High School (3.2 km)<br/>John Forrest Secondary College (3.7 km)<br/><br/>*If there are no home open times listed on the advert, please email the agent using the “contact agent” button and we will let you know when the next home open time is.",
+  "showAgencyLogo": true,
+  "title": "CLEAN, BRIGHT AND MODERN",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9271 2777",
+      "website": "http://www.ntypropertygroup.com",
+      "phoneNumber": "08 9271 2777",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Robyn West",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/88fe974d309a7c4afa80d69483f6ac13e0e85286c9799bb60ec197f05ca8a3ab/main.jpg"
+      },
+      "id": "3947152",
+      "email": "pm2@ntypropertygroup.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$575 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0355c0f28d4ee75fc20d0410fb9205da6380b9b8f7f48f8994ff20ea4a2067d8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3e4edb1e4d87f42d0dcbbb0f7e723f963689ba5220c7a859f9d35de06384d2c7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4e104dcc6f2d13f425e622c17f1cb2cd635b717a40d10bb9bd47554397ffc38d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/50f01cd1f637afa22b54872e953a29604dbe785d7fb58e5b30748159805d278c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6e70a3b14009750cd60e65e36b98706b9f0a7697b712df10072f923e3f4c4c45/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d0faa90726ba5f782b4f597d37e899e1b37a534fa9eed8a11149d886531dc9e9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/53e1583d71267aac9effbb7e08e8749be2029c4edcc4cd1a026110b65be57617/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/03f0e1bdc11b4fd6d0c6011d552d62e70804cad5d7d8d9d3ba01bbb3641c288f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/03834afaded5ef9bed6225e1641da3970f854e56e7d1723192c14dde5bbc20e2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/db5af3329e30253046582d6f67c295a29362694495d370e776a0ed2f399d47c8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/476b2fccd2190fd4a4800891a8a4752f7e1b784541d3749abc697cade21bb3bf/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "36/50 Kirkham Hill Terrace",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93704974,
+      "longitude": 115.89838548
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ntypropertygroup.com",
+    "address": {
+      "streetAddress": "170 Whatley Crescent",
+      "postcode": "6051",
+      "suburb": "Maylands",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9271 2777",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#003973"
+    },
+    "name": "NTY Property Group Maylands - MAYLANDS",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/eb7565d94077096fd7eb75fca227bb2f27688a611c593566cca6bd209b7ae75f/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg",
+        "hero image": "/1536x800/eb7565d94077096fd7eb75fca227bb2f27688a611c593566cca6bd209b7ae75f/main.jpg",
+        "default": "/160x30/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg",
+        "large": "/170x32/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+      }
+    },
+    "agencyId": "NTYEAS",
+    "email": "salesadmin@ntypropertygroup.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5330911",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445412108",
+  "bond": {
+    "display": "$2,300",
+    "value": 2300
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/e9ff1de1c3125482239db595eaebf5a2ed9db70220b184ad0a08e7e70f6e5230/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "20 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

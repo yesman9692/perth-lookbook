@@ -1,0 +1,250 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-433131838",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0468324196",
+    "website": "http://www.beaucottproperty.com.au",
+    "phoneNumber": "0468324196",
+    "powerProfile": false,
+    "name": "Teri Mancini",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/a0e37205d50594863907927103819f00dd2aca2f89e2dd28fdfea7539750f296/main.jpg"
+    },
+    "id": "3770796",
+    "email": "leasing@beaucott.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This lovely renovated ground floor apartment is located in a quiet and well presented complex. <br/><br/>The unit features: <br/>• Two bedrooms<br/>• Combined renovated laundry/bathroom with generous sized shower with ample storage<br/>• Ample storage to kitchen <br/>• Wood floorboards<br/>• Electric cooking in modern kitchen<br/>• Designated carport bay<br/>• Protected porch area<br/>• Dual access<br/>• Close to public transport <br/><br/>All located in the heart of Maylands with easy access to transport, Swan River, parks and recreational areas, cafes and shops and all within direct access to Perth City via Guildford Road/Lord Street. <br/><br/>DISCLAIMER: All information provided is considered reliable but not guaranteed and should be independently verified. Prospective tenants are encouraged to make their own enquiries. Availability is subject to change without notice. To ensure you receive updates or notifications of any cancellations, please register your interest to attend viewings.<br/>",
+  "showAgencyLogo": true,
+  "title": "Low-Maintenance Living in a Great Location",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0468324196",
+      "website": "http://www.beaucottproperty.com.au",
+      "phoneNumber": "0468324196",
+      "powerProfile": false,
+      "name": "Teri Mancini",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/a0e37205d50594863907927103819f00dd2aca2f89e2dd28fdfea7539750f296/main.jpg"
+      },
+      "id": "3770796",
+      "email": "leasing@beaucott.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fa843fbb20cd1f0c3cec4351093037d6ae2a79a165826a810e5097114ff8ce57/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1192c2077868750dd69ee51ff1a62d0dc6e01bf63c900dc6a5ba9336e604a08d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2b03735dc50b8c4a0ca9f465ccfdd47f84c0b0a5dafacc613df3915a324ddb4b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ed24b4fe1c65ea38aa24da452e756deda3d7d648c014190c9f8e878771767578/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6bf0e48b7796b9e633c553d4957046f2dbba025f9a6e38aa45bf1892347a26a8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a42464534322fd1f7d88a4d264b0ef9d0a1cfcb7e73feeccde18ed4e72dfd4a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7cb0272d6fb585ff06209475c1f85fb37f50f57b8da9984e4ea4952f64ba2448/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a758cc235876588ad9805fde189f376ba8de13b0ca4dba24c02e5c0c6fc8e85e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e397ac3bd65c1f3dfb4eb4ef2a1966e46da533c673340d50d307aebb39c18df4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a651e137d51e1fb4b76220a46250a0052ecd18f89f592a61ec365bb4ad0db787/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d9e228300409aa23844ec891aaa0e36aa5affe549c786471d9f7c17e71b122a3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/128c68b80793b9773c902e7c1102159b2927d023055722a8046560958ceff941/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6a4e31254f51a09c3261d3ad37adbbf550ea0eeb5f73a73dc6c3c679edda2cd3/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "3/16 Mount Prospect Crescent",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93323559,
+      "longitude": 115.89958554
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.beaucottproperty.com.au",
+    "address": {
+      "streetAddress": "Suite 2, 678 Beaufort Street",
+      "postcode": "6050",
+      "suburb": "Mount Lawley",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9272 2488",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Beaucott Property - MOUNT LAWLEY",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/7d17383baccebd7bda71ab64fdb84d5f628fff48dd45e5952eaa8064d991a48d/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg",
+        "hero image": "/1536x800/7d17383baccebd7bda71ab64fdb84d5f628fff48dd45e5952eaa8064d991a48d/main.jpg",
+        "default": "/160x30/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg",
+        "large": "/170x32/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+      }
+    },
+    "agencyId": "AEAMOU",
+    "email": "reception@beaucott.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R646826",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Outdoor Entertaining Area"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Floorboards",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "433131838",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/b943b8cf9fccef034d9c94376be5302bd0516c257eaa1aa50dad1f1ad2f267f3/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "04 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

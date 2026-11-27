@@ -1,0 +1,233 @@
+{
+  "prettyUrl": "property-house-wa-south+perth-417181137",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "powerProfile": false,
+    "name": "Nicole",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3321636",
+    "email": "nicole.mcmanus@dplh.wa.gov.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Conveniently located along sought-after Canning Highway, this charming 2-bedroom, 1-bathroom home offers comfortable living with plenty of space and flexibility.<br/><br/>Inside, you'll find a welcoming living area complete with a split system air conditioner, ensuring year-round comfort. The functional kitchen services the home well, while both bedrooms are generously sized and filled with natural light.<br/><br/>A standout feature is the versatile sleepout, perfect for a home office, hobby room, children's play area, or additional living space to suit your lifestyle needs.<br/><br/>Features Include:<br/>- 2 spacious bedrooms<br/>- 1 bathroom<br/>- Split system air conditioning to the living area<br/>- Versatile sleepout providing extra living space<br/>- Functional kitchen with ample storage<br/>- Easy-care property<br/>- Convenient location close to shops, schools, public transport, cafes, and local amenities<br/>- Easy access to Perth CBD, South Perth Foreshore, and Curtin University<br/><br/>Offering an affordable lifestyle in a central location, this property is ideal for singles, couples, or small families looking for convenience and comfort.<br/><br/>Move in costs:<br/>Rent up front: $1,180 (2 weeks rent)<br/>Bond: $2,360<br/>Pet bond if applicable: $350<br/><br/>This property is owned by the Western Australian Planning Commission. To view this property, please click on the \"Get in touch\" icon to register your interest.",
+  "showAgencyLogo": false,
+  "title": "Hidden Gem on Canning Highway",
+  "listers": [
+    {
+      "powerProfile": false,
+      "name": "Nicole",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3321636",
+      "email": "nicole.mcmanus@dplh.wa.gov.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$590 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/01d61041b84c92fc8f8a138cbb982a0f985a8a02b6521ca9887cc50ae7fa0cbc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4b7ac165d74a2f0c8507b2154b45ace0872be896cfd1c78e0d934c6b9fcf2d9e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d980c13629eee9aaee906e4f03e4a9b5396c9731d57c1b0265fde7bc7117171d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0664c61bbcde39c7710312e2f46b319dc4397aa13d2a6afd6ea37a4446d8612f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8e49b9429d493bf0c97ac23766b53a99c9ca4f88aa4270a5953f11a71ad3b2cc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/300eee5ae7eefc090d0aabbdae5e54379d8f44a495b459076b03df119b290fb2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/85a905513c87afda82f57a15fcb45ffbf23bf5e6c0ddc9b7b9477bdba7494ce6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8372ba8e2ed80600153c4b915d1cff4e816e5acf70f5e7fd9eb0b817b9543553/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b61c4ca9a2fc52b6b9425a1224adbe6bc7a140f0daeb9cc98aea3fff5dd5c490/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/802124813cae84033c4f1fbbf817621b982d3bea4ab10fd9a58a85afd744d32d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b7b5dadc763375f3515bd7b2e458e672f401d1634f3c735e3658610aa2bba0f3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/88f988c37b68aa7ef1e99ba00c7dfd5c39ef5768566a983c0bbfc8923d91a62b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/73958a6f7e36ba337cdfdd0af0bf6d4237636e8fc7428465f42b92277b5fdb82/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/64209679731433b773b9b28db8e1327b218f4eef1df4bb6c2bce653f8ed909b4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1ee89079795933111cda7a633031713566e9579d056c168e91a0d995cb7b96dd/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "210 Canning Highway",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.98698661,
+      "longitude": 115.87260071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "511 Church St",
+      "postcode": "3121",
+      "suburb": "Richmond",
+      "state": "VIC"
+    },
+    "phoneNumber": "1300134174",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#333F48"
+    },
+    "name": "Property Owner",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "default": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "large": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+      }
+    },
+    "agencyId": "TFKZUA",
+    "email": "customercare@reasupport.zendesk.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "0edf4a33-48ef-4143-a58d-37937094bfec",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Pets Allowed"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "417181137",
+  "bond": {
+    "display": "$2,360",
+    "value": 2360
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/d847e0ad979422c344cde0a99f34702430b4dcf88d410aef79acb76b1d5eaf31/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "23 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

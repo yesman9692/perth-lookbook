@@ -1,0 +1,288 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445459028",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9427 8888",
+    "website": "http://www.rayner.com.au",
+    "phoneNumber": "08 9427 8888",
+    "powerProfile": false,
+    "jobTitle": "Residential Property Manager",
+    "name": "Bharti Sud",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/c5b028a9691d8e26ac88d873045c7bf4d13ac153a7bb201dae7fee52c73fdd54/main.jpg"
+    },
+    "id": "2192890",
+    "email": "reception@rayner.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "A viewing at this 2 bedroom, 1 bathroom unit will impress. Located in a quiet complex on the ground floor, this unit would be ideal for either a single person or a couple.<br/><br/>Features include:<br/>► Open plan lounge/dining area features.<br/>► The bedrooms are both of a good size with the main bedroom featuring built-in robes with mirror doors.<br/>► Sunroom spacious and quiet.<br/>►Laundry facilities within unit.<br/>►Undercover parking.<br/><br/>Furniture: This property is offered UNFURNISHED<br/><br/>Pets: Sorry, no pets<br/><br/><br/>Parking: 1 x undercover carport",
+  "showAgencyLogo": true,
+  "title": "A Viewing not to be missed.",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9427 8888",
+      "website": "http://www.rayner.com.au",
+      "phoneNumber": "08 9427 8888",
+      "powerProfile": false,
+      "jobTitle": "Residential Property Manager",
+      "name": "Bharti Sud",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/c5b028a9691d8e26ac88d873045c7bf4d13ac153a7bb201dae7fee52c73fdd54/main.jpg"
+      },
+      "id": "2192890",
+      "email": "reception@rayner.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8d3932e92716bdc6d7298556baf8a1732bfe1d7dc84181ab70a98a3cce06c9a8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/18498e30fab3cd78625476ff2e1124923b83e6eedf23e6c27c93a101b03dfcb1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c2684252f866aa975ab7409bbad556858092e76d27e5965825bbd99d5cdd297d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/011862458f94237a506914abb3c29a595da5a19035f4effeb7ece2bc940f7fae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/446a1a2cdafe325c5657b333d8165347141d811092750b5a4ec337a5d4c60b40/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8c976dd1ba769717a932a918ee4b4f9f2b2961b5e332ec26c4e0fbb33cb35ca5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/32dc616fa9100be142eae3d0b1d39da13e8e0f09d9f767f70f4831278258a73a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/401fe99551eabd956cf0b969bc2e44b51f7856a98fe554d125ae5a938576bc84/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cfe8ef57017ea35fc050c70b7c65821de23b7759f98d5ddf4dad5b8bc81b4004/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6858dfea8ce8002b15d23c73839f9db5ff7a8d429c5791d7ed84ff58a59566f8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/47065d9b06d7954593b6dc71728ca047214d6c3a6815d1eb13eb43cad04feb8b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ff4af38cf1ade56fb365101f3ca11959fb9b3b73337e9b01032b6266cb823421/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/98e18b7212435aedc8ed5c5a2cfd9b12ffb65a1df2d2aefe3e472704dc9250d6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1217cfeb79c185e8181c501592dc92cd99c982826601ce4f7041ac84cd07b695/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3e7a7fb8b595a6c53e39fcb964529aa0b91b1288688b7929db722b4c06348e98/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe81d9392298ff427c3217b89044b7cd4be609532a99627118dfa99672211f67/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2c676ed359dcb4f0a856fd05135e81f1391f4da5696f588e60bfce291b16b53c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/976c292fcb414daff87259cd79f54497e22116df93a50ca4e034b4732865165c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/47de1e987e53f8c32d5c7578bc38784241c1e1cdd5ad5ccb56885cff12860065/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/de2d4cdf0da7b747805663dc707c7d9f1ecbd9330485131971d6ce377226d7fa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0a9ccea591c6d496f582ffe7de0ddd4a2d5019faaae19379e9ea3739e44bb8e0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/91fefc4a133528a5f6c3a01beb2fb6e72c5f4688bedeef049674f1b773766c75/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "4/52 Kennedy Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.92300023,
+      "longitude": 115.89184639
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.rayner.com.au",
+    "address": {
+      "streetAddress": "25 Money Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9427 8888",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FFFFFF"
+    },
+    "name": "Rayner Real Estate - PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/8660ced77a3f4a4ffac48fa0b30495ea6bddf4e003c611ebc1ebac40d38f48ad/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/8660ced77a3f4a4ffac48fa0b30495ea6bddf4e003c611ebc1ebac40d38f48ad/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/8660ced77a3f4a4ffac48fa0b30495ea6bddf4e003c611ebc1ebac40d38f48ad/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/8f7c6ecd8c14e1b8d4f5682a8070aedd43234b2554654d45f8b1ef472ddae3ea/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/8660ced77a3f4a4ffac48fa0b30495ea6bddf4e003c611ebc1ebac40d38f48ad/logo.jpg",
+        "hero image": "/1536x800/8f7c6ecd8c14e1b8d4f5682a8070aedd43234b2554654d45f8b1ef472ddae3ea/main.jpg",
+        "default": "/160x30/8660ced77a3f4a4ffac48fa0b30495ea6bddf4e003c611ebc1ebac40d38f48ad/logo.jpg",
+        "large": "/170x32/8660ced77a3f4a4ffac48fa0b30495ea6bddf4e003c611ebc1ebac40d38f48ad/logo.jpg"
+      }
+    },
+    "agencyId": "RACPER",
+    "email": "reception@rayner.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5338818",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445459028",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/bb85ce98d92f19934432a3d74f101a531ede5c252a2defdf89fd05412e5952ee/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "04 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

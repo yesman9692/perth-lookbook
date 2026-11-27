@@ -1,0 +1,217 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-407794697",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0433506800",
+    "website": "http://www.perthrealty.com.au",
+    "phoneNumber": "0433506800",
+    "powerProfile": false,
+    "jobTitle": "Leasing Department",
+    "name": "Leasing Department",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/4bb1d7557818c7093fba997170ecc9fad783c1bc20a8ca5be4097f01c88f18fe/main.jpg"
+    },
+    "id": "2573574",
+    "email": "viewings@perthrealty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Welcome to 7/156 Whatley Crescent, Maylands - a spacious and well-presented two-bedroom, one- bathroom apartment offering comfortable living in one of Perth's most convenient and vibrant inner-city locations.<br/><br/>Step inside and enjoy the light-filled open-plan living and dining area and featuring stylish wooden flooring. The functional kitchen offers ample cupboard space, electric cooking and a practical layout, making everyday living easy and convenient.<br/><br/>The living area flows seamlessly onto a private balcony, where you can enjoy peaceful leafy outlooks - the perfect spot for your morning coffee or to unwind after a busy day.<br/><br/>Set within a charming low-rise retro-style building, this apartment offers approximately 55sqm of internal living space, plus an undercover car bay, making it an excellent choice for students, FIFO workers, professionals or anyone seeking a convenient lifestyle close to everything.<br/><br/>Unbeatable Location - Everything at Your Doorstep!<br/><br/>Enjoy the best of Maylands living, with the vibrant café and dining precincts of Whatley Crescent and Eighth Avenue just a short stroll away. You'll be surrounded by popular cafes, restaurants, bars, boutique shops and a local brewery.<br/><br/>The Maylands Train Station is just 120 metres away, providing easy access to Perth CBD and surrounding suburbs. Supermarkets, specialty stores, bus routes and The Rise Recreation Centre are also conveniently nearby.<br/><br/>For even more dining and entertainment options, take a short trip to Beaufort Street or head into Perth CBD, just 5km away.<br/><br/>Property Features:<br/>-Two good-sized bedrooms<br/>-Spacious bathroom<br/>-Open-plan living and dining area<br/>-Stylish wooden flooring<br/>-Functional kitchen with ample cupboard space<br/>-Electric cooking<br/>-Private balcony with leafy outlook<br/>-Undercover allocated car bay<br/><br/><br/>Convenient location in a low-rise retro-style complex<br/><br/>Fantastic Nearby Amenities:<br/>-Maylands Train Station - 120m<br/>-Whatley Crescent and Eighth Avenue café precinct - 180m<br/>-IGA Maylands - 600m<br/>-Maylands Yacht Club - 1.2km<br/>-Beaufort Street - 2km<br/>-Maylands Peninsula Public Golf Course - 2.4km<br/>-Edith Cowan University - 2.9km<br/>-Ascot Racecourse - 3.8km<br/>-Northbridge - 4.7km<br/>-Perth CBD - 5km<br/>-Perth Airport - 7.6km",
+  "showAgencyLogo": true,
+  "title": "Modern Two-Bedroom Apartment in the Heart of Maylands!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0433506800",
+      "website": "http://www.perthrealty.com.au",
+      "phoneNumber": "0433506800",
+      "powerProfile": false,
+      "jobTitle": "Leasing Department",
+      "name": "Leasing Department",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/4bb1d7557818c7093fba997170ecc9fad783c1bc20a8ca5be4097f01c88f18fe/main.jpg"
+      },
+      "id": "2573574",
+      "email": "viewings@perthrealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3d85a251f14baa742df0481fbc98715c2204e614886cd3adfb2fbc44aeb957ad/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/31ec1427a0eb44f0d54b8a5058b58e1eb652474031f433538d7e00a59503fe0a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5bf05ab1949d83bbcfcc893695624dc1faff1858c76e944c9f591af4c83a6bcc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/60fce7ac56363e6069de50b52f993e810fc3d144e95d7c47c3b33fbb396b5404/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4bc51ea168a2105ef32fc212409b55eea7f45718fdc8efc9e7b3534198b6ad4f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/97742a495c59aa90c29c3fb4029c323d6c3e94005bb7571805dadb7022ae8cf8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4de3d63506c2b41f66fde5a8032edd740f8189cda1f605aef2f12d704b802b9d/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/156 Whatley Crescent",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93000661,
+      "longitude": 115.8905807
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.perthrealty.com.au",
+    "address": {
+      "streetAddress": "28/168 Guildford Road",
+      "postcode": "6051",
+      "suburb": "Maylands",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9473 4888",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#fefefe"
+    },
+    "name": "Perth Realty Group - Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/101dde841b5d49fcb8b259315d5d776e7e3a5cceb0b49e8fbcff51defc689950/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/101dde841b5d49fcb8b259315d5d776e7e3a5cceb0b49e8fbcff51defc689950/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/101dde841b5d49fcb8b259315d5d776e7e3a5cceb0b49e8fbcff51defc689950/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/5e619d501d8204c9ae5a8dc6a81e1309824edff14e64faa96f05609d1131e9c1/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/101dde841b5d49fcb8b259315d5d776e7e3a5cceb0b49e8fbcff51defc689950/logo.jpg",
+        "hero image": "/1536x800/5e619d501d8204c9ae5a8dc6a81e1309824edff14e64faa96f05609d1131e9c1/main.jpg",
+        "default": "/160x30/101dde841b5d49fcb8b259315d5d776e7e3a5cceb0b49e8fbcff51defc689950/logo.jpg",
+        "large": "/170x32/101dde841b5d49fcb8b259315d5d776e7e3a5cceb0b49e8fbcff51defc689950/logo.jpg"
+      }
+    },
+    "agencyId": "ROYMAY",
+    "email": "admin@perthrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "WMS6249",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "407794697",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/2c4300ef108fc0548f01a5d690dae8c4ea74ba044fe6ebc0a20d2805d0f3b636/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "21 Dec 2026",
+    "dateDisplay": "21 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

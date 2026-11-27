@@ -1,0 +1,230 @@
+{
+  "prettyUrl": "property-house-wa-perth-439977280",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0403139495",
+    "phoneNumber": "0403139495",
+    "powerProfile": false,
+    "jobTitle": "Licensee",
+    "name": "Maurice Tan",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "2672790",
+    "email": "maurice@188realty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Ready for immediate move-in!<br/><br/>This beautiful heritage house features two spacious bedrooms, one bathroom, and retains its original charm with modern amenities. Located in a prime area, it offers convenient access to local shops, cafes, and public transport. Ideal for those seeking character and convenience.<br/>Contact us today for more details and to arrange a viewing!<br/><br/>* Secure basement parking bay $80 per week at building next door<br/>* 12 MONTH LEASE REQUIRED<br/>* Subject to availability and the successful approval of the applicant by the owner or the owner's agent. 4 weeks' worth of bond + 2 weeks' rent in advance is necessary for successful applicants to commence a lease.",
+  "showAgencyLogo": true,
+  "title": "Charming Heritage Villa at 7 Money Street",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0403139495",
+      "phoneNumber": "0403139495",
+      "powerProfile": false,
+      "jobTitle": "Licensee",
+      "name": "Maurice Tan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "2672790",
+      "email": "maurice@188realty.com.au"
+    },
+    {
+      "mobilePhoneNumber": "0452248418",
+      "phoneNumber": "0452248418",
+      "powerProfile": false,
+      "jobTitle": "Poperty Manager",
+      "name": "Jenny Jiang",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "2672806",
+      "email": "jenny@188realty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3779d7176716aa517e5fb53ad63808e87f02fe60f22169c90022bcd8ad9ea1c4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5d311c736aa047c4fb8721a79863fc43ba9e96bdd920fdd6ee1a8ce4336c0668/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e6c35b28c79ab98e20879346145c2730353c43688f42303c382b0991adea6724/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/375c9d5ac5d0c784ee441b9564384452abd0e8927452a1d8d68afcd22b2250f8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dd96ccf085149ebc772ad26df12f47631d088e4defec19fa9821df969ec0dd46/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3263089dd123fa1e51d41fce89efb38d485b10cba1970f567d92748cd9b5d0ac/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5da782e416fa650e8f246dc3feeba8e16274b78684a8d81cceedfd3baa6ef1b0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/73081ab85a44260e094a8f8e338c523a9b7ea9d5e8b0e682e4f95d78c29cb795/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f2017ae6f0b1e0e31786738bf9f91184954f99e4c2c65a4d3f9284f68012684c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0fa8ac8138f3ae5d8908ed320f7a407d5a5dee2035e62ce15346e14fa8a8865c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/85f2258075ee11c48f2f42d95767a221a15f1692fc9a7d9ee467733778b5a479/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7  Money St",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94580882,
+      "longitude": 115.86257397
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "Unit 54 / 188 Newcastle Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "0892278076",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "188 Realty Pty Ltd",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/74d4cc5b354d59aed43381cdaa8ce626c0034c25f07c18794c1092a94ebac415/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/74d4cc5b354d59aed43381cdaa8ce626c0034c25f07c18794c1092a94ebac415/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/74d4cc5b354d59aed43381cdaa8ce626c0034c25f07c18794c1092a94ebac415/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/6634d8a07ed5fa150f4e70e16681a08f6bdb62707c6fc5a90958733458ba88bb/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/74d4cc5b354d59aed43381cdaa8ce626c0034c25f07c18794c1092a94ebac415/logo.jpg",
+        "hero image": "/1536x800/6634d8a07ed5fa150f4e70e16681a08f6bdb62707c6fc5a90958733458ba88bb/main.jpg",
+        "default": "/160x30/74d4cc5b354d59aed43381cdaa8ce626c0034c25f07c18794c1092a94ebac415/logo.jpg",
+        "large": "/170x32/74d4cc5b354d59aed43381cdaa8ce626c0034c25f07c18794c1092a94ebac415/logo.jpg"
+      }
+    },
+    "agencyId": "KMQLEC",
+    "email": "kylie@188realty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "01fbb719-1951-43a6-9401-62ebfc9660b3",
+  "listingId": "439977280",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/9000a1f2cf9be73453859f8587eba65290ffb56309ef38362a9fb54e62c17d06/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "05 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

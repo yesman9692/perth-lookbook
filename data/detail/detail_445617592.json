@@ -1,0 +1,242 @@
+{
+  "prettyUrl": "property-apartment-wa-como-445617592",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0448361155",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0448361155",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Samantha Kirwan",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ff28e40e20a67a2fbb59a1d4a3c29d509bf8c140b051d4ebb48c0764f19b2edb/main.jpg"
+    },
+    "id": "2737710",
+    "email": "pm8@housesmart.com.au,leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "COMPLETELY RENOVATED!<br/>Don't miss out on this completely renovated two bedroom one bathroom apartment in a small complex of 15. Situated in a very handy location for public transport and is conveniently close to the Preston Street Precinct with local cafes, restaurants, Cygnet Theatre and the Swan River.<br/><br/>REASONS TO RENT THIS PROPERTY:<br/>- Open plan kitchen/meals/living<br/>- Renovated kitchen with gas cooking appliances<br/>- New laminate flooring throughout<br/>- Freshly painted in a neutral colour scheme<br/>- Private balcony with leafy aspect<br/>- Hard stand parking in complex<br/><br/>LEASING INFORMATION:<br/>- Washing machine included",
+  "showAgencyLogo": true,
+  "title": "GREAT LOCATION IN A SECURE COMPLEX",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0448361155",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0448361155",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Samantha Kirwan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ff28e40e20a67a2fbb59a1d4a3c29d509bf8c140b051d4ebb48c0764f19b2edb/main.jpg"
+      },
+      "id": "2737710",
+      "email": "pm8@housesmart.com.au,leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$625 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0b6d147460cc440172f704b9226d943cfe3871654d4718511d7b433277eed18b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6df32e7fb86b6b01e510554632cb981d013f5f56a384de3e09ce4a4fd09e5d01/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8fd5647c52ddf10f527f6fc14ac220b777f6b1c994f544101de186f619282e63/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ad561d32b83625d1695969f8bb9cf5c40134a3545db11b9f083eeb6a0489f14d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b9c256636bea4ef06170d4c7507009c980d6489093628ee517e2779d127d0fd9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5f0450c3acf58b2d4052ad90507a24c3e44a9a1ac6574f2c4d3c0f25d049f58c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e31edb73338839e74d1f88fd2bfc1375197af05fbac7200847a161f03d0cf176/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/04b3a7957af8158d57bffe275401de14e2ea93363167855a8137fdd9fb4c6cf4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b9ef5a47a667be2b6d8669ea647ce535fc6e15ef3e63bf23c4ddcb1c28e4d47f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e68b594779fd7a428fed0882ee92965388169579425d7fe85c1fa23a6927a671/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "13/248 Labouchere Road",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -32.00088039,
+      "longitude": 115.86099677
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6932579",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Ensuite: 1",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445617592",
+  "bond": {
+    "display": "$2,500",
+    "value": 2500
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/7c11347d846fb6d8f1b3f2593154777b90c85021d9d8b6d8a171141513200c8e/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "15 Dec 2026",
+    "dateDisplay": "15 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

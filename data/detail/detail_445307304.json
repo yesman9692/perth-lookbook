@@ -1,0 +1,219 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445307304",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9221 6399",
+    "website": "http://www.momentumwealth.com.au/",
+    "phoneNumber": "08 9221 6399",
+    "powerProfile": false,
+    "name": "Liam Phillips",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/a1e6ec3d735370c885386705f46e62bccf28d845e92c61523a840c465fae12b0/main.jpg"
+    },
+    "id": "3223228",
+    "email": "rentals@momentumwealth.com.au,2QP4JDL6@mail.snug.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Look no further for a Semi furnished two bedroom, one bathroom and secure parking for one in this sought after central location in East Perth with walking distance to eateries, shops, entertainment precincts of Northbridge and Perth, and also easy freeway access.  <br/><br/>PROPERTY HIGHLIGHTS<br/>- Open plan dining/living room  <br/>- Both bedrooms with built in robes<br/>- Split system air-conditioning <br/>- Two balconies <br/>- Separate laundry<br/>- Low maintenance flooring throughout<br/><br/><br/>COMPLEX FEATURES:  <br/>-Secure complex with lift <br/>-Single undercover secure car bay.<br/><br/><br/><br/>TO VIEW THIS PROPERTY:<br/>Click on the button \"EMAIL AGENT\", enter your details and we will respond instantly<br/>Important Note - If you are not registered you will not be advised of cancelled viewings",
+  "showAgencyLogo": true,
+  "title": "Convenience in East Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9221 6399",
+      "website": "http://www.momentumwealth.com.au/",
+      "phoneNumber": "08 9221 6399",
+      "powerProfile": false,
+      "name": "Liam Phillips",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/a1e6ec3d735370c885386705f46e62bccf28d845e92c61523a840c465fae12b0/main.jpg"
+      },
+      "id": "3223228",
+      "email": "rentals@momentumwealth.com.au,2QP4JDL6@mail.snug.com"
+    },
+    {
+      "mobilePhoneNumber": "0404306990",
+      "website": "http://www.momentumwealth.com.au/",
+      "phoneNumber": "0404306990",
+      "powerProfile": false,
+      "name": "Jason Chan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "4049828",
+      "email": "jasonc@momentumwealth.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$670 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ddeb4a71356c969d5a63e7c2c40483318a3147647df5fbcd1db68bf1abdd3ddc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0ef90bfe8ebd19f9197fc645a7a250626808847951eeac0767dd650d4e2da61d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7457c4f164e8c12ce647307af49da28529746b9265650da98de12fcd3794b084/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eea083961edb9a947977f8177b4757fea12b9b1fd343fc5ae1626306210ac2b4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/133008467b1d20df0c621d9074ff0c40d4d19acdd548dd63314a225afd5856ea/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/640fd6ecd9e59149188a1cd6d88b96c4f0a3cdba2fb7111520ddc070d2a4bf67/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/716a7f63b451c1d99ebcc4aff7c0e99748d0392d41b1a6ba1c61fdccf9b5300d/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "12a/11 Regal Pl",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95392661,
+      "longitude": 115.8769707
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.momentumwealth.com.au/",
+    "address": {
+      "streetAddress": "Level 1, 38 Station St",
+      "postcode": "6008",
+      "suburb": "Subiaco",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9221 6399",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#b1a9a9"
+    },
+    "name": "Momentum Wealth Residential Property",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/bce0c81af9b09c368c8bccd3e86351cbc0021e58d1b38d1d547132a67a76bfd1/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/bce0c81af9b09c368c8bccd3e86351cbc0021e58d1b38d1d547132a67a76bfd1/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/bce0c81af9b09c368c8bccd3e86351cbc0021e58d1b38d1d547132a67a76bfd1/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/bce0c81af9b09c368c8bccd3e86351cbc0021e58d1b38d1d547132a67a76bfd1/logo.jpg",
+        "default": "/160x30/bce0c81af9b09c368c8bccd3e86351cbc0021e58d1b38d1d547132a67a76bfd1/logo.jpg",
+        "large": "/170x32/bce0c81af9b09c368c8bccd3e86351cbc0021e58d1b38d1d547132a67a76bfd1/logo.jpg"
+      }
+    },
+    "agencyId": "MOMEAS",
+    "email": "amandak@momentumwealth.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b4eb00dc7584443aaad8765b18169e68",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445307304",
+  "bond": {
+    "display": "$2,680",
+    "value": 2680
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/bfe6f5dc0b5be465deaa65686d13836754476b6a3d50551f8bf9432faae2af29/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "23 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,232 @@
+{
+  "prettyUrl": "property-apartment-wa-south+perth-445493456",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9361 6888",
+    "website": "http://https://carlisle.century21.com.au/",
+    "phoneNumber": "08 9361 6888",
+    "powerProfile": false,
+    "name": "Century 21 Jones Property Group Leasing",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/7f2f82eeae7706ebcf18c6a5536d04652f2b4156eb183a922b57d7758f0afaa2/main.jpg"
+    },
+    "id": "1975446",
+    "email": "leasing@c21jonesproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Positioned within the well-maintained Glenway Gardens complex, this charming two-bedroom, one-bathroom ground-floor apartment offers comfortable, low-maintenance living in a fantastic South Perth location. Ideally located just a short distance from the South Perth Foreshore, local cafes, shops, restaurants and public transport, this property offers the perfect balance of lifestyle and convenience.<br/><br/>Featuring a light-filled living area that opens onto a leafy courtyard and beautifully maintained communal gardens, this apartment provides a peaceful setting while remaining close to everything South Perth has to offer.<br/><br/>The practical kitchen offers ample cupboard and bench space, while both bedrooms are generously sized and feature built-in wardrobes. A spacious combined bathroom and laundry, along with a separate toilet, adds to the convenience of everyday living.<br/><br/>Property Features:<br/>- Two spacious bedrooms with built-in wardrobes<br/>- One bathroom with separate toilet<br/>- Ground-floor apartment<br/>- Light-filled living area<br/>- Functional kitchen with ample storage<br/>- Combined bathroom and laundry<br/>- Direct access to leafy communal gardens<br/>- Single allocated car bay<br/>- Partly furnished<br/><br/>Please Note: The property is offered partly furnished. Certain items pictured at the property, including the double bed, tallboy, fridge, washing machine and other selected furniture, are excluded from the lease. Please enquire for clarification regarding included items.<br/><br/>Enquire today to arrange a viewing!",
+  "showAgencyLogo": true,
+  "title": "Ground Floor Living in the Heart of South Perth!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9361 6888",
+      "website": "http://https://carlisle.century21.com.au/",
+      "phoneNumber": "08 9361 6888",
+      "powerProfile": false,
+      "name": "Century 21 Jones Property Group Leasing",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/7f2f82eeae7706ebcf18c6a5536d04652f2b4156eb183a922b57d7758f0afaa2/main.jpg"
+      },
+      "id": "1975446",
+      "email": "leasing@c21jonesproperty.com.au"
+    },
+    {
+      "mobilePhoneNumber": "08 9361 6888",
+      "website": "http://https://carlisle.century21.com.au/",
+      "phoneNumber": "08 9361 6888",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Aroha McLean",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/2e5129f9dc6d14009d4852b1017c1bd4ed092072064c8f467d3457fc3671e53a/main.jpg"
+      },
+      "id": "3913980",
+      "email": "pm1@c21jonesproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/51e364224e36156bd003fb5b5d91689beb82d46c0c0496d28a32e43a241d329b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b615c010e265cb35c02b81fc9fd27d77680cc14fc2760fb7c6b399a56f962996/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ff0894f8e0f064f92d2b6c35ecfb45b6131bee07c3a633f076e75538e246c532/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/702b71f8344d00908f20f697f54e80f9615d7f908bd521e8cb63ca924de05e48/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a9f34a57434d0986068483015cd21a6f72fc4a28641e918ed51620d020087ecb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cc5cdff84910508e4915ff907b6e45c29c9fd01a9c264a5701bbb598bdf4d000/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6b1b45827038cffd39f31ec4733a6f95b0867742ed4da2ccf67cf63bf98cde4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6b1b45827038cffd39f31ec4733a6f95b0867742ed4da2ccf67cf63bf98cde4/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "51/6 Manning Terrace",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97245661,
+      "longitude": 115.87381071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://carlisle.century21.com.au/",
+    "address": {
+      "streetAddress": "4/55 Archer St",
+      "postcode": "6101",
+      "suburb": "Carlisle",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9361 6888",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#252526"
+    },
+    "name": "Century 21 Jones Property Group - Carlisle ",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif",
+        "default": "/160x30/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif",
+        "large": "/170x32/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+      }
+    },
+    "agencyId": "JQVCAR",
+    "email": "matt@c21jonesproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "WA88424048",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445493456",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c0f9450f4870a6bc17a5c5c65d82ce5076f3eb11e9fa3d585663f0e2908c2007/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "20 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

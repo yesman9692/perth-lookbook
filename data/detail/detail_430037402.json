@@ -1,0 +1,234 @@
+{
+  "prettyUrl": "property-unit-wa-highgate-430037402",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0468324196",
+    "website": "http://www.beaucottproperty.com.au",
+    "phoneNumber": "0468324196",
+    "powerProfile": false,
+    "name": "Teri Mancini",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/a0e37205d50594863907927103819f00dd2aca2f89e2dd28fdfea7539750f296/main.jpg"
+    },
+    "id": "3770796",
+    "email": "leasing@beaucott.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This apartment offers two generous bedrooms, both with built in robes, light and airy open-plan living with a well positioned balcony overlooking the beautifully maintained gardens and swimming pool.<br/><br/>Located in a well maintained secure group with secure under cover parking and a fantastic location for easy access to the many cafes, bars, shops and public transport options Mount Lawley has to offer.<br/><br/>FEATURES INCLUDE: <br/><br/>• 2x bedrooms with robes<br/>• Bathroom/laundry with bath tub<br/>• Balcony with views of the swimming pool<br/>• Car bay<br/>• Split system air con to living area<br/>• Close proximity to Beaufort St café strip!<br/><br/>DISCLAIMER: All information provided is considered reliable but not guaranteed and should be independently verified. Prospective tenants are encouraged to make their own enquiries. Availability is subject to change without notice. To ensure you receive updates or notifications of any cancellations, please register your interest to attend viewings.",
+  "showAgencyLogo": true,
+  "title": "Two Bedrooms, Pool Views & Café Culture!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0468324196",
+      "website": "http://www.beaucottproperty.com.au",
+      "phoneNumber": "0468324196",
+      "powerProfile": false,
+      "name": "Teri Mancini",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/a0e37205d50594863907927103819f00dd2aca2f89e2dd28fdfea7539750f296/main.jpg"
+      },
+      "id": "3770796",
+      "email": "leasing@beaucott.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1ac784a48b7dea8c54773f29081e084b7c111b9d476832bce8b4e4b7c07894e8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d69337f8ca7b760881b559bed873168ba51750c52abf67b6317d5caf225930d7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/38bbd18a22c28cfa48489f738165ac53f74387876fc410b31bb3be79d536bfbe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b54dbdc85257837a8a664576530d8573a4160dab63096f9750fac4cddab077ef/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5ccd30d221de25842bdb13f882b8031f520da6832dbf3b00c43e552186cf6e52/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/05d722a1e157e00e6368b1e60734ad5c2a5ee02e327c158f2dffca823f1e5db8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f4670031e34a0ed3f5586543052d575aedc972adbb43108257c8e3998b563355/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/80e330cd16baebaad794f03ae9af42efcf2ebc195bac7fc90329480e905ebd9d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d5cc2e2769e1fe443a498d0a43b162c1374edd12f3c589aebd853e91c5b747e9/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/46 Smith Street",
+    "locality": "Highgate",
+    "postcode": "6003",
+    "suburb": "Highgate",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.94130176,
+      "longitude": 115.87177122
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.beaucottproperty.com.au",
+    "address": {
+      "streetAddress": "Suite 2, 678 Beaufort Street",
+      "postcode": "6050",
+      "suburb": "Mount Lawley",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9272 2488",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Beaucott Property - MOUNT LAWLEY",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/7d17383baccebd7bda71ab64fdb84d5f628fff48dd45e5952eaa8064d991a48d/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg",
+        "hero image": "/1536x800/7d17383baccebd7bda71ab64fdb84d5f628fff48dd45e5952eaa8064d991a48d/main.jpg",
+        "default": "/160x30/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg",
+        "large": "/170x32/901fec92df33111ccdcf940931db403e1e0876a58f2efce7206982713b6db8c5/logo.jpg"
+      }
+    },
+    "agencyId": "AEAMOU",
+    "email": "reception@beaucott.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R647224",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Intercom",
+        "Split-system Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "430037402",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c6c610818c2da3af35e582d14400e7c8158ff75c875957048e197d4132efc019/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "14 Dec 2026",
+    "dateDisplay": "14 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

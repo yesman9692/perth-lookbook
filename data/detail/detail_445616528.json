@@ -1,0 +1,222 @@
+{
+  "prettyUrl": "property-apartment-wa-south+perth-445616528",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9217 2000",
+    "website": "http://www.raywhitesouthperth.com.au",
+    "phoneNumber": "08 9217 2000",
+    "powerProfile": false,
+    "name": "Semra Buzeski",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/1fa07e26dc4ffab93fa4b123df5b493b94323422b9ef668784c85d0a29f52d8e/main.jpg"
+    },
+    "id": "4023472",
+    "email": "pm1.southperth@raywhite.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This stylish 2-bedroom apartment offers a perfect blend of comfort and convenience, making it an ideal choice for those seeking a modern lifestyle in a vibrant location.<br/><br/>The apartment features two spacious bedrooms, each equipped with built-in robes for ample storage. The well-appointed bathroom includes a separate toilet for added convenience. Enjoy the comfort of air conditioning throughout the living spaces, ensuring a pleasant atmosphere year-round.<br/><br/>Step outside to your private balcony, perfect for relaxing with a morning coffee or enjoying evening sunsets. The secure parking space provides peace of mind, allowing you to come and go with ease.<br/><br/>Located in a sought-after area, this apartment is close to local amenities, parks, and public transport options this property offers exceptional value for those looking to enjoy a contemporary lifestyle in South Perth.<br/><br/>Don't miss the opportunity to make this beautiful apartment your new home.",
+  "showAgencyLogo": true,
+  "title": "Enjoy the Best of South Perth Living",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9217 2000",
+      "website": "http://www.raywhitesouthperth.com.au",
+      "phoneNumber": "08 9217 2000",
+      "powerProfile": false,
+      "name": "Semra Buzeski",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/1fa07e26dc4ffab93fa4b123df5b493b94323422b9ef668784c85d0a29f52d8e/main.jpg"
+      },
+      "id": "4023472",
+      "email": "pm1.southperth@raywhite.com"
+    },
+    {
+      "mobilePhoneNumber": "08 9217 2000",
+      "website": "http://www.raywhitesouthperth.com.au",
+      "phoneNumber": "08 9217 2000",
+      "powerProfile": false,
+      "jobTitle": "Director - Property Management",
+      "name": "Diem Whiteman",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/32b521ae59558d0e3ab96bcb9bf584299252eb759b75b34e5ff2e161e13fbf80/main.jpg"
+      },
+      "id": "2835650",
+      "email": "diem.whiteman@raywhite.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ff7ae0fc83f7529c5901614109f26f2a2863bd0373facd788fa8c50e83f333ee/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d2d3fab6e761c61259bc9385e23c7e7d37a9693fea4476184ab775e59b9aafb6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a73796482b4c863ef0f53742b14321f2751d23f4466bd35320f7fc79de8c497a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "29/240 Mill Point Road",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97698286,
+      "longitude": 115.86540246
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.raywhitesouthperth.com.au",
+    "address": {
+      "streetAddress": "78 Angelo Street",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9217 2000",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffe512"
+    },
+    "name": "Ray White South Perth - SOUTH PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/a06538cb0bfa9c7b3a7e5e1af52cb3ed3ebd61f873ba2bc76e6b6d2d0d203bbe/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg",
+        "hero image": "/1536x800/a06538cb0bfa9c7b3a7e5e1af52cb3ed3ebd61f873ba2bc76e6b6d2d0d203bbe/main.jpg",
+        "default": "/160x30/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg",
+        "large": "/170x32/c0e028c3e3ac06faf9f2eb90614e0e8f4bdf8f5e025da657cb8f85839cf494d8/logo.jpg"
+      }
+    },
+    "agencyId": "AEIAIE",
+    "email": "Jannine.Blum@raywhite.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R1409230",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Open Spaces: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445616528",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/beef0c5ceacf481efeee786875cdc63f12f3785e1d261a43eaeb04e420cea35e/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "14 Dec 2026",
+    "dateDisplay": "14 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

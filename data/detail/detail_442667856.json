@@ -1,0 +1,215 @@
+{
+  "prettyUrl": "property-unit-wa-maylands-442667856",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0894393333",
+    "website": "http://www.ljhooker.com.au/kwinana",
+    "phoneNumber": "0894393333",
+    "powerProfile": false,
+    "name": "Izabelle Hourani",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3730604",
+    "email": "pm2@ljhkwinana.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This well-kept 2-bedroom, 1-bathroom unit offers generous space, classic charm, and excellent value for those seeking a comfortable home in a convenient location.<br/><br/>Set in a small, quiet complex with a laundry area provided in the complex, the unit features a light-filled living area, a functional kitchen with plenty of cupboard space, and two good-sized bedrooms<br/><br/>HOW TO BOOK A VIEWING: Simply submit your details below to have viewing times sent straight to your mobile, OR visit our website, and click on the BOOK INSPECTION link next to the property you wish to view. You can book online ANY TIME, ANY DAY OF THE WEEK!<br/><br/>LJ Hooker Leederville / Kwinana does accept 1Form online applications. All our properties must be viewed prior to submitting your application.<br/><br/>**Please be aware you are not permitted to enter these premises without a representative from LJ Hooker Leederville / Kwinana accompanying you**",
+  "showAgencyLogo": true,
+  "title": "Simple 2-bedroom 1-bathroom Perfect For a First Home!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0894393333",
+      "website": "http://www.ljhooker.com.au/kwinana",
+      "phoneNumber": "0894393333",
+      "powerProfile": false,
+      "name": "Izabelle Hourani",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3730604",
+      "email": "pm2@ljhkwinana.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f9dbdbe25158215895021b8ff250f7140689e693a974acaca9cbf6ed00eedb28/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1297cea2e9b0e767210376dbf45250d0d8710e5d4fce6ed6eb6d3646ae816f1a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6108c0cb4ee06b37adeb72a46db416f074a2b72e0da9ee0ed9e20addfb415ea/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0dd6a9e3bb417400a62abbc7428022c73f872768e8289732d809eeebe1e07500/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a213d393a1b6dd03b83754a7fa97fc36771f13791c47cb7d91ab82f1e7af5454/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d08e7f8d19e9d829bc4b81369b39e676af090306a132fcc0123e3b38c4556ca4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/69bb7827d1b50e8327409290bfba5f8207238d9f9d80f674bacff197ad6ff4c8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fa52f21913a68fbed2f6e39620130e97c20ffb25e16d3fcc7b81066fd1bc765c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5a70a0d8a16972338965932c8006504007a92f4aa1432cfe1492b999ae5fe105/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "Unit 36/7 Kathleen Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93597715,
+      "longitude": 115.89996359
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ljhooker.com.au/kwinana",
+    "address": {
+      "streetAddress": "4, 40-46 Meares Avenue",
+      "postcode": "6167",
+      "suburb": "Kwinana Town Centre",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9439 3333",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FFFAEB"
+    },
+    "name": "LJ Hooker - Kwinana",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "default": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "large": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+      }
+    },
+    "agencyId": "XLJPAI",
+    "email": "reception@ljhkwinana.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "XM67",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "442667856",
+  "bond": {
+    "display": "$2,460",
+    "value": 2460
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/ddf51cec06d2acaef8fbfe1ba6347b06b43ea5ce95ca4306943bc179332f566e/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "09 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}
