@@ -1,0 +1,247 @@
+{
+  "prettyUrl": "property-unit-wa-perth-440557344",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0404163557",
+    "website": "http://www.rfwa.com.au",
+    "phoneNumber": "0404163557",
+    "powerProfile": false,
+    "jobTitle": "Rental Enquiries",
+    "name": "Rental Enquiries",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "2817090",
+    "email": "rentals@rfwa.com.au"
+  },
+  "featured": true,
+  "signature": false,
+  "channel": "rent",
+  "description": "Neat 2-bedroom end unit located on the middle floor of this well-maintained complex fronting onto Langley Park.<br/><br/>With a renovated bathroom & kitchen, new paint throughout, & new carpet to the bedrooms, this property is a must see and features:<br/>- Views over Langley Park and the Swan River to South Perth<br/>- Wall/window mounted Airconditioner to the living area<br/>- High ceilings throughout<br/>- Jarrah floors to the living/meals area<br/>- A well-appointed kitchen with dishwasher<br/>- Combination kitchen/laundry<br/>- Single carparking bay<br/><br/>Please note:<br/>1. A signatory to the Lease must inspect the property before an application will be provided.<br/>2. Sorry, we are not conducting private or on-line inspections.<br/><br/>WE ONLY CONDUCT INSPECTIONS VIA ADVERTISED HOME OPENS AND THERE IS NO NEED TO REGISTER TO ATTEND. IF WE ADVERTISE A HOME OPEN, WE WILL BE THERE!",
+  "showAgencyLogo": true,
+  "title": "SWAN RIVER VIEWS!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0404163557",
+      "website": "http://www.rfwa.com.au",
+      "phoneNumber": "0404163557",
+      "powerProfile": false,
+      "jobTitle": "Rental Enquiries",
+      "name": "Rental Enquiries",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "2817090",
+      "email": "rentals@rfwa.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "featured",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8bc5ed328886c6a332f0bd91ad4c53ecefece7c34f0cb38e37ce8801df78bc41/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b2c56f47bee242db2f477771f59050a9b503029090fb8d97c83d2564fd72811d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/602cda30d495db4e13b600c8fabc492301f0d2a2d7d1fb2274c9fe03aa4668d1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0c4cdd5f818548ca69884774eb8ed289d013223d8d0adf009e7ca7fa91d1ddf7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a1ff89fcb5633887a4c5d89514d46a6c0e2d10a49ace6deef2b0cfce6425073f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f3d3689ca0a9d97b3c32479a3a56efd4a73cd631376a0f9209d1f7c7a87bbea1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d86da7ce33994bae63aad80242fac1e2875d23b552867272c189d316a295db6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9ddffb56483c3af437a5b9a8af16b1e67c6b4191de649d8a2bcd68527c227038/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d0d0b58772833b080120d9775c223e63b420eeb796192ebf0942e3373684c9df/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fa1249420ffec90ab898ded8936cfce3627c1631d1ff641c15e2794dbe683923/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a018c4107d3770f4a822845d9f75d6c05dc5d1b0c5b845ff959166c32821718d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/383a750856afb5eceeedcd2837bd08e143a82e753aa8a9804a3d8d78ec2f0179/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "16/130 Terrace Road",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95933,
+      "longitude": 115.86605
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.rfwa.com.au",
+    "address": {
+      "streetAddress": "Unit 2, 7 Prindiville Drive",
+      "postcode": "6065",
+      "suburb": "Wangara",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9247 5488",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Realty Force North",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/64fbf09acf17a4cb7c5685e6841d85d6cd07fd4f412db50100a60f7df4c6611b/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/64fbf09acf17a4cb7c5685e6841d85d6cd07fd4f412db50100a60f7df4c6611b/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/64fbf09acf17a4cb7c5685e6841d85d6cd07fd4f412db50100a60f7df4c6611b/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/64fbf09acf17a4cb7c5685e6841d85d6cd07fd4f412db50100a60f7df4c6611b/logo.jpg",
+        "default": "/160x30/64fbf09acf17a4cb7c5685e6841d85d6cd07fd4f412db50100a60f7df4c6611b/logo.jpg",
+        "large": "/170x32/64fbf09acf17a4cb7c5685e6841d85d6cd07fd4f412db50100a60f7df4c6611b/logo.jpg"
+      }
+    },
+    "agencyId": "NIFLVS",
+    "email": "johnh@rfwa.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "26d6ba7e-8797-40d6-834b-09dc616ab384",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Dishwasher",
+        "Floorboards",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "440557344",
+  "bond": {
+    "display": "$3,000",
+    "value": 3000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/222ea154402512dda6ec071041ab27362b86999c2919c87fca52361823c29047/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "12 Dec 2026",
+    "dateDisplay": "12 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

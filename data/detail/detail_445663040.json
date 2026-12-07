@@ -1,0 +1,190 @@
+{
+  "prettyUrl": "property-unit-wa-como-445663040",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9417 1199",
+    "phoneNumber": "08 9417 1199",
+    "powerProfile": false,
+    "jobTitle": "Leasing Agent",
+    "name": "Ella Pugh",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/2d01b9ae2944cc6a1f5852bdfcf615d9987a62b5363686051d58c7905f97b57c/main.jpg"
+    },
+    "id": "3558012",
+    "email": "epugh@harcourtsps.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Unfurnished: The unit is situated in a prime location, only a short stroll from the Swan River and a five-minute drive from the many restaurants and hotels in Mends Street, South Perth. There is also a local Cinema just a short drive from the unit.<br/><br/>Situated on the second storey of a secure complex, this neat and low-maintenance two-bedroom, one-bathroom unit offers comfortable living in a sought-after lifestyle pocket.<br/><br/>Property Features:<br/>• Bedrooms & Living - Two well-sized bedrooms and a carpeted, open-plan lounge and meals area.<br/>• Kitchen has a functional layout featuring electric cooking along with ample under-bench and overhead cupboard space.<br/>• Main bathroom complete with a shower over the bath, built-in storage cupboard, and an electric hot water unit.<br/>• Positioned on the second floor within a secure complex for added peace of mind.<br/>• Just a short stroll to the scenic Swan River foreshore.<br/>• A five-minute drive to the vibrant Mends Street precinct in South Perth, offering an array of cafes, restaurants, and hotels.<br/><br/><br/><br/>*** ARE YOU A LANDLORD? If you are looking for property management services, we would love to hear from you. Contact our Business Development Manager Ervina on 0430 705 375 or edeng@harcourtsps.com.au for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "LOCATION, LOCATION",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9417 1199",
+      "phoneNumber": "08 9417 1199",
+      "powerProfile": false,
+      "jobTitle": "Leasing Agent",
+      "name": "Ella Pugh",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/2d01b9ae2944cc6a1f5852bdfcf615d9987a62b5363686051d58c7905f97b57c/main.jpg"
+      },
+      "id": "3558012",
+      "email": "epugh@harcourtsps.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9af89ab3292300551b4b6fe0c99f3de529fabddd6fd12d6f9acacca190a4a519/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8e7f122c627ba31861457ceb7955f876aac64dfd05056be17cfbeeaa278e4b24/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/583257bbf1d824b2434d98d8ebc953407d0353703b075e6a93355d1aabb4c68c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0c90352a440857d785d0f6e7a1a74a979afd3d731ca5e5451b06f1ccf713e885/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/91f33c086b107bf271e884755d9104e4d43e6a6a9d7f4d6ad0fdebb5dff6d73f/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "24/4 Comer Street",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -31.99044917,
+      "longitude": 115.85619161
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "1 Rimmington Court",
+      "postcode": "6164",
+      "suburb": "South Lake",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9417 1199",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#001f49"
+    },
+    "name": "Harcourts Property Specialists",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/8c15360596e6144c6873badfa2c7ae877c8fe2af6489d6908a3a920e319ea9df/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg",
+        "hero image": "/1536x800/8c15360596e6144c6873badfa2c7ae877c8fe2af6489d6908a3a920e319ea9df/main.jpg",
+        "default": "/160x30/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg",
+        "large": "/170x32/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+      }
+    },
+    "agencyId": "FNSHIZ",
+    "email": "vpaz@harcourtsps.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3598785",
+  "listingId": "445663040",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/6ac5925c1a30d4c0ba8d39aaa4f6534cc46e28fd4bff9844a2c594d5f3966c05/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Jan 2027",
+    "dateDisplay": "04 Jan 2027"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "prettyUrl": "property-apartment-wa-west+leederville-438120580",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0423153658",
+    "website": "http://www.kjrealty.com.au",
+    "phoneNumber": "0423153658",
+    "powerProfile": false,
+    "jobTitle": "Director/Licensee",
+    "name": "Kelly Jones",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/938c582b30abdc44ce76bd6a230f72c031283c94b3209cfbdb677fc02cad483a/main.jpg"
+    },
+    "id": "809595",
+    "email": "kelly@kjrealty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This immaculately presented one-bedroom apartment is located in a quiet, well-maintained complex of just eight apartments.<br/><br/>Features this amazing apartment offers<br/>* First-floor apartment<br/>* Open-plan kitchen and lounge<br/>* Reverse-cycle air conditioning<br/>* A washing machine and fridge are both included<br/>* Laundry internal to the bathroom<br/>* Secure parking in the complex<br/><br/>The complex is located close to cafes, restaurants, and a train station, making living here even easier! <br/><br/>Please complete an enquiry on Tenant Options; we'll send a link after you submit an enquiry on realestate.com. Please confirm whether you will be attending on Tenant Options, as the open home may be cancelled.<br/>",
+  "showAgencyLogo": true,
+  "title": "An Impressive Unfurnished Apartment",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0423153658",
+      "website": "http://www.kjrealty.com.au",
+      "phoneNumber": "0423153658",
+      "powerProfile": false,
+      "jobTitle": "Director/Licensee",
+      "name": "Kelly Jones",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/938c582b30abdc44ce76bd6a230f72c031283c94b3209cfbdb677fc02cad483a/main.jpg"
+      },
+      "id": "809595",
+      "email": "kelly@kjrealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$560 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/15333fd0bfd1f3e4f3bcaa4b25b25485db1dfbae25d36f3c283f67155a728a03/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a75193c095a4e1daff2635d2630af4fb41601fc19bd98bd036444e47f9aa5eda/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/86e8e5b8e53494d2c4f87408289cf04c5d2d438294a4cd2a2c84cf565bbc7841/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f0d0c7ab5db57c4cd2fc33485a4906b680113d921e390d38ae210fde312c802a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/33f60d69d4e643127642553016e2aa29cf8c7bde610060c66a743cee369be53f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bafa9dace10fc06fae1a142659db7261ad2be401e1e887486de80e2d0dc9bce9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6b1292effe77427d47f8a0944a1a69fc26b7175d7e9d2a0ddf23867596ff6465/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4df41ae8bac5826ccfaed67980ea3fe034952760a648df6550d82b52d7b465eb/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "5/10 Kerr Street",
+    "locality": "West Leederville",
+    "postcode": "6007",
+    "suburb": "West Leederville",
+    "postCode": "6007",
+    "location": {
+      "latitude": -31.94143863,
+      "longitude": 115.83615095
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.kjrealty.com.au",
+    "address": {
+      "streetAddress": "7/317 Churchill Ave",
+      "postcode": "6008",
+      "suburb": "Subiaco",
+      "state": "WA"
+    },
+    "phoneNumber": "0423 153 658",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#6f116d"
+    },
+    "name": "KJ Realty",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/fb78119c3c3b5404dea3bd8f2b66b664f5fe4eab415226dabefe123afca0fbd7/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/fb78119c3c3b5404dea3bd8f2b66b664f5fe4eab415226dabefe123afca0fbd7/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/fb78119c3c3b5404dea3bd8f2b66b664f5fe4eab415226dabefe123afca0fbd7/logo.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/fb78119c3c3b5404dea3bd8f2b66b664f5fe4eab415226dabefe123afca0fbd7/logo.gif",
+        "default": "/160x30/fb78119c3c3b5404dea3bd8f2b66b664f5fe4eab415226dabefe123afca0fbd7/logo.gif",
+        "large": "/170x32/fb78119c3c3b5404dea3bd8f2b66b664f5fe4eab415226dabefe123afca0fbd7/logo.gif"
+      }
+    },
+    "agencyId": "VUQJDO",
+    "email": "kelly@kjrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "f2551118-9f92-4b06-94dc-46509961cb1d",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Reverse-cycle Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "438120580",
+  "bond": {
+    "display": "$2,240",
+    "value": 2240
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/9a0e89ff8de2491990f2143a5fd2d65d486caf42f192730b68f352ee459432b7/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "10 Dec 2026",
+    "dateDisplay": "10 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

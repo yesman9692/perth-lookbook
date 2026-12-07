@@ -1,0 +1,202 @@
+{
+  "prettyUrl": "property-apartment-wa-northbridge-445417764",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0466985008",
+    "website": "http://www.ausvisionrealty.com.au",
+    "phoneNumber": "0466985008",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Wayne Wei",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/bef2effa52b88bc8e5f7649031a6dae97b6a9fa07351f27dbca68759861e37f5/main.jpg"
+    },
+    "id": "3525292",
+    "email": "pm1@ausvisionrealty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "ROOM RENTAL - 🏙️ 16/89-93 Lake St, Northbridge WA 6003<br/><br/>Room of Modern apartment with great facilities and unbeatable CBD proximity.<br/><br/>The car park is available to rent for $30.00 per week, allocated on a first-come, first-served basis.<br/><br/>✨ Single Rooms – $450/week<br/><br/>Bright, comfortable room<br/><br/>Shared bathroom<br/><br/>Suitable for students or city workers<br/><br/>🏡 Apartment Features<br/><br/>Open‑plan living & kitchen<br/><br/>Air‑conditioning<br/><br/>Secure building<br/><br/>Walking distance to cafés, shops, river, and public transport<br/><br/>Close to CBD, TAFE, and colleges<br/><br/>Friendly environment for FIFO & working professionals<br/><br/>📅 Move‑in Ready<br/>Room are available now.<br/>Suitable for clean, respectful tenants.<br/><br/>📞 Interested?<br/>Contact us to arrange a viewing — flexible inspection times available.<br/><br/>✨ Comfortable rooms, great locations, and city convenience — secure your spot today!<br/><br/>📸 Note: Photos are for illustration purposes only!<br/><br/>✨ Don’t miss out on this fantastic opportunity! Contact us today to arrange a viewing.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "Room Rentals Available – Northbridge",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0466985008",
+      "website": "http://www.ausvisionrealty.com.au",
+      "phoneNumber": "0466985008",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Wayne Wei",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/bef2effa52b88bc8e5f7649031a6dae97b6a9fa07351f27dbca68759861e37f5/main.jpg"
+      },
+      "id": "3525292",
+      "email": "pm1@ausvisionrealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$450 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d9706bfa2afa02aec528d162cd26408257182704978db0347125e4f4a3d8110/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "16/89-93 lake street",
+    "locality": "Northbridge",
+    "postcode": "6003",
+    "suburb": "Northbridge",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.94543247,
+      "longitude": 115.85789838
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ausvisionrealty.com.au",
+    "address": {
+      "streetAddress": "G01-9 Leila Street",
+      "postcode": "6107",
+      "suburb": "Cannington",
+      "state": "WA"
+    },
+    "phoneNumber": "0412133535",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#a4222d"
+    },
+    "name": "Aus Vision Realty Group - CANNINGTON",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg",
+        "hero image": "/1536x800/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/main.jpg",
+        "default": "/160x30/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg",
+        "large": "/170x32/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+      }
+    },
+    "agencyId": "VMCFTZ",
+    "email": "info@ausvisionrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "ren129759",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Open Fireplace"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445417764",
+  "bond": {
+    "display": "$1,800",
+    "value": 1800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/ed175db9c3be547ebdcaef78f9f65dd979295c0132608f9fc9a2bbce76282557/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "06 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "11:00 AM",
+      "endTimeDisplay": "11:30 AM",
+      "startTime": "2026-12-09T11:00:00",
+      "endTime": "2026-12-09T11:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

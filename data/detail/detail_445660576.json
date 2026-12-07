@@ -1,0 +1,280 @@
+{
+  "prettyUrl": "property-villa-wa-mount+lawley-445660576",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0418152617",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0418152617",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Aimee Russell",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/a6efb74b6b3db6cbe9d2da6bf5d312f1f37017ba4ef43f7a0b28553928c18ab8/main.jpg"
+    },
+    "id": "2263518",
+    "email": "pm6@housesmart.com.au,leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This lovely two-bedroom, one-bathroom home is ideally positioned in a small, well-located complex, offering low-maintenance living with the convenience of Beaufort Street cafés, restaurants and shopping just a short stroll away.<br/><br/>The home features two generously sized bedrooms, with built-in robes to the main bedroom, and air conditioning to both the lounge room and master bedroom for year-round comfort.<br/><br/>The kitchen offers plenty of cupboard space, while large windows throughout the main living area allow an abundance of natural light to brighten the home. Outside, you'll find a private, easy-care courtyard, perfect for enjoying some fresh air.<br/><br/>Property Features:<br/><br/>Two spacious bedrooms, one with built-in robes<br/><br/>One bathroom<br/><br/>Air conditioning to the lounge room and master bedroom<br/><br/>Kitchen with ample cupboard space<br/><br/>Light-filled main living area<br/><br/>Private, low-maintenance courtyard<br/><br/>Lock-up garage<br/><br/>Additional parking bay for each unit in Astor Lane, with all-day parking permitted<br/><br/>Additional parking available at the front of the complex<br/><br/>Located in a sought-after area, you'll love having Beaufort Street's popular cafés, restaurants and shopping facilities within easy walking distance.<br/><br/>Don't miss out on this fantastic lifestyle opportunity!<br/><br/>No pets permitted.<br/><br/>Please register your interest online to arrange a viewing.",
+  "showAgencyLogo": true,
+  "title": "Enjoy the Lifestyle – Convenient Beaufort Street Location!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0418152617",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0418152617",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Aimee Russell",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/a6efb74b6b3db6cbe9d2da6bf5d312f1f37017ba4ef43f7a0b28553928c18ab8/main.jpg"
+      },
+      "id": "2263518",
+      "email": "pm6@housesmart.com.au,leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$610 per week"
+  },
+  "propertyType": "villa",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/57ee5f0f9e1c7db5ca903f528e826859de8401d08fd50019b453b7a67cb3fb62/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/251821da806f8f92bd875d0ac5bfedf33b184049bf75b31b38d66727d605d732/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a668dbb25fc25269c7798ce0976d63039e625f8a9cc3e5fea3ce23d9bd7736be/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ad2e29ad8eb670dc0386bc73a99ac3ced70d1f481ec6788a6197f3b879ac23ae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3bc4f795faece33ebe84ffd7effa48a6e20482b833c11aeb8c018118f9fcb93d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ff1331c4bc7de79ebec28ff90bc4446631844e1d023aa4441711754443a2a3d3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/56c65fa69ff652e9a332087fff07921a652702754edef7d23dd3c2fc72ccb828/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b73bbbdf1acf388148a0dafe8805395f05730609781a0471ad5153d257c598a2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9f19a495ee29c33ddc22e0d196904611f65c80fb346c175023adb4ff9600e8eb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e4ef3d39d6976c4cc2d4822346200bf1433056b9af362291ddd5dd1d8c28cfac/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e4afc3f0ed77da53d1e664fac7789d3ff59b386d766d9aa513bcd49a8c049c85/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/93def6e691adebb7242d9e3e1893698859d7ad216a6759bbc96f2c8bc9376f2a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4c718793de4e1dc380c6b24ba7059d19c2a5d95e52346d2e2bee30bb14b7f519/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/70827a5a41ddbba5c76978f3b2d5ae9b174511881e89864dfa9b99d1c4eb03a9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9b2174beb825d93fcaf602803d46df9eb9925ac2dc76478fb8ecc6bd8b29cb9e/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "11/6-8 Field Street",
+    "locality": "Mount Lawley",
+    "postcode": "6050",
+    "suburb": "Mount Lawley",
+    "postCode": "6050",
+    "location": {
+      "latitude": -31.93310048,
+      "longitude": 115.87214008
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6942598",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard",
+        "Fully Fenced",
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Living Areas: 1",
+        "Split-system Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445660576",
+  "bond": {
+    "display": "$2,440",
+    "value": 2440
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/b7233cf0b0597683410d01c38c8cb731e8a00d183033da2bc85ddbb9f72d39cc/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "10:15 AM",
+      "endTimeDisplay": "10:30 AM",
+      "startTime": "2026-12-09T10:15:00",
+      "endTime": "2026-12-09T10:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "prettyUrl": "property-unit-wa-leederville-445666628",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0487878658",
+    "website": "http://www.pearlpropertyco.com.au",
+    "phoneNumber": "0487878658",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Kerry Crosswell",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/c08244118b6ab8a88fbbe03640147e124979e465175f92e83c84743538258201/main.jpg"
+    },
+    "id": "3672488",
+    "email": "leasing@pearlpropertyco.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Offering excellent value in a sought after Leederville location. Unit 2 Carr Place, Leederville is available on 22nd January and Unit 6 available on 27th January, both at $550.00 per week. These neat and well maintained one bedroom, one bathroom units offer comfortable, low maintenance living just moments from cafes, restaurants, public transport, and local amenities.<br/><br/>Property Features:<br/>- 1 spacious bedroom<br/>- 1 ensuite bathroom<br/>- Allocated parking space<br/>- Open plan living and dining area<br/>- Split system air conditioner<br/>- Communal gardens<br/>- Unit 2 Convenient ground floor location<br/>- Unit 6 First floor<br/>- Low maintenance living<br/><br/>Location Features:<br/>- 5 min walk to Oxford Street cafes, restaurants and bars<br/>- 6 min walk to Leederville Village shopping precinct<br/>- 11 min walk to Leederville Train Station<br/>- 7 min drive to Northbridge<br/>- 10 min drive to Kings Park and CBD<br/>- Easy access to Mitchell Freeway and public transport<br/><br/>Terms of Lease:<br/>- Date Available: Unit 2 from 22/01/2027 & Unit 6 from 27/01/2027<br/>- Length of Lease: 12 months minimum <br/>- Rent: $550.00 Per Week<br/>- Unfurnished (white goods also not included)<br/><br/>** Virtual furniture, styling and/or image enhancements in this advertisement may be created using AI technology and are intended for marketing purposes only.<br/><br/>** Please be aware that our office does not accept 1Form applications.<br/><br/>** If you are using either http://www.realestate.com.au , http://www.reiwa.com or http://www.domain.com.au , simply select ‘Contact/Email Agent’ and enter your details. By registering your details using either method above, you will be instantly informed of any updates, changes or cancellations for your property appointment.<br/><br/>*** PLEASE NOTE: if you do not register online we cannot notify you of any time changes or cancellations to inspections without notice.<br/><br/>TO INSPECT/REGISTER THIS PROPERTY: Please click on the button ‘Book an inspection time’ enter your details and choose an appointment time. In the case of NO registered tenants – then this viewing may not go ahead. Please EMAIL US to make a more suitable time to view this property.",
+  "showAgencyLogo": true,
+  "title": "Comfort & Convenience in the Heart of Leederville - Unit 2 and Unit 6 Available in January!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0487878658",
+      "website": "http://www.pearlpropertyco.com.au",
+      "phoneNumber": "0487878658",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Kerry Crosswell",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/c08244118b6ab8a88fbbe03640147e124979e465175f92e83c84743538258201/main.jpg"
+      },
+      "id": "3672488",
+      "email": "leasing@pearlpropertyco.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6fe213575239ce6f585c5597eca7bf38cc0d742014fcd2e54ef8b4deaafcc6ad/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/165dbbed16dbd8152a8d757b2f64c80579124313738aec2402f05ef823125ed1/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "2/167 Carr Place",
+    "locality": "Leederville",
+    "postcode": "6007",
+    "suburb": "Leederville",
+    "postCode": "6007",
+    "location": {
+      "latitude": -31.93773661,
+      "longitude": 115.84569071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.pearlpropertyco.com.au",
+    "address": {
+      "streetAddress": "15 Forrest Rd",
+      "postcode": "6025",
+      "suburb": "Padbury",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9308 8999",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#287bd7"
+    },
+    "name": "Pearl Property Co",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2d1f72ca450e01c018f730817d2c6e714f66e33b3710dd074b06869543bb33bf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2d1f72ca450e01c018f730817d2c6e714f66e33b3710dd074b06869543bb33bf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2d1f72ca450e01c018f730817d2c6e714f66e33b3710dd074b06869543bb33bf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/28050a6756326df476daa8912cfa053e2c7963cf2a82c2f0696834e9b154b611/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2d1f72ca450e01c018f730817d2c6e714f66e33b3710dd074b06869543bb33bf/logo.jpg",
+        "hero image": "/1536x800/28050a6756326df476daa8912cfa053e2c7963cf2a82c2f0696834e9b154b611/main.jpg",
+        "default": "/160x30/2d1f72ca450e01c018f730817d2c6e714f66e33b3710dd074b06869543bb33bf/logo.jpg",
+        "large": "/170x32/2d1f72ca450e01c018f730817d2c6e714f66e33b3710dd074b06869543bb33bf/logo.jpg"
+      }
+    },
+    "agencyId": "PGBHIL",
+    "email": "anita@pearlpropertyco.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "IRE6358418",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445666628",
+  "bond": {
+    "display": "$2,200",
+    "value": 2200
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/72b6d2bc111ab487f51c65ad3b3e69bb919413291fd68e6601d723a9c6731ce5/image.png"
+  },
+  "dateAvailable": {
+    "date": "22 Jan 2027",
+    "dateDisplay": "22 Jan 2027"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "4:45 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-12-09T16:45:00",
+      "endTime": "2026-12-09T17:00:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

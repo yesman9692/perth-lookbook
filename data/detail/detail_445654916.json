@@ -1,0 +1,229 @@
+{
+  "prettyUrl": "property-house-wa-northbridge-445654916",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0423912928",
+    "website": "http://www.myrealtyplus.com.au",
+    "phoneNumber": "0423912928",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Oliver Locke",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+    },
+    "id": "3672720",
+    "email": "oliver@myrealtyplus.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Modern 2 bedroom 1 bathroom fully furnished and equipped ground floor unit in a secure complex. Unbeatable location within walking distance to the Perth CBD, Northbridge cafe/restaurant strip, entertainment and public transport.<br/><br/>Featuring:<br/>- 2 Large bedrooms (beds included).<br/>- Open plan kitchen/dining and spacious lounge.<br/>- Modern kitchen with new appliances.<br/>- Separate laundry.<br/>- Separate toilet<br/>- Low maintenance court yard.<br/>- Split system air-conditioner.<br/>- 1 Undercover car bay.<br/><br/>Don't miss out on this terrific opportunity to lease this property. It has everything you want and need!<br/>Register your interest with Oliver Locke<br/>oliver@myrealtyplus.com.au",
+  "showAgencyLogo": true,
+  "title": "FURNISHED & EQUIPPED IN A SECURE COMPLEX",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0423912928",
+      "website": "http://www.myrealtyplus.com.au",
+      "phoneNumber": "0423912928",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Oliver Locke",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+      },
+      "id": "3672720",
+      "email": "oliver@myrealtyplus.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$725 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/be8e71cde031a0a88ab9a3d04ae69124b4f4927a4bd69faff32127daf20a3883/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6fbef49f69f4b24c49993ee2dbe35311362f083e3cffd5ba9658cba9b1b4a008/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a3b8ff3d3575d784b46cc7cb005286c1287f16dea04c32ac920b20467efc4cc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1059dd25d9117005e8e99c280dbadee310c42b6b3fddb78950de031c0943ba8b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b573a69e3df7b1fc66d885b6854a66ba498992873b97c095dc48213778145018/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c1bca4bbc417a6bb96033ee6f3641e9cbe2f9e0047deb17927b152a9162a5a5b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ba82cf0ffbd1c14e087d4513116bdfaa84129021e192e258fce1763482111bb1/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "5/120 Lake Street",
+    "locality": "Northbridge",
+    "postcode": "6003",
+    "suburb": "Northbridge",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.94475003,
+      "longitude": 115.85931002
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.myrealtyplus.com.au",
+    "address": {
+      "streetAddress": "96/262 Lord Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6102 6696",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "My Realty Plus - PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "hero image": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg",
+        "default": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "large": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+      }
+    },
+    "agencyId": "OTEKCP",
+    "email": "pm@myrealtyplus.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "p_01a23589-beb6-7b76-a8bc-56c6efa9edda",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard",
+        "Fully Fenced",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445654916",
+  "bond": {
+    "display": "$2,900",
+    "value": 2900
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a6986f001a89e0af9a3bf5046e270b6c4321295f4b77095a96003a2f24d76845/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:15 PM",
+      "startTime": "2026-12-09T12:00:00",
+      "endTime": "2026-12-09T12:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

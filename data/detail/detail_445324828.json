@@ -1,0 +1,218 @@
+{
+  "prettyUrl": "property-unit-wa-victoria+park-445324828",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0448361155",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0448361155",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Samantha Kirwan",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ff28e40e20a67a2fbb59a1d4a3c29d509bf8c140b051d4ebb48c0764f19b2edb/main.jpg"
+    },
+    "id": "2737710",
+    "email": "pm8@housesmart.com.au,leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Welcome to this stunning 1-bedroom, 1-bathroom apartment, where modern living meets unparalleled convenience. <br/>One spacious bedroom <br/>One well-appointed bathroom <br/>Functional kitchen <br/>Inviting balcony to enjoy the fresh air <br/>Single secure dedicated parking bay <br/>The Features: Efficient gas cooktop for your culinary needs <br/>Easy-care timber laminate flooring for a stylish touch<br/>Access to a common outdoor entertaining area with a swimming pool, perfect for relaxation and gatherings <br/>Convenient coin-operated laundry facilities <br/>Security is paramount in this complex, ensuring your peace of mind <br/>The Area: Located within walking distance to charming cafes <br/>Easy access to Curtin University and the Perth CBD, making it perfect for students and professionals alike <br/>This apartment is your gateway to a comfortable and convenient lifestyle.",
+  "showAgencyLogo": true,
+  "title": "Convenient location 1 by 1",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0448361155",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0448361155",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Samantha Kirwan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ff28e40e20a67a2fbb59a1d4a3c29d509bf8c140b051d4ebb48c0764f19b2edb/main.jpg"
+      },
+      "id": "2737710",
+      "email": "pm8@housesmart.com.au,leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2a3bab2c0475789712241ef05b5e4bb33f582cb7d84435ef1e9574f796d7c117/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ba131591d08202db8c9515e23eaed498b19dc68517126091ce1c4b3a06147c38/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fdb12bf05ce2416e96c5a334eae0f688c3b7480b8ad2c2b44b50fd99f150716e/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bd54fc694d6fda883b37d1580bd072c79511a857a7cad3c546170379f8bb85b6/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7ee36d3d6f6258c270d9d52d3e2b982e9c9a94f4fa07b0a48808b940afc41f86/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f7235adde660fdb6f59c5a6fb5ab04542b9e7fa85329efa6cacb789f98858567/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d1d902443e0fee8af90d83e9ebe685de57b2797bb28be63e5ff6b4dbf3586282/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/98201e59858e92e7ff80cd437d26965f644f68affe29c493b10289178fcba476/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "709/69 King George Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97811557,
+      "longitude": 115.88943107
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6870472",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445324828",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/97bb0c23013d46d4f7c89f381102e643ac0863814637be0b390c8efd65ae77e2/image.png"
+  },
+  "dateAvailable": {
+    "date": "31 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

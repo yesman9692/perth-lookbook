@@ -1,0 +1,271 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-445591048",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0893782555",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0893782555",
+    "powerProfile": false,
+    "name": "Sonny Brown",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "4028328",
+    "email": "leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Positioned in a convenient Perth CBD location, this modern one-bedroom apartment offers comfortable, low-maintenance living with a neutral colour scheme and practical layout.<br/><br/>Featuring an open-plan living and dining area, a well-appointed kitchen with ample cupboard space, and split-system air conditioning for year-round comfort. The living area opens onto an enclosed balcony fitted with roller blinds, providing additional space to relax.<br/><br/>Property Features:<br/><br/>Unfurnished one-bedroom, one-bathroom apartment<br/><br/>One secure undercover car bay<br/><br/>Open-plan living, dining and kitchen area<br/><br/>Split-system air conditioning<br/><br/>Good-sized kitchen with ample cupboard space<br/><br/>Electric oven and hot plate<br/><br/>Bathroom with vanity, shower, toilet and laundry trough<br/><br/>Enclosed balcony with roller blinds<br/><br/>Conveniently located close to Perth CBD amenities, cafes, restaurants, public transport and local shopping, this apartment is ideal for those seeking a convenient city lifestyle.",
+  "showAgencyLogo": true,
+  "title": "MODERN ONE-BEDROOM APARTMENT IN A GREAT CITY LOCATION",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0893782555",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0893782555",
+      "powerProfile": false,
+      "name": "Sonny Brown",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "4028328",
+      "email": "leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$660 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b013de768240ca4ed98aa7aae1136cc5b53406b633682db1a0daeef0cd1fcf97/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/09e533cf19b9256c46e94add8f78e5e7696d6a56ac8b9659c4804cc180b3ee3e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c9cf380bbf1c27a6bdc001df28b6e017083382f15a5b22401287aab105865117/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8a875758f6275b37c0873d706e3b8996c0c1ddef41ccb984e49a92c98ca88204/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3dc668abaa7362a8857ab070f76f3ef718914d3bd8040796f920dfe63a058c71/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/237d95acc3cec1f087c3344a4ccca436682723525710f77281e6b8e31bd52de0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8acfaf5b8d686555b36f0153709d00bad5f940d67f4d53ed6301102da99c0703/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/863813a50ede390ac5f944d9205f563e0d658e6d2dbdbde842031bd38b4c9456/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/46700dfbf677603213df3347e214095896fff1b9fd0b71b10d40535269fb7897/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5c50fde8cc2d3c934fd0ce0361ebdd1a1b156bedfd4975551c84257cfd5c4236/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/81c514fec86c92e70ab574f182a49dfe2cae3f5296dd1b92797ef238291cf444/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c4f8831c6f0bb5ebad8c5cc37565b58b528a01994990ec0c3b6f920872771638/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a02651f2f040abdbc9d8ae0ee0a7045acd8f33d14cc963839295851946f5f043/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f2614bd75e797f40d490251568603659381fde548677f4e988687dcf484ddd7f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ae195cc0e99bd14859e061ec0bfb4ba328fde5f3a60d074d896e43de7b8e604f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c7c034d893758869bf635e675df041c9ee6798abc5d301e0ba2b55a5b3111615/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/30ed3b33feee6fb570a68e7129fc6c13fd7cbe00584bcdbf2b89628b552cfffc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a69a5c1af885bcd4ce888c0148d83a7f9633e1c19f4ed23b9ed40740eb88f0ef/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/76da97d10ac9176155b275434af6e3b4c06dd86fc03acb5cde14a3c894479fd5/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "67/154 Newcastle Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94700769,
+      "longitude": 115.86366721
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "IRE6144301",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445591048",
+  "bond": {
+    "display": "$2,640",
+    "value": 2640
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/e7b729ed0e8b2539cf43b9901f259e6df3874fb61ddded0358476ccb7f3bd9e2/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "16 Dec 2026",
+    "dateDisplay": "16 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

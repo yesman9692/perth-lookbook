@@ -1,0 +1,237 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445298052",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0466985008",
+    "website": "http://www.ausvisionrealty.com.au",
+    "phoneNumber": "0466985008",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Wayne Wei",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/bef2effa52b88bc8e5f7649031a6dae97b6a9fa07351f27dbca68759861e37f5/main.jpg"
+    },
+    "id": "3525292",
+    "email": "pm1@ausvisionrealty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "ROOM RENTAL - 🏙️ East Perth – 37/259–269 Hay St, WA 6004<br/><br/>Room of Modern apartment with great facilities and unbeatable CBD proximity.<br/><br/>The car park is available to rent for $30.00 per week, allocated on a first-come, first-served basis.<br/><br/><br/>✨ Single Rooms – $425/week<br/><br/>Bright, comfortable room<br/><br/>Shared bathroom<br/><br/>Suitable for students or city workers<br/><br/>🏡 Apartment Features<br/><br/>Open‑plan living & kitchen<br/><br/>Air‑conditioning<br/><br/>Secure building<br/><br/>Swimming pool access<br/><br/>Walking distance to cafés, shops, river, and public transport<br/><br/>Close to CBD, TAFE, and colleges<br/><br/>Friendly environment for FIFO & working professionals<br/><br/>📅 Move‑in Ready<br/>Room are available now.<br/>Suitable for clean, respectful tenants.<br/><br/>📞 Interested?<br/>Contact us to arrange a viewing — flexible inspection times available.<br/><br/>✨ Comfortable rooms, great locations, and city convenience — secure your spot today!<br/><br/>📸 Note: Photos are for illustration purposes only!<br/><br/>✨ Don’t miss out on this fantastic opportunity! Contact us today to arrange a viewing.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "Room Rentals Available – East Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0466985008",
+      "website": "http://www.ausvisionrealty.com.au",
+      "phoneNumber": "0466985008",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Wayne Wei",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/bef2effa52b88bc8e5f7649031a6dae97b6a9fa07351f27dbca68759861e37f5/main.jpg"
+      },
+      "id": "3525292",
+      "email": "pm1@ausvisionrealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$425 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/628653cb15609d497f013685c1dc1982a1df958de30938d3bbf4b4456617ca7e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6654238be3c2226130832c5f799611c8d1a5a9c2c7e0311f73d3868986cec9c8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/035539cd3279ce860ad5eb8af4fec0741dd0473136bf1b43a4a21080b1853d52/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fdbf995066fc67bb120c4171fd31b9ec302b10de42c2b980d3d1088a66407389/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6062a148ff273a9a81d45e183959b05b1c9da1e1ec762a6577ee3a6770872288/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4dd915eb33335736a4a1e6912a63fa7863e1044077e63d70a49876e82bf8bcce/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/14883d5b99f960faa796cf421433a948fff5f42565610ebb6157f1650a4d3d29/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a3e9c413b9e208320521afa2075318f8ad58c393305166841d606c9da9d33afd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ff17c0d6b2095936bec85cd40e89de6e16d26d14a64964f5c29dce6b33da0b00/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d68ba4ee1a1bf9e3cc86f76deca81f57ea6e16b13b100bc0eed7c4f8c23e1af3/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "37/259-269 Hay street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95835758,
+      "longitude": 115.87058379
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ausvisionrealty.com.au",
+    "address": {
+      "streetAddress": "G01-9 Leila Street",
+      "postcode": "6107",
+      "suburb": "Cannington",
+      "state": "WA"
+    },
+    "phoneNumber": "0412133535",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#a4222d"
+    },
+    "name": "Aus Vision Realty Group - CANNINGTON",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg",
+        "hero image": "/1536x800/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/main.jpg",
+        "default": "/160x30/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg",
+        "large": "/170x32/1ca402a93112024e17c4af2f8d9893fa16745248fcb0c9053f7e52d68aa3e68d/logo.jpg"
+      }
+    },
+    "agencyId": "VMCFTZ",
+    "email": "info@ausvisionrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "ren129364",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445298052",
+  "bond": {
+    "display": "$1,700",
+    "value": 1700
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/7a299e6423040109390ab703d910fcee62d961d918d68593382b6b39c52a6029/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "21 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,276 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-445338368",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 6118 1628",
+    "website": "http://www.austpro-properties.com.au",
+    "phoneNumber": "08 6118 1628",
+    "powerProfile": false,
+    "name": "Austpro Leasing Team",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "2878298",
+    "email": "leasing@austpro-properties.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Experience luxury inner-city living in this one-bedroom apartment on Level 6 of the Victoria Apartments, offering a perfect blend of comfort and style. The open-plan living and dining area features timber flooring and a Juliet balcony with city views. The kitchen is equipped with granite countertops, stainless steel appliances, and plenty of storage space.<br/><br/>The spacious bedroom includes mirrored built-in robes, while the fully-tiled ensuite boasts a stone vanity and semi-frameless shower. Ducted air-conditioning ensures year-round comfort, and a separate laundry adds convenience.<br/><br/>Residents also enjoy secure underground parking, a private storeroom, and access to a communal garden and courtyard.<br/><br/>Features:<br/><br/> - One-bedroom, one-bathroom apartment<br/><br/><br/><br/> - Open-plan living with Juliet balcony<br/><br/><br/><br/> - Granite kitchen with stainless steel appliances<br/><br/><br/><br/> - Timber flooring and recessed ceiling<br/><br/><br/><br/> - Fully tiled ensuite with stone vanity<br/><br/><br/><br/> - Ducted air-conditioning and separate laundry<br/><br/><br/><br/> - Secure parking and private lock-up storeroom<br/><br/><br/><br/> - Communal garden and courtyard<br/><br/><br/><br/>Location (approx.):<br/><br/> - 250m to Royal Perth Hospital<br/><br/><br/><br/> - 300m to Langley Park<br/><br/><br/><br/> - 990m to Elizabeth Quay<br/><br/><br/><br/> - 1.2km to Perth Underground Station<br/><br/>Property Code: 2141<br/>",
+  "showAgencyLogo": true,
+  "title": "Luxury Inner-City Living | Level 6 One-Bedroom Apartment | Victoria Avenue, Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6118 1628",
+      "website": "http://www.austpro-properties.com.au",
+      "phoneNumber": "08 6118 1628",
+      "powerProfile": false,
+      "name": "Austpro Leasing Team",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "2878298",
+      "email": "leasing@austpro-properties.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9aab3eac3e1817a135f656b066afe1b8c99a69d30e563bd786620845321fd9f6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1edc394a82d52903a1a328da7f9681ae3a6144178c89460875aa0b6f0568e6f7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ba089d9c0115c274352321483b236ed396f7553cfdc4f43958e8b3a8ff49d18f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2a5d717a72aacd4cac2eef15be472910f7180e77bd9c236dd177afc4c1a27c80/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19923dd382d99fea5aae2fdbac261bcfd74b87ddaf262f429857c02c00a7470b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8d04500085d2d383330db43c4c988a4e4e722cf507ff87d830e86005d83f67a4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/71912c773e0bf608181a5449341a9f187a79f468cefa1882927b284983ae75d7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e6d7b806f4cfa6fbdcc594b83b087717aaaeed7b7fdd2d04a6f507e50958f05e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b7bd6d6ce7a6690d7210d45c38501c5011a37cce8433543f3337b43e2e204ff0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fd895ee2ab190b2dbd2c5de4a907050d8e5f8911a68486da088bebe50ca75734/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7a03c445a42a4848742d511680b498422ebf5834d66cca98b11e0b097643714b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/73e2398cb81086f4cb089b287cf3b198dcb75c23ba9e47571699cf6d3d20b55b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9a369eb4adc512e9a8e630cea6f72b7f127576fcc14c9c337b4ae08d0bc9a7c7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3dfb0e4ae72a30d24689f5852cd1958cb2b6a3e59458e8052ebcf9ed8f9bf0b5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6e6791718358e1481a59abd03c73525e57da94fa473f11ee4d3f98c925f420b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/942fe12021b2042cab345833cc58f4032659a607e9458f7fe0d77f4ac1cdf18d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/13af86e1cee15692002fe398257395bfa244e19f88710aa249f161a0d626b4f7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d08bace2588054fb617fdf1b988d17b6433d483b7a27f7ea701cf6650cfd81da/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b7a9dbce35be8069e743d694db460434fe7cc75ebf18ed9d5c4324d450f8db83/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/63fdcc4fd0842011f524cbf38aa8d0e739b519249298162274b9eb5eeeeeaf06/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d9f2c7f680dd3256fa2396da37e582a32722ac132c8ebba58c0ea414bda3d0fb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/328f9419de9a30419e4dd5be346bf700746ce94dd54476c879d30bd85794e33a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "Unit 604/9 Victoria Avenue",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95710252,
+      "longitude": 115.86532868
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.austpro-properties.com.au",
+    "address": {
+      "streetAddress": "8/135 Riseley Street",
+      "postcode": "6154",
+      "suburb": "Booragoon",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6118 1628",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#4e008e"
+    },
+    "name": "Austpro Properties",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/3fe7e94eca469592ffbed2d6e4ba1b44b2547abde1f0c47fc3e258ba3b5b3ccf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/3fe7e94eca469592ffbed2d6e4ba1b44b2547abde1f0c47fc3e258ba3b5b3ccf/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/3fe7e94eca469592ffbed2d6e4ba1b44b2547abde1f0c47fc3e258ba3b5b3ccf/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/3fe7e94eca469592ffbed2d6e4ba1b44b2547abde1f0c47fc3e258ba3b5b3ccf/logo.jpg",
+        "default": "/160x30/3fe7e94eca469592ffbed2d6e4ba1b44b2547abde1f0c47fc3e258ba3b5b3ccf/logo.jpg",
+        "large": "/170x32/3fe7e94eca469592ffbed2d6e4ba1b44b2547abde1f0c47fc3e258ba3b5b3ccf/logo.jpg"
+      }
+    },
+    "agencyId": "TESHSI",
+    "email": "info@austpro-properties.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "austpro_1_1697",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445338368",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/3ecc594c853808d5e9d1bbeb7b659ba31517cbcc1fbfb1fb7faa1a257ccfcc08/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "03 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

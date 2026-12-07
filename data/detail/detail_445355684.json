@@ -1,0 +1,244 @@
+{
+  "prettyUrl": "property-unit-wa-maylands-445355684",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0418152617",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0418152617",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Aimee Russell",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/a6efb74b6b3db6cbe9d2da6bf5d312f1f37017ba4ef43f7a0b28553928c18ab8/main.jpg"
+    },
+    "id": "2263518",
+    "email": "pm6@housesmart.com.au,leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Freshly painted and ready to enjoy, this unfurnished one-bedroom, one-bathroom unit offers low-maintenance living in a secure complex, ideally located within walking distance of Maylands Train Station, local cafés, and restaurants.<br/><br/>Situated on the fifth floor, the unit features an open-plan kitchen, living and meals area, complemented by a split-system air conditioner in the bedroom for year-round comfort. Step out onto the private balcony and enjoy the great views!<br/><br/>Residents can also take advantage of the complex's facilities, including a communal swimming pool and tennis court.<br/><br/>Property Features:<br/><br/>One bedroom<br/><br/>One bathroom<br/><br/>Freshly painted throughout<br/><br/>Unfurnished<br/><br/>Open-plan kitchen, living and meals area<br/><br/>Gas cooktop<br/><br/>Split-system air conditioning to the bedroom<br/><br/>Private balcony with great views<br/><br/>One allocated car bay<br/><br/>Secure complex with lift access<br/><br/>Communal swimming pool and tennis court<br/><br/>Low-maintenance living<br/><br/>Location Highlights:<br/><br/>Walking distance to Maylands Train Station<br/><br/>Close to local cafés, restaurants and shops<br/><br/>Convenient access to public transport<br/><br/>Please note: No pets will be considered.<br/><br/>Please register your interest to arrange a viewing of this conveniently located unit!",
+  "showAgencyLogo": true,
+  "title": "Freshly Painted Fifth-Floor Gem with Balcony Views",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0418152617",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0418152617",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Aimee Russell",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/a6efb74b6b3db6cbe9d2da6bf5d312f1f37017ba4ef43f7a0b28553928c18ab8/main.jpg"
+      },
+      "id": "2263518",
+      "email": "pm6@housesmart.com.au,leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$530 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e02dfe5d3b83948e799b9f3c66bb50ffdb7a70b8996ef6689e3a331cb4fc5d50/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6fd3dd54082ef6780b638965e5ca3e828324033e0a9d774c17bf61911c766db7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bfa4f98fba17882f003ccee11a6c9293806511e82e7a8a995e42974b071e7102/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8b47b7a4ee4b87cde518c401907fefccfdcb2ef844f1eb306dd8451ca166526e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/253e89f76ed0fd845492126ebe836538019fd94acdd128fb06cdda4e3a340153/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4685dc66a2e1b69358176a5249502fc2e6b5ab20876d849f48f6bd531ee6626a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40d7c5e8f6ecea97b5e1ea57e8f0a16f3c456e619021496c9be0755965065725/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e526dc0be2150cfa2cc4a3361d559c2a1bb226c1d86a5e775651b4a53d36dc1f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ffb4345b4e9b2c82f148b2a2efe48e0f0b9b4bfe6515fe1b6324950081a0d819/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2af7b990cf56f73264a06c62c742f69960303f7bc5b80f8e08dbfdfed70fa8e3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f4d76d97a6ccd9bdee8732f32c1c85056c84c2527548afaab2a225d915f37f8f/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "505/36 Tenth Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.92437542,
+      "longitude": 115.891252
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "IRE5343536",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Living Areas: 1",
+        "Split-system Air Conditioning",
+        "Split-system Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445355684",
+  "bond": {
+    "display": "$2,120",
+    "value": 2120
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c61f9a7978fc6841d791b900d28b1d94f6349dbc788a3b02ad47f6c26ff0a398/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "06 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

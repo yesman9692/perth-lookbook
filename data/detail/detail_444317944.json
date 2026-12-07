@@ -1,0 +1,215 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-444317944",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "powerProfile": false,
+    "name": "Stacey",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3768128",
+    "email": "perthcity@yugo.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Discover your fully furnished studio apartment. Rent is all-inclusive covering your utilities, high-speed Wi-Fi and 24/7 support, so you can focus on study and student life without extra stress.<br/><br/>Located in the heart of Perth, Yugo Perth City is an award-winning, purpose-built student accommodation designed for comfort, convenience and community. <br/><br/>Enjoy a range of spaces to study, socialise and recharge: dedicated study areas, lounges, a cinema room, rooftop terrace and a fully equipped gym.<br/><br/>With secure entry, on-site staff, nearby shops and transport, and Perth’s city lifestyle on your doorstep, Yugo Perth City is the perfect base for your university journey.<br/><br/>Disclaimer: Accommodation at Yugo Perth City is available to enrolled students only, and proof of enrolment is required to secure a tenancy. Information provided is general in nature and subject to change. Prospective residents should make their own enquiries to verify its accuracy.",
+  "showAgencyLogo": false,
+  "title": "Student Living in the Heart of Perth",
+  "listers": [
+    {
+      "powerProfile": false,
+      "name": "Stacey",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3768128",
+      "email": "perthcity@yugo.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$679 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://img.youtube.com",
+      "name": "video",
+      "id": "caZliTucZiI",
+      "video": true,
+      "uri": "/vi/caZliTucZiI/0.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/06bc93bc3018b9cfdf5e33f76c7da4e3289e1db98c26ead32251dca08f01bc68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/73963e6834b79eefc98b061a66c5cc223df3f20dfb7cb2013bc8fa6c5aabd067/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/72809fdfd754367ae20464ffd9bebef00c846d4e4b7eab790f72044431cf057a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5d5b84b827f0ae61bcb1d37427c09d45404941dcdb326a5e630a1f4c961d8754/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6b1c579db84c53d88c4d8824cde0cf375992ac1803abcd29e1730845d913622d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6b7f54cb4f1d67978f2d8c150394e9b6edffb401dd6dd1b5c1ebe4f0893ee99/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/af25aec24aa505863300f0b39ab6ce902f662f31c1b61961fda388ac2f65ea3f/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "308/89 Stirling Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94955814,
+      "longitude": 115.86366881
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "511 Church St",
+      "postcode": "3121",
+      "suburb": "Richmond",
+      "state": "VIC"
+    },
+    "phoneNumber": "1300134174",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#333F48"
+    },
+    "name": "Property Owner",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "default": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "large": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+      }
+    },
+    "agencyId": "TFKZUA",
+    "email": "customercare@reasupport.zendesk.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "88fa2c86-a395-4170-bce1-510f302a1f1f",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Outdoor Entertaining Area",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "444317944",
+  "bond": {
+    "display": "$2,716",
+    "value": 2716
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/045280f31a9e3f3c37023327f0cd82aa7b941e306c583d02c5bdd263a8bdeac4/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "13 Jul 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

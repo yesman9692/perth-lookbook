@@ -1,0 +1,256 @@
+{
+  "prettyUrl": "property-apartment-wa-highgate-445661428",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0433112116",
+    "website": "http://www.realstarproperty.com.au",
+    "phoneNumber": "0433112116",
+    "powerProfile": false,
+    "jobTitle": "Principal & Licensee",
+    "name": "Patricia Tay",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/c1759c39d98bcfa4fbab81e740ed8c026ca7dab2e408e126c3d05aade961caa9/main.jpg"
+    },
+    "id": "2562942",
+    "email": "patricia@realstarproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Enjoy the ultimate inner-city lifestyle in this ground floor one-bedroom apartment with an oversized private courtyard, perfectly positioned in the heart of Highgate.<br/><br/>Located within St Marks Apartments, on the corner of Harold and Stirling Streets and right in the centre of the vibrant Beaufort Street Cafe Strip, this home places cafés, restaurants, retail and entertainment at your doorstep — with Northbridge and Perth just minutes away.<br/><br/>Apartment Features:<br/>• Spacious bedroom with built-in robe<br/>• Large private courtyard – perfect for outdoor living<br/>• Modern kitchen with stone benchtops & stainless steel appliances<br/>• Split-system air conditioning<br/>• Dryer included<br/>• 1 x covered car bay<br/>• 1 x secure storeroom<br/><br/>Resort-Style Facilities Include:<br/>• 21m heated swimming pool<br/>• Poolside lounge & BBQ area<br/>• Fully equipped gym<br/>• Sauna<br/>• Pool table / entertainment area<br/>• Indoor family room & meeting room<br/>• Multiple hotel-style lobby spaces with comfortable seating<br/><br/>This is low-maintenance, resort-style living in one of Perth’s most sought-after lifestyle precincts.<br/><br/>Available 11-Dec-2026<br/><br/>Note: We have a 'shoes outside' policy for home opens. Thank you.",
+  "showAgencyLogo": true,
+  "title": "1 Bedroom Studio with Facilities",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0433112116",
+      "website": "http://www.realstarproperty.com.au",
+      "phoneNumber": "0433112116",
+      "powerProfile": false,
+      "jobTitle": "Principal & Licensee",
+      "name": "Patricia Tay",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/c1759c39d98bcfa4fbab81e740ed8c026ca7dab2e408e126c3d05aade961caa9/main.jpg"
+      },
+      "id": "2562942",
+      "email": "patricia@realstarproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$675 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3c626b7b42a1b3a729f93b14fdbed25d6a6d201822e85667937317d82542039c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f686a80f824c691ad6807d2d98c58262a92506e7afd82063240ecd462416eba6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c33e35c671410d3c2511e0e4df21b97e08b55cee078f6d8a57c16e80ce398e89/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/72f85d732fc319783240d48737bad92fc866c69e5c82f6f596bb0b7708a21f80/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6e4e6e7d32805e9114edd97ab04f0e8c5b31b5825bb4177dfd08be5d4239d39d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/553da187ca89102437be56b9951aaeebfa23bf394cdc4cf4873a356ed87cf26c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/42aae4977a767561e8b89964c4798c0ea28a3ff337f9d2c06b5e87d709fda7cb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b00112477114aaafafc0ea5cbcb8e8722aac2f996aa9645115ff3925113a5e39/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7cc1bfc335332d0b8f70f7891be852f6fec3cb1ce71c4d95e597b5d69b9e48e2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4dc8f7d6d01fcadfcea082e06f2b5e27a89ca222e7b67d0d073fd0248538e34/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d463ae5054e3d37d5c4e0064d09d6fcdb265b4630372e3124947e8927175d088/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a530371f623cbe5e777e2854ef180e6fc3ade97086285ee7ddfce755e1c4c7ae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/379918ee290d1c1f72a156b01a3454d1c6454cd50a6a6d072ef61230b4a73ee6/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "U19 / 131 Harold St",
+    "locality": "Highgate",
+    "postcode": "6003",
+    "suburb": "Highgate",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.93863602,
+      "longitude": 115.87072833
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.realstarproperty.com.au",
+    "address": {
+      "streetAddress": "PO Box 2638",
+      "postcode": "6030",
+      "suburb": "Clarkson",
+      "state": "WA"
+    },
+    "phoneNumber": "0433112116",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#9df35e"
+    },
+    "name": "RealStar Property",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg",
+        "hero image": "/1536x800/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/main.jpg",
+        "default": "/160x30/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg",
+        "large": "/170x32/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+      }
+    },
+    "agencyId": "OPBGQM",
+    "email": "patricia@realstarproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6942774",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445661428",
+  "bond": {
+    "display": "$2,700",
+    "value": 2700
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/81c215193226e2aa8a483fb8edbb49aa152d3776cdea8ccbe8843ea13ebdd6a3/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "5:30 PM",
+      "endTimeDisplay": "5:45 PM",
+      "startTime": "2026-12-08T17:30:00",
+      "endTime": "2026-12-08T17:45:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

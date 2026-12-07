@@ -1,0 +1,246 @@
+{
+  "prettyUrl": "property-unit-wa-east+perth-445607844",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0402888550",
+    "phoneNumber": "0402888550",
+    "powerProfile": false,
+    "jobTitle": "Director",
+    "name": "Diana Patrascu",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/cdd1a9445566c1fcde5d8783fc9592510272df020f87886a504ffcffe28a4bd1/main.jpg"
+    },
+    "id": "2555462",
+    "email": "diana@dresidential.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Welcome to your new home at Goderich Street in East Perth! This spacious 1 bedroom ground floor apartment is now available for lease, providing you with a comfortable and modern lifestyle in one of Perth's most sought-after locations.<br/><br/>You'll love the spacious living area that provides plenty of natural light and a sense of warmth and comfort throughout the day.<br/><br/>This prime location provides easy access to Royal Perth Hospital, East Perth Central TAFE, free yellow CAT bus, local shopping complexes, cafes and restaurants, giving you the best of both worlds in terms of convenience and lifestyle.<br/><br/>Features include:<br/>-Recently renovated<br/>-Open plan kitchen, dining and living<br/>-Stainless steel kitchen appliances and stone bench top<br/>-Gas cooktop<br/>-Great size bedroom with built-in-robes<br/>-Ceiling fans<br/>-Private balcony<br/>-Secure complex with intercom system<br/>-Staircase access<br/>-Storeroom <br/><br/>AVAILABLE: 1st December 2026<br/>LEASE TERMS: 12 MONTHS<br/><br/>While care has been taken in the preparation of the above particulars no responsibility is accepted for the accuracy of the whole or any part and interested persons are advised to make their own enquiries and satisfy themselves in all respects. This also includes enquiries related to utility and internet connections and additional connection fees may apply.",
+  "showAgencyLogo": true,
+  "title": "EAST PERTH LIVING",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0402888550",
+      "phoneNumber": "0402888550",
+      "powerProfile": false,
+      "jobTitle": "Director",
+      "name": "Diana Patrascu",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/cdd1a9445566c1fcde5d8783fc9592510272df020f87886a504ffcffe28a4bd1/main.jpg"
+      },
+      "id": "2555462",
+      "email": "diana@dresidential.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$525 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/aabd9f8650c6eaba0f3446f3aac649024a9e1bbd54756dafa0505cf81196f3cc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/adda4b8a8f68b66b13b9f29bceba3cf569180a90d8ebb5a94564a51ad15ecf72/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/76618879d78ef80d4aef5f4c2fbb0c2d238ff789cb503b3a6ac1e145f92c4fe9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a5d6b24dd34338bee842e928b948d067fcc1c3e3b3d64b78b82c66dc81bfdee7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/aabd9f8650c6eaba0f3446f3aac649024a9e1bbd54756dafa0505cf81196f3cc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a49147f61e8856147f4c599356d0b0e5c074f3856d99ea6fb65a53b00f72f45f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/37e5311fef907925e1b328a9cac6707d365b49d49c7cd9307271478341455941/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4db50f59f25e8a426da0838fc0c2b82f02706af78fc3cfe95a6a4501a3207dd9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6b9aa09b432d2c91415f840fd35ba4f642eeaada5d28d6180487f479f6f8d516/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/472725f07a8a9560812bf4333a13a0398f1a52101ae15e91f8e2f27fd781bb58/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8f6d83545df631f13131ec8551d8cdef610fb9fb4416912ebd155aa7b4713d12/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/688cf548f5af6fc21fd56431b05e1517e2f22a79e7155c56a8bdb636a510880a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b55e7b82bebb4a84f1c46c3dd10b0fbd5af077b4077044a59cb6de4b69065bc0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/be16980b4add6b3e275cfef7a55a192b1ba3a85d306cf75c63a4afc768730fc1/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "38/111-133 Goderich Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95709288,
+      "longitude": 115.87066285
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "31/539 Beaufort Street",
+      "postcode": "6050",
+      "suburb": "Mount Lawley",
+      "state": "WA"
+    },
+    "phoneNumber": "0402888550",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FCFCFC"
+    },
+    "name": "D Residential Group",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/79688587d2ec518d7da4dc0498e92a6d68dd58b56ba8c40986b18dd73ce2b3d4/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/79688587d2ec518d7da4dc0498e92a6d68dd58b56ba8c40986b18dd73ce2b3d4/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/79688587d2ec518d7da4dc0498e92a6d68dd58b56ba8c40986b18dd73ce2b3d4/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/79688587d2ec518d7da4dc0498e92a6d68dd58b56ba8c40986b18dd73ce2b3d4/logo.jpg",
+        "default": "/160x30/79688587d2ec518d7da4dc0498e92a6d68dd58b56ba8c40986b18dd73ce2b3d4/logo.jpg",
+        "large": "/170x32/79688587d2ec518d7da4dc0498e92a6d68dd58b56ba8c40986b18dd73ce2b3d4/logo.jpg"
+      }
+    },
+    "agencyId": "NIODZB",
+    "email": "info@dresidential.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "1P0349",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Intercom",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445607844",
+  "bond": {
+    "display": "$2,100",
+    "value": 2100
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/2726d7539fd734f113bfb851e352b5db659cb2a02cb16798f095c77d4a61fead/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "01 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:20 PM",
+      "startTime": "2026-12-08T12:00:00",
+      "endTime": "2026-12-08T12:20:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

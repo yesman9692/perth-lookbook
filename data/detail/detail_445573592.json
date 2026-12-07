@@ -1,0 +1,220 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445573592",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0417155008",
+    "website": "http://www.guardianwa.com.au",
+    "phoneNumber": "0417155008",
+    "powerProfile": false,
+    "name": "Regina Oktarina",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/main.jpg"
+    },
+    "id": "1608458",
+    "email": "regina@guardianwa.com.au,capture@guardianwa.agentboxmail.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Enjoy easy, low-maintenance living in this conveniently designed one-bedroom apartment at 25/42 Kathleen Avenue, Maylands. Perfect for singles or couples seeking a comfortable, practical home with a lock-and-leave lifestyle.<br/><br/>Property Features:<br/><br/>One spacious bedroom<br/><br/>One bathroom<br/><br/>Private balcony – perfect for enjoying your morning coffee or relaxing after a long day<br/><br/>On-site coin-operated laundry facilities<br/><br/>Multiple parking bays available<br/><br/>Low-maintenance living<br/><br/>Convenient lock-and-leave lifestyle<br/><br/>Whether you are a busy professional, a first-home renter or simply looking for a comfortable place that is easy to maintain, this apartment offers practical living without the fuss.<br/><br/>Don't miss this opportunity to secure an affordable and convenient lifestyle in Maylands!",
+  "showAgencyLogo": false,
+  "title": "LOW-MAINTENANCE LIVING WITH CONVENIENCE AT YOUR DOORSTEP!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0417155008",
+      "website": "http://www.guardianwa.com.au",
+      "phoneNumber": "0417155008",
+      "powerProfile": false,
+      "name": "Regina Oktarina",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/main.jpg"
+      },
+      "id": "1608458",
+      "email": "regina@guardianwa.com.au,capture@guardianwa.agentboxmail.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 10
+    }
+  },
+  "price": {
+    "display": "$495 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/970145bd4824edfe5fd0a1d8a2eae6d5eee65a9da0d65cfda6df89ac4e3f898d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d758b47f460f7b6be4ecd35537c03de3666c538c7bb933235df29b6ef78d7c57/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f4e157b40623a08fa8c04449c3a83b2d33bbf8da1bc30572803dedfffd83197c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/50862b068770a9e689a74282b5e5c12c6290aaf4b2a02c616a8f72da8b3fbd05/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/af1efbfc0ccbf6262040cee91d88645d7da0cc35ca01e5eee6add800bd985d9a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/920aa02926a8e55d824e7a5dab12ab21ba36c50d62f677b08edf973946ed9426/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ffd90653221dd058d2c6aa83eb984299d8ddafcedad91f90f3801520de6a5370/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bfd82646505693b6523c326d1b5927ad6df746312b888855ed5b6080f0bf1b0e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/85edbdf4a033becbd1da36e2a8687794331c026fdbbfc1a869eb7fd5f7de3e2f/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "25/42  Kathleen Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.9337774,
+      "longitude": 115.8974294
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.guardianwa.com.au",
+    "address": {
+      "streetAddress": "5/1481 Albany Highway",
+      "postcode": "6107",
+      "suburb": "Beckenham",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6113 7324",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#003673"
+    },
+    "name": "Guardian WA Realty - BECKENHAM",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/logo.jpg",
+        "default": "/160x30/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/logo.jpg",
+        "large": "/170x32/ae26581bee642b284420370af3810d5f58b411ad632f14265de54961856d243b/logo.jpg"
+      }
+    },
+    "agencyId": "OEUHED",
+    "email": "info@guardianwa.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "cedbb4d7-3e8f-4d04-8483-9fc24a397c7f",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 10"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Ensuite: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445573592",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/39b6318cdea5ef3aa634eb28fbb6ba68940cf3c2fce742ea9750b3abfdc0810d/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "28 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 10",
+      "type": "parkingSpaces",
+      "value": 10
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,246 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445483420",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9225 7000",
+    "website": "http://www.markhay.com.au",
+    "phoneNumber": "08 9225 7000",
+    "powerProfile": false,
+    "name": "Property Management Team",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/7750a4e46f63bc08df8c86c522982e874e7c704e1694966bd5bf029fdc6aefaf/main.jpg"
+    },
+    "id": "1706686",
+    "email": "leasing@markhay.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Enjoy the convenience of inner-city living with the added benefit of resort-style facilities at the popular Cosmopolitan Apartments, ideally positioned in a sort after location in the heart of East Perth.<br/><br/> Just moments from the Perth CBD, this fully furnished secure apartment offers an excellent opportunity for commuting professionals or those looking to have a city residence with lock and leave facilities. <br/><br/>One of the standout features of this complex is the fantastic range of facilities available to residents. Enjoy your pool view balcony with the sea breezes, have a refreshing swim in the swimming pool, relax in the sauna or maintain your fitness routine in the fully equipped gym, all without leaving home.<br/><br/>With PO, cafés, restaurants, shopping, public transport, parks and the Swan River foreshore all within easy reach, everything you need is right on your doorstep.<br/><br/>• Fully Furnished and Equipped<br/>• One fully secure allocated car bay<br/>• One separate co located to car bay storeroom<br/>• Access to the complex swimming pool<br/>• Fully equipped residents' gymnasium<br/>• Sauna and spa facilities<br/>• Residents' recreational facilities<br/>• Convenient East Perth location<br/>• Easy access to public transport, including the free CAT bus service",
+  "showAgencyLogo": true,
+  "title": "CITY LIVING WITH RESORT-STYLE FACILITIES",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9225 7000",
+      "website": "http://www.markhay.com.au",
+      "phoneNumber": "08 9225 7000",
+      "powerProfile": false,
+      "name": "Property Management Team",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/7750a4e46f63bc08df8c86c522982e874e7c704e1694966bd5bf029fdc6aefaf/main.jpg"
+      },
+      "id": "1706686",
+      "email": "leasing@markhay.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$680 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dfb98a17a33d7b8c4e78678615e2ceecd8a665b678c9e6d06d25faa38ebfb63a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/97f513a998c78c39e66aed75bcfcba7359bbeaef5208c9fae1b48c5158efc5c0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d291cd8f67001fe78a59e487bfd9515ca2e20ea2d846f36509fc66a3a3747daa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5208a2cb93bc0d21ea681de9654611951d7e4f832354b7d981ccb8eec50963de/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a4a0ee5620b2897d46f54a44ab2186781d555d26b17a8b11e390dd2b2be1a770/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3cfaf9e54a8aab9d7db2c0b94df11d9fa84b81cf0f86bd166ba1eea9521be54b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b8cc8ae9eff24e371093fb0374506ee8b558924e160c934be8a773be1988eaad/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f5a385bbccc72ed3e1ba4fca4d16032fbd4554db58f57710c738bc7e04882157/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40e8cc5838d3e3c3f3a3a4858e2fa1935c77627e4980eadec15a79f89170b78c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f3e18aca793531e0ce4e8e7d25f1d9cf0eb3760758dd7e7673e7f3d3949719c4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3fd6397748729561ed7d27f378921d106252558a3ffde681f7b8e4a001096ff4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2faca97d70f5f956b3adc3ad21a1eec41d763d76d3ef03a37df4784fca935713/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6aa265c8972e730b21d0272b0aa5d560c6e9e49172ee68e2a3102cc8fd4b041/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/07917e3a0757f1295d17ed8ca472d74a2cb68d89f461368a746bfaee6b80213e/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "38/259-269 Hay Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95835758,
+      "longitude": 115.87058379
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.markhay.com.au",
+    "address": {
+      "streetAddress": "28/118 Royal Street",
+      "postcode": "6004",
+      "suburb": "East Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9225 7000",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#1ab7ea"
+    },
+    "name": "Mark Hay - East Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/642750df3679d327c833c767e348a18705ac94a351c1c7b8d113a321e7760e6d/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif",
+        "hero image": "/1536x800/642750df3679d327c833c767e348a18705ac94a351c1c7b8d113a321e7760e6d/main.gif",
+        "default": "/160x30/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif",
+        "large": "/170x32/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+      }
+    },
+    "agencyId": "MAHEAA",
+    "email": "salesadmin1@markhay.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5338819",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445483420",
+  "bond": {
+    "display": "$2,720",
+    "value": 2720
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/0e4bc3577643f24295fd799e31e533f122140b5bdbd275117f32fbd86640f821/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "13 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

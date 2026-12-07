@@ -1,0 +1,253 @@
+{
+  "prettyUrl": "property-townhouse-wa-como-445631092",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9432 7555",
+    "website": "http://www.scoopproperty.com.au",
+    "phoneNumber": "08 9432 7555",
+    "powerProfile": false,
+    "name": "SCOOP LEASING TEAM",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/953c7d16013db5418ca7cbf2c05f6a144bd8fdc47a41e058307ceb7f8157ff9e/main.jpg"
+    },
+    "id": "2751218",
+    "email": "admin@ScoopProperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Situated in a convenient pocket of Como with access to both the Causeway, and Freeway just a drive away, this easy care 2 Bedroom, 1 Bathroom townhouse comes with your own allocated parking bay, and is ready for you to move right into and call home.<br/><br/>1. TO VIEW OUR PROPERTIES YOU MUST REGISTER ONLINE<br/>It is important to register by \"Booking\" or \"Requesting\" an inspection.<br/>2. CONFIRM YOUR ATTENDANCE<br/>If there are no confirmed registered attendees for the viewing, it will be cancelled.<br/>3. TO APPLY<br/>Once you have registered, you will receive a link to apply. We accept 2APPLY applications ONLY.<br/><br/>FEATURES<br/>- 2 Bedrooms<br/>- 1 Spacious Bathroom<br/>- Single Allocated Carport<br/>- Front Courtyard<br/>- Wooden Floorboards<br/>- Aircon<br/><br/>...and more!<br/><br/>For any further information or assistance registering for an inspection, please contact the SCOOP Leasing Team on (08) 9432 7555 or rent@scoopproperty.com.au",
+  "showAgencyLogo": true,
+  "title": "Easycare Townhouse in sought after Como!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9432 7555",
+      "website": "http://www.scoopproperty.com.au",
+      "phoneNumber": "08 9432 7555",
+      "powerProfile": false,
+      "name": "SCOOP LEASING TEAM",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/953c7d16013db5418ca7cbf2c05f6a144bd8fdc47a41e058307ceb7f8157ff9e/main.jpg"
+      },
+      "id": "2751218",
+      "email": "admin@ScoopProperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "townhouse",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/23e3fb1294f3fcbcf513d7510411a009bf4bae227c48f8bd4bd84eaa09949f83/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9249cde00e77471ea33c58112f0efc6cfac1592899bc8004f8e9b1db978eeb1c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4ce7cd0b65b9dc3aebcf32cae1ae666f1bf88d5e08b9462baa8b3988386eeafe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c160bd46aa1a600880beda37b905bb2533d5ddbb2c4a521fd99acc0b98bde55e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8527a4d5a5f4935d690db252bd4bfa401fff8ca5e18315e4a892fbd3cf655e4b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d0a8d4a8d2a1dbafaa08c83fcb4f989fb323b07a699b40202b98da1d7f16c101/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/140b4d53fb228c67c6d133e9331f681e415bfa6834265437f577281b62c91231/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/febcd0bc5192ddbdff4a58978e675e3f61db335fb980ef05dac42014d6a4301e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/554b305adc43fee60f350a68043908869fd32b13e5de60e1fb6cfe84f013bb63/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/49fa282ec9b350ca0f62fbd1a124cc669ca0e6ee34cb38f10bec6cbee31b6494/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/70e9e4417214e8101015375321b77bdfd0664d581c930f07001024d13376b6de/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/706c6231b714785f29ada9fb5a69e18f086fcce82317eaee10f64a95deeefcc1/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "3/374 Canning Highway",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -31.99738501,
+      "longitude": 115.86416848
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.scoopproperty.com.au",
+    "address": {
+      "streetAddress": "18 Norfolk Street",
+      "postcode": "6160",
+      "suburb": "Fremantle",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9432 7555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#171717"
+    },
+    "name": "SCOOP Property",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/13294efc8e8e62a8938c702ae5aef75c6c7ef3b04e75c66db3ed6c8df968b649/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/13294efc8e8e62a8938c702ae5aef75c6c7ef3b04e75c66db3ed6c8df968b649/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/13294efc8e8e62a8938c702ae5aef75c6c7ef3b04e75c66db3ed6c8df968b649/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/07a42409b88d91a19d0262a2fcd58fbafc2b606793833609a27d9b8ebf6b53ba/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/13294efc8e8e62a8938c702ae5aef75c6c7ef3b04e75c66db3ed6c8df968b649/logo.jpg",
+        "hero image": "/1536x800/07a42409b88d91a19d0262a2fcd58fbafc2b606793833609a27d9b8ebf6b53ba/main.jpg",
+        "default": "/160x30/13294efc8e8e62a8938c702ae5aef75c6c7ef3b04e75c66db3ed6c8df968b649/logo.jpg",
+        "large": "/170x32/13294efc8e8e62a8938c702ae5aef75c6c7ef3b04e75c66db3ed6c8df968b649/logo.jpg"
+      }
+    },
+    "agencyId": "ZUFRMQ",
+    "email": "admin@scoopproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R4561619",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Broadband Internet Available",
+        "Floorboards"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Pets Allowed"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445631092",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/0ae693ff3f6d6a6a601ee9789cdecda41b5fa733313fd212c0f1b2ee155256e4/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

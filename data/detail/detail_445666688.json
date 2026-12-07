@@ -1,0 +1,301 @@
+{
+  "prettyUrl": "property-apartment-wa-west+perth-445666688",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0488388604",
+    "phoneNumber": "0488388604",
+    "powerProfile": false,
+    "jobTitle": "Leasing Executive",
+    "name": "Toyah Dent",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/f253da1dbb284824f746192b8dbdde0752f520490ee67f16b740001f9bc7264b/main.jpg"
+    },
+    "id": "4066032",
+    "email": "leasing@re88pm.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Situated in an enviable location close to cafes, the freeway and the City centre this two bedroom unfurnished home provides a well connected lifestyle.<br/><br/>TOP 8 REASONS TO LEASE ME:<br/>1. Unfurnished two bedroom ground floor apartment in a convenient West Perth location.<br/>2. Airy and bright open plan living area with attractive wooden flooring to the living areas.<br/>3. Large kitchen with electric cooktop, dishwasher and ample cupboard and bench space.<br/>4. Roomy ground level courtyard with direct access to the pool perfect for entertaining and to unwind after work!<br/>5. Master bedroom featuring triple built-in mirrored robes, ensuite and direct access to the courtyard.<br/>6. Reverse-cycle air-conditioning for your year round comfort.<br/>7. Resort style facilities including a swimming pool, spa, sauna, gym and BBQ area in the complex<br/>8. Unbeatable location just walking distance to every amenity you could want - shops, cafes, restaurants, Northbridge entertainment precinct and Perth CBD are only moments away. Public transport is nearby plus it is just minutes away to freeway access if you want to get further afield!<br/><br/>PARKING: One secure car bay and storeroom provided.<br/><br/>LEASE TERM: 12 months preferred.<br/><br/>*Pets are considered subject to approval from the owner and strata*.<br/><br/>DISCLAIMER: The dryer bracket has since been removed and the wall repainted since the photos were taken.<br/><br/>VIEWING: Click GET IN TOUCH or BOOK INSPECTION to confirm an appointment by following the links and prompts or contact our Leasing Executive Toyah Dent on 0488 388 604 / 9200 6168 or leasing@re88.com.au - If no time is currently available, register your interest and you will be alerted when the next inspection time is scheduled.<br/><br/>PLEASE NOTE: If you do not correctly register for a viewing, the time that you saw may not go ahead. Please remember to enter your correct details to stay updated with the home open time and any changes/cancellations that may occur. <br/><br/>IMPORTANT: Applications will not be accepted without a prior viewing either in person or virtually. <br/><br/>DON'T MISS OUT: Please be on time or early to your viewing so you have sufficient time to find parking and locate the property, fully inspect and ensure that it is suitable for your needs, as viewing start times cannot be extended and we cannot wait for you beyond the start time if you are late.",
+  "showAgencyLogo": true,
+  "title": "YOUR OWN OASIS!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0488388604",
+      "phoneNumber": "0488388604",
+      "powerProfile": false,
+      "jobTitle": "Leasing Executive",
+      "name": "Toyah Dent",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/f253da1dbb284824f746192b8dbdde0752f520490ee67f16b740001f9bc7264b/main.jpg"
+      },
+      "id": "4066032",
+      "email": "leasing@re88pm.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$750 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/689ffd3c525ffa272b91225c6e405772da7b1f7413b399d7141a5870379ca63f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3745a871f0df3b9004203dd5574612b03207de81fa7920dae7e7e6ebb89fea1c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/71872fe528bb040d3c461d89d96394003536b5bcf3f7a0eea35aa91f963dfae3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/689271f64952981394f53255850445bc4e25b4a0edf0cfd32faa1bbe97b12f35/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c4097abc620140b1e33388e3d7b5bae39980f11dd5e3322dfd6d165ff378cc80/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/78edb0a3236ae280e297c9b385e539326674f910adc3556d5e7038d9c379a6a6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7233ffa214c1d772946782c0db099b62c1d71e48f3e24a8fd01e31d4286adf7c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2e3666ba8ab7849ca6e13a210ff521a08f8fef7c802446d18d2c659f06705aee/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5a546ad90b86419b0468cb42b6c5204e19d83b7b4018145dae1ea10d1d750f72/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c8295e3c822fa562b2c4940fa04930c50c4e297484e64e72e5ee82f3f5a13cb7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/222dbb1e62012c9410d49bacc80d6fe5a1e7b3a0b44946f1af712511d107f790/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d0e96a597a799545755817606bcf75de70d1cf29c712077dfd81e5a5c89b872/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/15f263c68458384ee2642b29c8353f6e29e4b219b14780b5bd64334058fe70a4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8aee315a1aabf4daf243bf7d9a26278f6eb1eacb4beecfd02701b58082dbad5e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61c2c018ed21be4b0a163fb856bf8316c087d331683a360ba528d7afc2bae397/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d2be19909ecd24933b0310aa0670914aadac8b2a96328bb045959d6e8bf3196/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9f1b4b05085d6f75d9afec1cb1954c85a92abb7b186eb4cf11db374010ec73b7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/200a6a63b9a4ae0f5bba2f6c4a44bb2ec459052d1cb151911f949173cbefab80/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a5ffc7a16813183b05a87765a9f46efac5ddb70b74112060c840ef6933d3351f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4ef8b39c5fde46c9d55ae6b6aa9849e63a9fb10e4436e4e15bb0a006e751db4e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2905172ebbcce45428de571821ba83376c6ac6aa7ad1131136e9b32b4e70d520/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/82c6db500dadcdcb1772818fd6be5c260d17514ec545005dba0b9822bba2bac8/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "34/15-19 Carr Street",
+    "locality": "West Perth",
+    "postcode": "6005",
+    "suburb": "West Perth",
+    "postCode": "6005",
+    "location": {
+      "latitude": -31.94126462,
+      "longitude": 115.85382298
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "Level 8, 3 Hasler Road",
+      "postcode": "6017",
+      "suburb": "Herdsman",
+      "state": "WA"
+    },
+    "phoneNumber": "0862675221",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Realestate 88 Property Management",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/849c8b898771a67a1a4e64af563af195d0ec6f5a77dbf90ab33db6f54c59fdf5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/849c8b898771a67a1a4e64af563af195d0ec6f5a77dbf90ab33db6f54c59fdf5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/849c8b898771a67a1a4e64af563af195d0ec6f5a77dbf90ab33db6f54c59fdf5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/1da70951477cfe8e600462cacc4832692afa5ab78e78127b72f5c4b607aaa6fd/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/849c8b898771a67a1a4e64af563af195d0ec6f5a77dbf90ab33db6f54c59fdf5/logo.jpg",
+        "hero image": "/1536x800/1da70951477cfe8e600462cacc4832692afa5ab78e78127b72f5c4b607aaa6fd/main.jpg",
+        "default": "/160x30/849c8b898771a67a1a4e64af563af195d0ec6f5a77dbf90ab33db6f54c59fdf5/logo.jpg",
+        "large": "/170x32/849c8b898771a67a1a4e64af563af195d0ec6f5a77dbf90ab33db6f54c59fdf5/logo.jpg"
+      }
+    },
+    "agencyId": "ZPOBGS",
+    "email": "jwright@re88.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5389364",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Courtyard",
+        "Secure Parking",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Floorboards",
+        "Gym",
+        "Intercom",
+        "Reverse-cycle Air Conditioning",
+        "Split-system Air Conditioning",
+        "Split-system Heating"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445666688",
+  "bond": {
+    "display": "$3,000",
+    "value": 3000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/517e0c1adf54aad6097b5702bec5af8bd96b8e35abb9162f6dc9c5a5e7abd330/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "24 Dec 2026",
+    "dateDisplay": "24 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 2",
+      "type": "bathrooms",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

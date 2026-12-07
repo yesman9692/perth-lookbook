@@ -1,0 +1,262 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-445607700",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0410489227",
+    "website": "http://www.jpg.com.au",
+    "phoneNumber": "0410489227",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Mitchell Bakker",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/aef03bf5fb5c2371628f8cd7e5f6542f0a1ced21d6d9f95368950e60adabb19a/main.jpg"
+    },
+    "id": "4032880",
+    "email": "wealth1@jpg.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This modern one-bedroom apartment offers the ultimate inner-city lifestyle. Positioned within a secure complex, the apartment features a light-filled open-plan living and dining area, a well-appointed kitchen with dishwasher, reverse-cycle air conditioning, a private balcony with city views, secure parking, and a dedicated storage unit. Residents also enjoy access to a fully equipped gym and lift access throughout the building.<br/><br/>Property features:<br/>• Bathroom with combined laundry<br/>• Open-plan living and dining area<br/>• Modern kitchen with ceramic cooktop and oven<br/>• Reverse-cycle air conditioning<br/>• Private balcony with city views<br/>• Secure car bay and storage unit<br/>• Secure complex with lift access and residents' gym<br/><br/>Located near: <br/>• 350m to McIver Train Station<br/>• 450m to WA Museum Boola Bardip<br/>• 800m to Woolworths Murray Street<br/>• 1km to Royal Perth Hospital<br/>• Easy access to cafes, restaurants, shopping and public transport<br/><br/>NOTE: If you wish to view this property, we ask that you register your interest online using the Book Inspection link; otherwise, we cannot guarantee that you will see the property at the earliest possible date. Please note that we use the 2apply online applications.<br/><br/>DISCLAIMER: Whilst every care has been taken with the preparation of the particulars contained in the information supplied, believed to be correct, neither the Agent nor the client nor servants of both guarantee their accuracy. Interested persons are advised to make their own enquiries and satisfy themselves in all respects. The particulars contained are not intended to form part of any contract.",
+  "showAgencyLogo": false,
+  "title": "Contemporary Apartment in the Heart of Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0410489227",
+      "website": "http://www.jpg.com.au",
+      "phoneNumber": "0410489227",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Mitchell Bakker",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/aef03bf5fb5c2371628f8cd7e5f6542f0a1ced21d6d9f95368950e60adabb19a/main.jpg"
+      },
+      "id": "4032880",
+      "email": "wealth1@jpg.com.au"
+    },
+    {
+      "mobilePhoneNumber": "0455332562",
+      "website": "http://www.jpg.com.au",
+      "phoneNumber": "0455332562",
+      "powerProfile": false,
+      "jobTitle": "Assistant Property Manager",
+      "name": "Gwenn Meudec",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/03cfbbdd0f17197b4801245f6625b8f807421fcbe4b666bf2a2bf701e8bc4d87/main.jpg"
+      },
+      "id": "3966624",
+      "email": "pmsupport1@jpg.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$680 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/85b8ff5bb2244cca55d5a91a2041e2f6b4e4b77bf4402f98782950f033fb2a7b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d7180d17dc024fe65bfcb792240552e46f79d64c7d375473092b341cd7e35f36/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8fdf9852304bc37706b45aa2f0eebc610ce1a42236178c56c877200828f3dd91/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/16d17bda965191497baa7e7c279862f70af87b5e9eb2b6f4fb63e72e2d22ebad/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ab4567916cfcd67df3387d758f19a1c7a6c409c7b3fbe70a412914a17ee7b915/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a68ad2a303b8ceeca2809030cc66879e02b37163f22abbd309785b30ab97aefb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4eae160999e40f8e53f5b3b6e3e510a077992ae3f3b00520cc1265aeee677fba/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0ecda92b0f585a34a48f9f940174c40a3c35a02cbd1f2b47318bb6aec10329d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c7154dc9c2c90c2d48742c57116fb740b5543216b9ac7736933e6657084edda8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ac37e3cda8a0f3aabec0f63fce10367454839697066c92920421c9cc3e63a6ad/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7a9990eb62c489ecfb0696f588aed38d38b0b8dfe4916b3ce2af86af86361a15/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b6d3904f692e79d2ccc80ca04ac84a2b7d0dbebdbbe554e6bd58e0cbd7cd2084/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe43e9759a2773741803afd95428cc3d86fd2632a154d20da3271516189982a7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e1e265a0504a0a208c098a3b05581392bc9ee568fc71abec209597189d5856f4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/380ae24c9058517f1915948f9a00993da858f81e456fe2ac9820a0a4e87d5743/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "23/15 Aberdeen Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94974466,
+      "longitude": 115.86512299
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.jpg.com.au",
+    "address": {
+      "streetAddress": "Suite 31, 25 Walters Drive",
+      "postcode": "6017",
+      "suburb": "Osborne Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9446 6888",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#ffffff"
+    },
+    "name": "Johnson Property Group Australia Pty Ltd - Osborne Park",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/f4a2523ccc8aac9e69df36799ebd53e47aba80de0527f5368931703621491f7e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/f4a2523ccc8aac9e69df36799ebd53e47aba80de0527f5368931703621491f7e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/f4a2523ccc8aac9e69df36799ebd53e47aba80de0527f5368931703621491f7e/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/f4a2523ccc8aac9e69df36799ebd53e47aba80de0527f5368931703621491f7e/logo.jpg",
+        "default": "/160x30/f4a2523ccc8aac9e69df36799ebd53e47aba80de0527f5368931703621491f7e/logo.jpg",
+        "large": "/170x32/f4a2523ccc8aac9e69df36799ebd53e47aba80de0527f5368931703621491f7e/logo.jpg"
+      }
+    },
+    "agencyId": "WTOUSD",
+    "email": "reception@jpg.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R4510886",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445607700",
+  "bond": {
+    "display": "$2,720",
+    "value": 2720
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/1f60d4028b20776f5f8e5d92571186cf71828050a74dbb549b26668efcfe5530/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

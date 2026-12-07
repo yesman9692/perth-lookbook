@@ -1,0 +1,273 @@
+{
+  "prettyUrl": "property-unit-wa-perth-445663044",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0402338921",
+    "website": "http://www.accessproperty.com.au/",
+    "phoneNumber": "0402338921",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Kelly Duncan",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/1b8fccfca8b48f403ec9536732c1cdf2fbcbf548311e37f0e212a6bb4179265c/main.jpg"
+    },
+    "id": "210346",
+    "email": "kelly@accessproperty.com.au"
+  },
+  "featured": true,
+  "signature": false,
+  "channel": "rent",
+  "description": "This ground floor spacious studio apartment is in a great location with easy access to the Perth CBD, Optus Stadium, HBF Park, the Swan river and so much more…<br/><br/>Please view our walk through video tour to gain a better understanding of this lovely home.<br/><br/>Here are some of the features you will love:<br/><br/>- Open plan spacious studio layout<br/>- Kitchen with gas cooktop and oven<br/>- Bedroom with built in cupboards <br/>- Floor boards or floor tiles throughout for easy cleaning<br/>- Located in a small complex<br/><br/>This lovely home has many features and benefits that we would love to show you, please book in a time to come and see for yourself. <br/><br/>This property is proudly marketed by Access Property Management",
+  "showAgencyLogo": true,
+  "title": "Ground Floor Unit For Rent In Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0402338921",
+      "website": "http://www.accessproperty.com.au/",
+      "phoneNumber": "0402338921",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Kelly Duncan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/1b8fccfca8b48f403ec9536732c1cdf2fbcbf548311e37f0e212a6bb4179265c/main.jpg"
+      },
+      "id": "210346",
+      "email": "kelly@accessproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$480 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "featured",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://img.youtube.com",
+      "name": "video",
+      "id": "hhxglNLiq_s",
+      "video": true,
+      "uri": "/vi/hhxglNLiq_s/0.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/99092828a1e3d2364e62689961ea8354af2bab94043cc755a6fa13ee1281e7d1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/66b6ee758ec1ae38c22c30f8beb1b3f7aa305bd8e87582df251b39ce80756a54/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5f734963d06fd275d6899e1aa02d95d4bdeaff6fe192b00254989270c96a43f3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f46924d3451c08b0b12eea86ab62cef0af4a742faad419efe4b03ce362448a5c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b3f77295499b614692b8cc24f4c782c077d54b11310f13e22f37a447687145a3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1ca0eafdaaef9ffb294b5d6c44a0148739835795de2a90b4826220f453529d8d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/938b5de2a8aa307b12c1e634a299cd81593df1a261dacad0b4d985a01fe3a121/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/37fdeda0beb8345dbe55ea6179dc6a638337c58c74599b822414164343310246/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ecec66758b0aa32a534d17039bdc2444b051218d4713c42f95aa0ada5c5ac47e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/65ee9a0ecbb6943cdab7f046e6b6af107940cb783d8807b9f3978f0b7efcb97c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/629f1dbe1e9502352bd30c8829571d8e91541e941526aea146fc042885c44a43/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/380b448b5891e9f396bcde25124d685d2b3d421fcb73761deadfc788e7cd6d21/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dc042bebad9df6ccbeb407aa58a5c1c385b39f6f0b39af2edb5c2652ea29ac78/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/12 Wright Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94371302,
+      "longitude": 115.87214664
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.accessproperty.com.au/",
+    "address": {
+      "streetAddress": "Suite 6, 83 Mill Point Road",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9367 1077",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#DBCBB3"
+    },
+    "name": "Access Property Management - South Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2d55d2b1fe798da20359e8b3f926085a16a9639b5f60efd1cbc5609e564dc189/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2d55d2b1fe798da20359e8b3f926085a16a9639b5f60efd1cbc5609e564dc189/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2d55d2b1fe798da20359e8b3f926085a16a9639b5f60efd1cbc5609e564dc189/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/9faf58daad7850676565f6f3aec77195b887722bf55168938010fb2504df5a43/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2d55d2b1fe798da20359e8b3f926085a16a9639b5f60efd1cbc5609e564dc189/logo.jpg",
+        "hero image": "/1536x800/9faf58daad7850676565f6f3aec77195b887722bf55168938010fb2504df5a43/main.jpg",
+        "default": "/160x30/2d55d2b1fe798da20359e8b3f926085a16a9639b5f60efd1cbc5609e564dc189/logo.jpg",
+        "large": "/170x32/2d55d2b1fe798da20359e8b3f926085a16a9639b5f60efd1cbc5609e564dc189/logo.jpg"
+      }
+    },
+    "agencyId": "ACJSOU",
+    "email": "info@accessproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6943110",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Floorboards",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445663044",
+  "bond": {
+    "display": "$1,920",
+    "value": 1920
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/fcc4d40007811722268735c8a9a0ec0ed9e4dabf739a27cce43f3fba49c93bd7/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "03 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:30 PM",
+      "startTime": "2026-12-08T12:00:00",
+      "endTime": "2026-12-08T12:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

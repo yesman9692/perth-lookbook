@@ -1,0 +1,206 @@
+{
+  "prettyUrl": "property-unit-wa-perth-445560232",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "1300815051",
+    "website": "http:///www.propertynow.com.au/",
+    "phoneNumber": "1300815051",
+    "powerProfile": false,
+    "jobTitle": "",
+    "name": "Property Now",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/eed50fb3ddc99bf725cfc2a8f917d719dfbd1c6973942b6933da41faa2ad0018/main.jpg"
+    },
+    "id": "888835",
+    "email": "propertynowenquiries@gmail.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "To apply, submit an enquiry and you'll receive the application link via email.<br/><br/>To enquire via phone, call 1300 815 051 and enter code 6463<br/><br/>This is a studio apartment on the top floor of a complex with locked gate access. It is right opposite Langley Park and the Swan River. It is in the CBD location and free public transport area, and close to Elizabeth Quay, Optus stadium, and WACA. It is in walking distance to Perth city shopping and restaurants. The kitchen comes equipped with a gas stove, microwave and refrigerator. There is an air conditioning unit in the apartment. This complex has a communal laundry. The minimum tenancy period is 12 months.<br/><br/>To enquire via phone, call 1300 815 051 and enter code 6463",
+  "showAgencyLogo": false,
+  "title": "37/122 Terrace Road, Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "1300815051",
+      "website": "http:///www.propertynow.com.au/",
+      "phoneNumber": "1300815051",
+      "powerProfile": false,
+      "jobTitle": "",
+      "name": "Property Now",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/eed50fb3ddc99bf725cfc2a8f917d719dfbd1c6973942b6933da41faa2ad0018/main.jpg"
+      },
+      "id": "888835",
+      "email": "propertynowenquiries@gmail.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$470 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/405c4e8aae9673dd5044d245657dff2d5615d3495627190557aeea6aced02b2f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/460615ac4529c430cba9fa582f91f81d8d34438963a245fbaa5200b0f3c1afb8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b30a11a21fcffe42cbe34a096c3b3a3423827cdcbc6a1c1c6347858c4323f1ca/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e396eb0c0b80b2540c21de46ccb8cd30f956e8cb7c079d780b68573f18290377/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7015287435835ad4c6e29c03b0d247e1853f9889d579f359c71e6306ac1bad17/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "UNIT 37/122 Terrace Road",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95947661,
+      "longitude": 115.86676071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http:///www.propertynow.com.au/",
+    "address": {
+      "streetAddress": "Suite 3129, 29/97 Creek Street",
+      "postcode": "4000",
+      "suburb": "Brisbane City",
+      "state": "QLD"
+    },
+    "phoneNumber": "1300 815 051 ",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#173369"
+    },
+    "name": "Property Now - BRISBANE CITY",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4b7e1bc323a40b2afffdd267281e28a590937508ec7a520a706c88a48e7e76fd/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4b7e1bc323a40b2afffdd267281e28a590937508ec7a520a706c88a48e7e76fd/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4b7e1bc323a40b2afffdd267281e28a590937508ec7a520a706c88a48e7e76fd/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/9497af93b3effc1a8898ca3b8eecb2fb37d6ed29d2494058c9d91f7a43b7825e/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4b7e1bc323a40b2afffdd267281e28a590937508ec7a520a706c88a48e7e76fd/logo.jpg",
+        "hero image": "/1536x800/9497af93b3effc1a8898ca3b8eecb2fb37d6ed29d2494058c9d91f7a43b7825e/main.gif",
+        "default": "/160x30/4b7e1bc323a40b2afffdd267281e28a590937508ec7a520a706c88a48e7e76fd/logo.jpg",
+        "large": "/170x32/4b7e1bc323a40b2afffdd267281e28a590937508ec7a520a706c88a48e7e76fd/logo.jpg"
+      }
+    },
+    "agencyId": "VFLTYD",
+    "email": "sales@propertynow.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "f6e6d8c3-074f-4900-8f5f-7307d585c9d3",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Air Conditioning",
+        "Living Areas: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445560232",
+  "bond": {
+    "display": "$1,880",
+    "value": 1880
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c655f1342db94b114d459086ee53aa4e5a02ae88be47fad56038be6ba52559c4/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "02 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

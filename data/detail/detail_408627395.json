@@ -1,0 +1,251 @@
+{
+  "prettyUrl": "property-unit-wa-west+leederville-408627395",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0417551557",
+    "website": "http://www.hallmarkrealty.com.au",
+    "phoneNumber": "0417551557",
+    "powerProfile": false,
+    "jobTitle": "Principal & Licensee",
+    "name": "Darren Horler",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/53c95cd605cb14aad4c3cb74da7a375612409dae272ebe9b96f5b2a12255a5c1/main.jpg"
+    },
+    "id": "429186",
+    "email": "darren@hallmarkrealty.com.au,enquiry@agentsdata.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Neat (unfurnished) one bed unit in super convenient location within a short stroll of Leederville & West Leederville Train Stations, local cafe's, bakeries, specialty shops, bus, bars, parks and supermarket.<br/><br/>Ditch the car, a pushbike will do the trick.<br/><br/>Offers:<br/>Kitchen with gas stove<br/>Lounge/dining with parquetry flooring<br/>Bedroom with built in robes and window mounted a/c unit<br/>Bathroom with shower, basin and WC<br/>Balcony with outlook to the city<br/>Secure parking bay<br/>Communal laundry<br/><br/>Owner requires minimum 12 month lease.<br/><br/>Available now.<br/><br/>Please note furnishings in photo are from previous tenant and are not included.<br/><br/> Please email agent to organise viewings and home opens.<br/>",
+  "showAgencyLogo": true,
+  "title": "ON CITY'S DOORSTEP",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0417551557",
+      "website": "http://www.hallmarkrealty.com.au",
+      "phoneNumber": "0417551557",
+      "powerProfile": false,
+      "jobTitle": "Principal & Licensee",
+      "name": "Darren Horler",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/53c95cd605cb14aad4c3cb74da7a375612409dae272ebe9b96f5b2a12255a5c1/main.jpg"
+      },
+      "id": "429186",
+      "email": "darren@hallmarkrealty.com.au,enquiry@agentsdata.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$495 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/991c33583819a0a8ac3766567143356cb6d7054f965480bf091974e0c55a5da7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8ddc7b3f3de8ddf74097ef66e9efbf8ceeb498afbc16890dcff17d64c1dba537/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e18d4c853b39171674fcaa358b462f21c0e807d44798d83b86007f82b30d0c34/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/74b23afd17fb1a6c2de848f03988ea16820a992242be217255d955aeffe50f41/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e6ca4a5ec291f81a476cf680ade18e1951e7d1b5d966bd0e15ac76801b81589f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/776fbd46e11c855ba1b8675e6f9c2f33d46bdc3bcc449eba6862dcc737272405/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94412192d73a3aa67a5000b0778767dbc10bf35694d892c7a3a8ff14fa7d9946/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4e1358ff7ab0e3b09e5c9f1262bc4e56177879b439e32255b413a5e7fa8a0fc6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6a7b200182346e5b30e8ff25af330d17fdf6498b22a6f1f0681255eaf494fa86/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d61e083e202bdeb05fb040abc8faddf882479f7811eff0056c93b43df86d4f02/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/37a97aacdb1e08d83fb54a2fc1beb386a75f3cb9c3cb1ca73425f2eb67c84ff9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/30034c1dee8dcb5a951e4cdc21466710784fdccd043c1e64c14dabb2bceb2a51/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "28/32 Cambridge Street",
+    "locality": "West Leederville",
+    "postcode": "6007",
+    "suburb": "West Leederville",
+    "postCode": "6007",
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.hallmarkrealty.com.au",
+    "address": {
+      "streetAddress": "16 Browne Street",
+      "postcode": "6008",
+      "suburb": "Subiaco",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6102 3624",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#1F2E3A"
+    },
+    "name": "Hallmark Realty",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4d9474436ebdf6460840d71ef3e707d02703411a244a7ddb2175b3e466aa7648/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4d9474436ebdf6460840d71ef3e707d02703411a244a7ddb2175b3e466aa7648/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4d9474436ebdf6460840d71ef3e707d02703411a244a7ddb2175b3e466aa7648/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/9a42b7652fe7afd40270e056a2471a0c009dd50bc2a6efbbf4077ec9d13316a4/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4d9474436ebdf6460840d71ef3e707d02703411a244a7ddb2175b3e466aa7648/logo.gif",
+        "hero image": "/1536x800/9a42b7652fe7afd40270e056a2471a0c009dd50bc2a6efbbf4077ec9d13316a4/main.jpg",
+        "default": "/160x30/4d9474436ebdf6460840d71ef3e707d02703411a244a7ddb2175b3e466aa7648/logo.gif",
+        "large": "/170x32/4d9474436ebdf6460840d71ef3e707d02703411a244a7ddb2175b3e466aa7648/logo.gif"
+      }
+    },
+    "agencyId": "GHBSIQ",
+    "email": "darren@hallmarkrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "408627395",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Ensuite: 1",
+        "Floorboards",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "408627395",
+  "bond": {
+    "display": "$1,980",
+    "value": 1980
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/704043602be6a8d64ce816ac4c6fe13bcd4c92e3cb77809fd47a56971d81e844/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "07 Dec 2026",
+    "dateDisplay": "07 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

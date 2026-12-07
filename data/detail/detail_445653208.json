@@ -1,0 +1,256 @@
+{
+  "prettyUrl": "property-house-wa-maylands-445653208",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0447711365",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0447711365",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Emma Goodwin",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/851e9107455fb897401316ecc45620aa50bc186dd26285e3df2046db1de2e48e/main.jpg"
+    },
+    "id": "3769968",
+    "email": "pm22@housesmart.com.au,leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This large one bedroom apartment is a fabulous sanctuary with a modern kitchen, a large bedroom with built in robe, and an open plan dining/living area opening onto a full sized balcony. With views from the balcony over a gorgeous lake reserve and with the complex backing on to the Swan River; this unit has a peaceful, relaxing feel to it.<br/><br/>This apartment comes with its own undercover car bay.<br/><br/>The unit is in a fantastic location. Set in hearty Maylands, the property is only 7km from the Perth CBD, and is within walking distance to multiple shops, cafe's, restaurants and transport on Peninsula Road.<br/><br/>Cute and cosy, this unit is surely a place you can call home. Book an inspection today!<br/><br/>PLEASE NOTE THAT THE PROPERTY WILL BE FRESHLY PAINTED PRIOR TO MOVE IN",
+  "showAgencyLogo": true,
+  "title": "COSY STUDIO IN GREAT LOCATION",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0447711365",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0447711365",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Emma Goodwin",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/851e9107455fb897401316ecc45620aa50bc186dd26285e3df2046db1de2e48e/main.jpg"
+      },
+      "id": "3769968",
+      "email": "pm22@housesmart.com.au,leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$535 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e23b2ba18a1bd74109441fceb855b53730f870896dff5ccc8efc96f3b1703d5c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9f81424624ba7946a5b2232bd1bf47d90c6429a4cee87193613f313df15550a7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/22296c8a2079fd4793d79ee3b8fbcfc60d00a33ad31a6004c1e17539e9c0ff81/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a3144eb9a8a86f922a3302f929d7350da6833bae3ecc202b5263e4669793642/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3012b06ad118ae67dbea896eac55e3e4c7f10b4f24203e896a5500ac3aad99d0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9b591421fa813c1cb49212ce5fc9ae53c014a3d6349a0adf4670351221ef6182/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c914f5af3e64b9c2d4be9e38404b103a1dbe2e5433f2da0f2d9cfc6b8b4aa1be/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/75ad8274cee186b763facbe733d79ef03e201fca94a1e0f9c2df6988e00d0212/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f90b9fcff357f2ddfdef324ff46bf93480373653af4b96404fcaed15e80418b5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/11e10fc9b17dc5dcef953b81ce9be7b473dea4c568e7f5b174e659cac01c2018/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4c19e5be82ecd34ca8359fc6f6d9804e16a9cbd8fd8b0369bb5228ad7dca1f20/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40b0beb25887bc4f1dccedadc46db6c4e49f0746097721d609cd1162e1c7f72a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/87f8f02aa1a04dd5a4e4564096ea40e4e878d823a09118badf339a412d793c81/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "195/12 Wall Street",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.94121786,
+      "longitude": 115.9074425
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6940980",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Split-system Air Conditioning",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445653208",
+  "bond": {
+    "display": "$2,140",
+    "value": 2140
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/8f734968ea45bdfff293d41fbb28e392a8b39267c897b9f7690ed18da5924cc2/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "07 Jan 2027",
+    "dateDisplay": "07 Jan 2027"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

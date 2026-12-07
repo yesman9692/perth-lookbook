@@ -1,0 +1,204 @@
+{
+  "prettyUrl": "property-unit-wa-maylands-445676980",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0422867291",
+    "phoneNumber": "0422867291",
+    "powerProfile": false,
+    "jobTitle": "Leasing & Investment Support Specialist",
+    "name": "Blake Coonan",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/2c2abb1da45560d000d2e7c5c99bbe35be0598568f3790d9f147d92d6b4b6238/main.jpg"
+    },
+    "id": "3898244",
+    "email": "leasing@mouveasset.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "48/23 Kathleen Ave, Maylands, WA 6051 Australia<br/><br/>2 Bedroom,1 Bathroom Apartment in Maylands<br/><br/>Step into these lovely two-bedroom apartments offering unbeatable convenience and a vibrant urban lifestyle. <br/><br/>With easy access to public transport, the Swan River, and the Maylands shopping precinct, everything you need is right at your doorstep. <br/><br/>Just minutes from the bustling energy of Eighth Avenue and Whatley Crescent, you’ll enjoy a thriving selection of trendy cafés, restaurants, bars, boutique shops, and more. <br/><br/>You’re also perfectly positioned near Highgate, Mount Lawley, and Edith Cowan University—making this an ideal home for students, professionals and anyone who loves being close to the action. <br/><br/>Plus, with Maylands Railway Station nearby, you're only moments from the Perth CBD, Northbridge, Elizabeth Quay, and Optus Stadium. <br/><br/>Live connected. Live vibrant. Live Maylands. <br/><br/>FEATURES FOR THE APARTMENT <br/>- Photo's similar to other unit in the complex<br/>- Two spacious bedrooms with built-in-robes <br/>- Freshly painted - New flooring to living and bedrooms <br/>- Brand new kitchens<br/>- Brand new blinds<br/>- Electric cooking appliances <br/>- Open plan kitchen/meals/living<br/>- Split system air-conditioning to living area <br/>- Common laundry facility in neighbouring complex <br/>- Single allocated car bay available <br/><br/>LEASING INFORMATION:<br/>- Available 23/12/2026 - $550 Per Week <br/>- Properties are leased unfurnished <br/>- Water is portioned between occupied apartments in the complex and payable by tenants <br/>- Electricity to be paid by tenants directly to utility provider<br/><br/>*Important* Whilst every care is taken in the preparation of the information contained in this marketing, <br/>Mouve Asset Management will not be held liable for any errors in typing or information. All information is considered correct at the time of printing.",
+  "showAgencyLogo": true,
+  "title": "Discover the Perfect Maylands Lifestyle!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0422867291",
+      "phoneNumber": "0422867291",
+      "powerProfile": false,
+      "jobTitle": "Leasing & Investment Support Specialist",
+      "name": "Blake Coonan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/2c2abb1da45560d000d2e7c5c99bbe35be0598568f3790d9f147d92d6b4b6238/main.jpg"
+      },
+      "id": "3898244",
+      "email": "leasing@mouveasset.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a5051b988e3b25d58b0486123c2f97a3a299751cbbd552097d74a460694f3f76/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ebacc5373cd977cc3cb94ad8458773fab76d64f8d060aa2d9cbcf9638b80ebac/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/592b6a281154eefe7b57dbe9923b5240886e430a7217b741f25440e19044ef6d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/502e5fa0804941dc04219c34e626b449c2e606babbadba6d5f25eb59633723d7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6ec5f0e58823206808355f3de0a27159492ea2b2afc981e89bd41c35c9a1d705/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "48/23 Kathleen Ave",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93544205,
+      "longitude": 115.89838587
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "53 Bay View Terrace",
+      "postcode": "6010",
+      "suburb": "Claremont",
+      "state": "WA"
+    },
+    "phoneNumber": "0407939931",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#939C85"
+    },
+    "name": "Mouve Asset Managements",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/32a7f4a940740324f834137bd842c4912cbb96f603bce5656c1a2ba621e380c2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/32a7f4a940740324f834137bd842c4912cbb96f603bce5656c1a2ba621e380c2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/32a7f4a940740324f834137bd842c4912cbb96f603bce5656c1a2ba621e380c2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/acbb628586aad1f660f1e5d338f14ea2342596726ff0b89b9fe029d8b97b3436/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/32a7f4a940740324f834137bd842c4912cbb96f603bce5656c1a2ba621e380c2/logo.jpg",
+        "hero image": "/1536x800/acbb628586aad1f660f1e5d338f14ea2342596726ff0b89b9fe029d8b97b3436/main.jpg",
+        "default": "/160x30/32a7f4a940740324f834137bd842c4912cbb96f603bce5656c1a2ba621e380c2/logo.jpg",
+        "large": "/170x32/32a7f4a940740324f834137bd842c4912cbb96f603bce5656c1a2ba621e380c2/logo.jpg"
+      }
+    },
+    "agencyId": "MTVENP",
+    "email": "sarah@mouveasset.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b51601519918441cbbc15fabf6bdbba6",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445676980",
+  "bond": {
+    "display": "$2,200",
+    "value": 2200
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/bc5cb7cd3bd52e341ffc71580d1589d98e8a02e7f76d615f4f54ec646082bcf3/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "23 Dec 2026",
+    "dateDisplay": "23 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

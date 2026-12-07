@@ -1,0 +1,283 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445689892",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0422588800",
+    "website": "http://www.radiestates.com",
+    "phoneNumber": "0422588800",
+    "powerProfile": false,
+    "name": "Carmen Nguyen",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3995524",
+    "email": "viewings@radiestates.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Enjoy a relaxed lifestyle in this well-positioned two-bedroom apartment, located within the popular Maylands Peninsula precinct.<br/><br/>Offering generous renovated internal living space, the apartment features a spacious lounge and dining area, a well-sized kitchen with plenty of storage and two comfortable bedrooms, with a walk-in robe to the master bedroom.<br/><br/>The apartment also includes an internal laundry and allocated undercover parking, adding to the convenience of everyday living.<br/><br/>PROPERTY FEATURES:<br/>-Two bedrooms<br/>-One bathroom (including internal laundry)<br/>-Spacious lounge and dining area<br/>-Good-sized kitchen with ample storage<br/>-Walk-in robe to master bedroom<br/>-Allocated undercover carport<br/>- Balcony with leafy tree top outlook over the Swan River. <br/><br/>LOCATION:<br/>Enjoy the lifestyle that comes with living on the Maylands Peninsula, with the Swan River, riverside walking and cycling paths, local parks and golf facilities all nearby. Conveniently located with easy access to public transport, Maylands shopping and café precinct, the Perth CBD and major arterial roads.<br/><br/>A great opportunity to enjoy comfortable apartment living in a sought-after riverside location.",
+  "showAgencyLogo": true,
+  "title": "RIVERSIDE LIVING IN A CONVENIENT MAYLANDS LOCATION",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0422588800",
+      "website": "http://www.radiestates.com",
+      "phoneNumber": "0422588800",
+      "powerProfile": false,
+      "name": "Carmen Nguyen",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3995524",
+      "email": "viewings@radiestates.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$680 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7d4ed77e4e4ff9228d63248ec5364c8ee1d17fa7f3a8bf561cc366879ff9e79a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a4a4326d3d34cdc0821a6bddb49d97f82f40057bfe23b591bfd781bdcdfb47de/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7c345cf9fbf1b86306bbbf9a671aceb083e7901b0e58727df8792620e2cf735c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/916036738904e873b9dc1741f12b9c2a56d87dafb7b91788778d85db10aa5490/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2f09b1a424cf9c83cc981982c93f22ebc9831db9cbcec850916c5b68912069a6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3472d1d29f781815c51941e23955129b7dfc69903c030c73a01dc0b3a84f4ace/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/453907382fe651c77704cc4c2f9b5ccc242b794001e7f9d6896028d9b29943b4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4fa35c12eae6edf125e8b8f15cdcd2eb3b7026e0026254ad08a73a44580cae0d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d1e80a2122d1a9982c671b896ccdef1fcbc94f73b1d6bb0ebcfac93c62ce008a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a568ad90e4f4378446a3cf872625f4daf0e2477ec3434f83508f135763014539/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1e16ca4d94e4f9947f4cd1d6041be1ecee776941670530409aa0c7691f86044b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/760c63249e1c63af33f2d0859d0a9cb36f844da0fea4b37f4acf26da486bff53/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c1360b3a1e36e46e5b0500ea0f276e08c0c1c5d4ac31b1f6cc4c8d9ec1653a71/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6a2dc6212a92096f60a17e61e54ee17d05d6ff9e0f64fc1efda0589c05dbd8d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/96d40d0eb04bd4525e083b2f59e023794a531bc18d5476f088cbf5209ab2a72f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bfb8cf8e640da9f31ebcb1d42c0a3fdaa5fd61eac0c27de2a5991652b6be4cf7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40d86a42788b507cbce8d96b01efd28c067a5d0e5bfae811dad74211f310044d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/98744e3e7cdb089794564443b09a33604531996855183916b5d70c72fcbc6b76/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cbe56799eeea4e99a0cd92a4639c96fbc02d13c2a50a5f3008178cf0994b92c2/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "198/12 Wall St",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.94121786,
+      "longitude": 115.9074425
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.radiestates.com",
+    "address": {
+      "streetAddress": "909A Beaufort St",
+      "postcode": "6052",
+      "suburb": "Inglewood",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9275 2945",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#F7e9D0"
+    },
+    "name": "Radi Estates - INGLEWOOD",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/ccf8ed0214631a41b23cb4a51cf5d770f0b399d67f067876c1c923139387b6da/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg",
+        "hero image": "/1536x800/ccf8ed0214631a41b23cb4a51cf5d770f0b399d67f067876c1c923139387b6da/main.jpg",
+        "default": "/160x30/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg",
+        "large": "/170x32/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+      }
+    },
+    "agencyId": "RNPXPH",
+    "email": "info@radiestates.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "deee4de8-cb35-4896-89d8-1ead54f2cf73",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445689892",
+  "bond": {
+    "display": "$2,720",
+    "value": 2720
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/f948c5dda7acebf5bb2d1e948fc0a3a4a617c5152e4931c4811862aa116453d4/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "20 Jan 2027",
+    "dateDisplay": "20 Jan 2027"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

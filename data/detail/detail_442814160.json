@@ -1,0 +1,209 @@
+{
+  "prettyUrl": "property-house-wa-perth-442814160",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9414 3788",
+    "website": "http://www.regalgateway.com",
+    "phoneNumber": "08 9414 3788",
+    "powerProfile": false,
+    "name": "Regal Rentals",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/0dd5799b451e22981df8659b42c52cb21194ab304b7d35e7272dd7cc4e815d5a/main.jpg"
+    },
+    "id": "1441318",
+    "email": "leasing@regalgateway.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Positioned between King Street and Shafto Lane, this beautifully presented, fully furnished one-bedroom apartment is located within the heritage-listed Durham House.<br/><br/>Enjoy the convenience of inner-city living, with Perth's cafes, restaurants, boutique shops, small bars and public transport all just moments from your doorstep.<br/><br/>Available: 27th November 2026<br/><br/>Property Features:<br/>*Spacious bedroom with built-in robe<br/>*Combined bathroom and laundry with shower over bath<br/>*Reverse-cycle air conditioning<br/>*Open-plan living area featuring high ceilings and exposed timber beams<br/>*Functional kitchen with breakfast bar, ample bench space and overhead cupboards<br/><br/>Fully furnished for your convenience<br/><br/>If attending a home open please allow extra time for parking.<br/><br/>Our preferred application platform is:<br/>https://2apply.com.au/login/Mobile<br/>Please note that you may be asked to resubmit your application if an alternative platform is used.<br/><br/>Are You a Landlord?<br/>If you are looking for professional property management services, we would love to hear from you.<br/><br/>Contact Bernie Francis at Regal Gateway Property on (08) 9414 3788 or email help@regalgateway.com for a confidential, no-obligation discussion.<br/><br/>Disclaimer<br/>This advertisement has been prepared for marketing purposes only. While every effort has been made to ensure the information provided is accurate, prospective tenants should make their own enquiries and rely on their own judgement. Regal Gateway Property accepts no responsibility for any loss arising from reliance on the information contained herein.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "Perth - City Living - 1x1 - $580 p/w",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9414 3788",
+      "website": "http://www.regalgateway.com",
+      "phoneNumber": "08 9414 3788",
+      "powerProfile": false,
+      "name": "Regal Rentals",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/0dd5799b451e22981df8659b42c52cb21194ab304b7d35e7272dd7cc4e815d5a/main.jpg"
+      },
+      "id": "1441318",
+      "email": "leasing@regalgateway.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$580 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/db697824de6170f7d5a1257c3e78b0693acbd5a158bca7584c0e3b283d112494/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1bdeb761692934eafe54cfd92eeaad8de2f5bc4169f11e6a997623b4ac122631/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c7bb00672b4ed473a3fcd9b27cd623767204f95b7aed168727df0ac91a3b89f7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a60b933f2c3237d39819a94e6846499dbe575d1277a7cbd1685d4f0065bacac8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9d4bcb208e399c8c9205c1c8e9cf68f478b37adc56b5957fe66028f00e6fd961/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/246b439b206b5385415d3c2545d8e543be2d84b12fab2380a98e3e13ecd8f736/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/89361be740edb2f9b2a8315ab4b1bc99616e955108f780d0c9d7d1d4b3ec4fd2/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "11/838-842 Hay Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95236,
+      "longitude": 115.85448
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.regalgateway.com",
+    "address": {
+      "streetAddress": "10/79 Lyon Road, Harvest Lakes Shopping Village",
+      "postcode": "6164",
+      "suburb": "Atwell",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9414 3788",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#00ACEE"
+    },
+    "name": "Regal Gateway Property",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/9267fad7cc37f65e116b9b1db6b71010e2a3bbd094df0c334496136b8a980b63/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/9267fad7cc37f65e116b9b1db6b71010e2a3bbd094df0c334496136b8a980b63/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/9267fad7cc37f65e116b9b1db6b71010e2a3bbd094df0c334496136b8a980b63/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/9267fad7cc37f65e116b9b1db6b71010e2a3bbd094df0c334496136b8a980b63/logo.jpg",
+        "default": "/160x30/9267fad7cc37f65e116b9b1db6b71010e2a3bbd094df0c334496136b8a980b63/logo.jpg",
+        "large": "/170x32/9267fad7cc37f65e116b9b1db6b71010e2a3bbd094df0c334496136b8a980b63/logo.jpg"
+      }
+    },
+    "agencyId": "PQYZIM",
+    "email": "sam@regalgateway.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R4043469",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "442814160",
+  "bond": {
+    "display": "$2,320",
+    "value": 2320
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/67877c9cd299de123bd0b1a1ef15e1131612c5fd23b9e17a595c30217ac13101/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Thu 10 Dec",
+      "startTimeDisplay": "5:00 PM",
+      "endTimeDisplay": "5:15 PM",
+      "startTime": "2026-12-10T17:00:00",
+      "endTime": "2026-12-10T17:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

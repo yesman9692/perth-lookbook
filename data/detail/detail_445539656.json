@@ -1,0 +1,211 @@
+{
+  "prettyUrl": "property-unit-wa-perth-445539656",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6385 6800",
+    "website": "http://www.kprperth.com.au",
+    "phoneNumber": "08 6385 6800",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Tina Stevens",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/06843b5bed974ebcfccc95ae3d4068a663855a7a1ee54aa9f0b0e90882ab2cc2/main.jpg"
+    },
+    "id": "3594220",
+    "email": "pm1@kprperth.com.au,3975.73094@leaddrop.rexsoftware.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Enjoy the convenience of inner-city living in this light, bright and freshly painted one-bedroom apartment, ideally positioned on the border of Perth and Highgate.<br/><br/>Located within a secure gated complex, this well-presented apartment offers comfortable, low-maintenance living with the added benefit of a private balcony and secure parking.<br/><br/>With shops, cafés, restaurants, beautiful parks and public transport all within easy reach, this is an ideal opportunity to enjoy everything this vibrant location has to offer.<br/><br/>Property Features Include:<br/><br/>• One spacious bedroom <br/>• One bathroom <br/>• Freshly painted throughout <br/>• Plenty of natural light <br/>• Private balcony, perfect for relaxing <br/>• Secure gated complex with pedestrian access <br/>• One secure parking bay <br/>• Convenient, low-maintenance living <br/><br/>Fantastic Location – Everything at Your Doorstep!<br/><br/>Enjoy the convenience of nearby shopping at Woolworths Highgate, the vibrant Beaufort Street café and restaurant precinct, and beautiful Hyde Park.<br/><br/>The Perth CBD is approximately 2km away, just a 5–10-minute drive depending on traffic, with easy access to Northbridge, Mount Lawley and surrounding shopping and entertainment precincts.<br/><br/>Whether you're enjoying your morning coffee on the balcony, taking a leisurely stroll through Hyde Park or exploring the nearby cafés and restaurants, this apartment offers a fantastic lifestyle in a highly convenient location.<br/><br/>Please note the unit is unfurnished.",
+  "showAgencyLogo": false,
+  "title": "1-Bedroom Unit in Perth - available 25th November 2026",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6385 6800",
+      "website": "http://www.kprperth.com.au",
+      "phoneNumber": "08 6385 6800",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Tina Stevens",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/06843b5bed974ebcfccc95ae3d4068a663855a7a1ee54aa9f0b0e90882ab2cc2/main.jpg"
+      },
+      "id": "3594220",
+      "email": "pm1@kprperth.com.au,3975.73094@leaddrop.rexsoftware.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/54e5d837c972bfa57ebb2b348c4520dce7f863f9260f658370472c7e1d9ffe0f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1c9466447c7e0a062bdb7c150f6269607f516d628dc3667cd3be290219dc911b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/345ad517e538755998c3aec92fb2e3c15d5eb4f0c289d5902473e84ce007e476/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cac1775c3dcb2d3b4662fd30b64ed719508f6ba382c355085e46a5f7932733f7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ae7491bbb1988ac614a1b99f19a000e43eabd732d974a37198a1a1a91e887f29/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7ea45dd0a51362bd46f9ef31e11ebe50eec8e7c71868cbf9d5934d30f5f18f3c/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "38/308 Stirling Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94220633,
+      "longitude": 115.86944144
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.kprperth.com.au",
+    "address": {
+      "streetAddress": "338 Beaufort Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6385 6800",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#144069"
+    },
+    "name": "KPR Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg",
+        "default": "/160x30/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg",
+        "large": "/170x32/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+      }
+    },
+    "agencyId": "DABWAN",
+    "email": "support@kprperth.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5348154",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445539656",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/7160d436fd460c4cefcf6d44b397672a180d9bcb6e08d63765fcca7da12bf4d0/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "26 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "10:00 AM",
+      "endTimeDisplay": "10:15 AM",
+      "startTime": "2026-12-09T10:00:00",
+      "endTime": "2026-12-09T10:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

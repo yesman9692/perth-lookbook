@@ -1,0 +1,200 @@
+{
+  "prettyUrl": "property-unit-wa-highgate-444910028",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6118 2766",
+    "website": "http://https://www.platinumpropertyco.com/",
+    "phoneNumber": "08 6118 2766",
+    "powerProfile": false,
+    "jobTitle": "Leasing Agent",
+    "name": "Leasing Agent",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/57c5eaba65898cad1d5f27f7d93f5dd8c4969a9aa672e63d23293bdbd30678db/main.jpg"
+    },
+    "id": "3942996",
+    "email": "leasing@platinumpropertyco.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Welcome to 31/144 Lincoln Street, Highgate, a stylish and low-maintenance one-bedroom apartment offering comfortable modern living in a convenient location. The open-plan living and dining area flows seamlessly into the kitchen, creating a welcoming space that is perfect for relaxing, entertaining, or enjoying your everyday routine.<br/><br/>The generously sized bedroom features a mirrored wardrobe for added storage, while the split system air conditioning in the living and dining area ensures year-round comfort. Ideally positioned close to shops, cafés, restaurants, parks, and public transport, this property is perfect for those looking to enjoy the convenience and lifestyle of Highgate.<br/><br/>Property Features:<br/><br/>•⁠ ⁠1 bedroom<br/>•⁠ ⁠Mirrored wardrobe in bedroom<br/>•⁠ ⁠1 bathroom<br/>•⁠ ⁠Open-plan living and dining area<br/>•⁠ ⁠Kitchen flowing from the living and dining space<br/>•⁠ ⁠Split system air conditioning in living and dining area<br/>•⁠ ⁠Low-maintenance living<br/>•⁠ ⁠No allocated parking bays<br/><br/>Location Highlights:<br/><br/>•⁠ ⁠Convenient Highgate location<br/>•⁠ ⁠Close to local cafés, restaurants, and shops<br/>•⁠ ⁠Nearby parks and recreational areas<br/>•⁠ ⁠Easy access to public transport<br/>•⁠ ⁠Short distance to Perth CBD and Northbridge<br/>•⁠ ⁠Close to local amenities and entertainment<br/><br/>To be updated when an inspection time is available, please request one through realestate.com.<br/><br/>If you would like to apply and have the chance to secure this rental, press the apply link on the realestate.com advert. You are welcome to apply before viewing.<br/><br/>Own your own investment property? If you are looking for property management services, we would love to hear from you. Contact Hayley on 0426 413 850 or hayley@platinumpropertyco.com for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "Modern Comfort Meets Convenient Highgate Living",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6118 2766",
+      "website": "http://https://www.platinumpropertyco.com/",
+      "phoneNumber": "08 6118 2766",
+      "powerProfile": false,
+      "jobTitle": "Leasing Agent",
+      "name": "Leasing Agent",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/57c5eaba65898cad1d5f27f7d93f5dd8c4969a9aa672e63d23293bdbd30678db/main.jpg"
+      },
+      "id": "3942996",
+      "email": "leasing@platinumpropertyco.com"
+    },
+    {
+      "mobilePhoneNumber": "08 6118 2766",
+      "website": "http://https://www.platinumpropertyco.com/",
+      "phoneNumber": "08 6118 2766",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Ebony Bradley",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3780924",
+      "email": "pm7@platinumpropetyco.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$530 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ee7ffb4406b132861f7deac581d94cd120c1518610b95941a497b325d9b0823a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/278e83689449366c4b6c1acd3ae90b9e1d69430a1338bf0de4f28ae35b9985d5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a62ebe72121c038aa340929e31a1dc053e3adc2a317c979fc62e37338cf320c7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/23b50fff9a7640ea87032a88a2fc2cdbb55eec9e4551599ec08c68a20cde3f60/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/11581f73bf2f372a9e26530b063cae8f9f1ca9094a0a3c202191c17fb96ba640/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "31/144 Lincoln Street",
+    "locality": "Highgate",
+    "postcode": "6003",
+    "suburb": "Highgate",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.94055467,
+      "longitude": 115.86768826
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://www.platinumpropertyco.com/",
+    "address": {
+      "streetAddress": "1/18 Kearns Crescent",
+      "postcode": "6153",
+      "suburb": "Ardross",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6118 2766",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#fffffe"
+    },
+    "name": "Platinum Property Co",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/9a1c1f94dc9b03d9e85d2f9d470cfcf61c8a8f3d7a1550c8ff9370428908a18c/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg",
+        "hero image": "/1536x800/9a1c1f94dc9b03d9e85d2f9d470cfcf61c8a8f3d7a1550c8ff9370428908a18c/main.jpg",
+        "default": "/160x30/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg",
+        "large": "/170x32/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+      }
+    },
+    "agencyId": "HZAMDK",
+    "email": "ella@platinumpropertyco.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "022a0a62-117b-4082-91e1-e87033721bd9",
+  "listingId": "444910028",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/9298d402c6da02cb1ff4804faf8a74f25b5bbf7230563dce2e7ce70c2d74dcb3/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "24 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

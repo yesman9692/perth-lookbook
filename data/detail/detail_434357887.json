@@ -1,0 +1,312 @@
+{
+  "prettyUrl": "property-apartment-wa-south+perth-434357887",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9474 2200",
+    "website": "http://www.lally.com.au",
+    "phoneNumber": "08 9474 2200",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Sandie Khong",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/3151191a471f9628ebec5d1dce73ad49f8f5d619e18dafddefa304af72ddb0d0/main.jpg"
+    },
+    "id": "222441",
+    "email": "sandie@ianhutch.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Unfurnished 2 bedrooms and 1 modern bathroom Combined living and dining area opening onto the balcony with reverse cycle air conditioner. <br/><br/>Modern kitchen with dishwasher and ceran cooktop. <br/><br/>Spacious laundry/bathroom with washing machine. <br/><br/>Nice sized bedrooms with near new carpets. <br/><br/>Gym & swimming pool in complex. Secure parking. <br/><br/>Close to transportation & Mends Street shopping precinct. <br/><br/>",
+  "showAgencyLogo": true,
+  "title": "2 Bedrooms Apartment in Great Location",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9474 2200",
+      "website": "http://www.lally.com.au",
+      "phoneNumber": "08 9474 2200",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Sandie Khong",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3151191a471f9628ebec5d1dce73ad49f8f5d619e18dafddefa304af72ddb0d0/main.jpg"
+      },
+      "id": "222441",
+      "email": "sandie@ianhutch.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$630 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/22f400a7a8afe3710f057ac3ca75f2357f90b72e55c010059bc38d60642d787a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b2349f05ba989437fcf0fd23921520f2e55996b4600639d87fd2f810accd5c2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/de104c6fc33ffe39bbd44d73de669ef6936cb715f60a16d735c95b8b930f5695/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/53cfcfd2e2d38b9e427b418723f0e242895dbe385d9dcc0318f67bfe5a3d7b64/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5120721324e0b2844175e2531edc83bf81536c21ed440fc481ddf890a65f16e0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3182c9d0c63ee276fab2e5ac7776b9462392c361f99e1d7fc5561e4eb1912ae4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94a8824df430b443e9e70d97d4ae64200491de0a254835bf412c63ff0d45cbec/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/98763363c53ea67bf126ac45693fb18ba821ee8fcf505402982455f87c201b18/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3d50bac5f7952c19927096f5c0eebdbbd2d78a9892e5f14c5c78a399c0791447/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4cb7680190f1535c42ecae1764fe2f98569c922f70cc4c25750882f74ad06824/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/851e9a1375c82f25e9a9b413d6bd9f230125b0b00906bd2c097ef3f4e41e7de0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/53a9526fb03d5b46189ad4f5fc936273629aba99f90cd0059a6ba3c8e958de34/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/99330fe0c458a66c249fb51dc990cdf29901f4e691f3e8c1b621d6545f63ddfe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bb2e3f0c8ac2ef800bec0f0b0cd83597bac4863861703a1fc1798d332245f650/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b206d3392c70b4f6868931a2335081874389f3249099c32486ebd0a412eda08e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/24e1b886262b2af4c686c142319b47310e70a82aa9c1d56626e1e17e7219a4a0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/88af33c64fb2403f84504747e17d80c23101f95ed7872baa7aba1c08fb2cdf05/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ceeb05f62f53a5aec352efbe7f14d500958d05934c2ff35ee3fb5fb0cb8aac8b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/445f0393400964b4ae122c6e3966751e726bd70264e24bdb0014e62d4d057c19/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f75dda1b6df49de7705d87b501177c80184669d22bca33bda4c68fdbd52e4ec2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/896519d3aad594153638896e152d2cf51554abd583cba09aad0622266d9e88f5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1f754c0b3b2318d18595b21b73f40a83b4913c11469c359fb39ee9d429cbac06/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4b1a316c62c6ea01bab38914473e6348b0aa58c8a8cfe8835ffaaa65bc907072/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3c9e675a6b132c8123d74b8ea584462ce6fb180cba337db0f1428804953a3243/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/904f9843803fb7150b53e54ffe7bfda9ec80e81b7effcef0aa64dbcd7fd3c1d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a614e1eb84f4c9b3499c696e4a63382543063103005228851d9819f90f2c938/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "13/1 HARDY STREET",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97572616,
+      "longitude": 115.84907304
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.lally.com.au",
+    "address": {
+      "streetAddress": "South Shore Centre 2, 3 & 4, 85 South Perth Esplanade (Enter off Mends St)",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9474 2200",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#cf4520"
+    },
+    "name": "Lally Real Estate",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/4e98e07ccc5d0953c8d3dab5321577ac6a7642295382080621bc5e82017d4ded/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg",
+        "hero image": "/1536x800/4e98e07ccc5d0953c8d3dab5321577ac6a7642295382080621bc5e82017d4ded/main.jpg",
+        "default": "/160x30/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg",
+        "large": "/170x32/7e169374995346a833b0749958b3c0adf5cafc21771cd1ec14ba3619ae460e03/logo.jpg"
+      }
+    },
+    "agencyId": "IARSOU",
+    "email": "sales@ianhutch.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2741622",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "434357887",
+  "bond": {
+    "display": "$2,520",
+    "value": 2520
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/af0cf64b044110c4828f51dfc0954de86b2ba7ae8d83627e26039b270a7f967c/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "07 Dec 2026",
+    "dateDisplay": "07 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

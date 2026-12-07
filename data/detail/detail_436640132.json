@@ -1,0 +1,222 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-436640132",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 6261 0666",
+    "website": "http://www.ppmwa.com",
+    "phoneNumber": "08 6261 0666",
+    "powerProfile": false,
+    "jobTitle": "Director",
+    "name": "Kristy Copping",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/72cdc5324ebf65669acb7963435154afadfe2b224f28902895eb00e159ea5139/main.jpg"
+    },
+    "id": "2679218",
+    "email": "leasing@ppmwa.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This unit is a must see! A well-presented, modern 1 bedroom unit with a ground floor car bay makes this unit perfect for the professional, uni student or couple seeking their own space. <br/><br/>The chic unit is conveniently located just 300m from Coles, 650m from the Maylands library and only 1 km from the train station. <br/><br/>Additional features include:<br/>- Spacious combined living area<br/>- Modern bathroom <br/>- Timber Flooring throughout <br/>- Laundry<br/>- Private Balcony<br/>- 1 carbay<br/>- LOCATION, LOCATION LOCATION!<br/><br/>Don't let this opportunity slip away! Contact the PPM team TODAY on 6261 0666 to book an appointment to view this unit. Alternatively, you can schedule a home open through our online booking system by clicking on the \"Book an Inspection Time\" button.<br/><br/>Perth Property Management, offering Perth Rentals and Property Management Services in Perth and metro suburbs.",
+  "showAgencyLogo": true,
+  "title": "Modern Unit Close to Maylands Train Station, Cafes & the Library!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6261 0666",
+      "website": "http://www.ppmwa.com",
+      "phoneNumber": "08 6261 0666",
+      "powerProfile": false,
+      "jobTitle": "Director",
+      "name": "Kristy Copping",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/72cdc5324ebf65669acb7963435154afadfe2b224f28902895eb00e159ea5139/main.jpg"
+      },
+      "id": "2679218",
+      "email": "leasing@ppmwa.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$530 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3fde64f6c7592f192ec2d043506e198a19b57d5b08f66c5ff2e6ea96707563a1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/277b544b78370f295936351f73a44c0e22e98118faaad56ae6f15584ff34b9d5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b5f7230f0046b7fed5b2a815939905763742267b57aa1043d38a3db820c28267/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/066e06f25081aca509505b5c2adced38fc5cbf1765056b0531efa79b8da3d53d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7206ef6248f68386c77d68ba3e99be003a27249f61117399fac2ba4ad643de6e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/557c0356def970e177fe9ad6a6daa352e059467ad21a3787e8727056499e0e47/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/724fb445ed0b51714d9f3568588cedea6e9761e693f3da5ebc4ad4fdce509ec3/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "12/86 Caledonian Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93066538,
+      "longitude": 115.90017629
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ppmwa.com",
+    "address": {
+      "streetAddress": "1232 Hay Street",
+      "postcode": "6005",
+      "suburb": "West Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6261 0666",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#84bc03"
+    },
+    "name": "Perth Property Management",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/283f9e32ca2b2d6eb7e22aaf573efa15f7ad13e0873262c30eb2013d9e4cdcb8/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg",
+        "hero image": "/1536x800/283f9e32ca2b2d6eb7e22aaf573efa15f7ad13e0873262c30eb2013d9e4cdcb8/main.jpg",
+        "default": "/160x30/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg",
+        "large": "/170x32/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+      }
+    },
+    "agencyId": "SUMTDY",
+    "email": "kristy@ppmwa.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R1003849",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "436640132",
+  "bond": {
+    "display": "$2,120",
+    "value": 2120
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/6783d2b7e05b8da269af623703ac969135e2121b9619bc7856d3514c047523f2/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

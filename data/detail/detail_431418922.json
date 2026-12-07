@@ -1,0 +1,236 @@
+{
+  "prettyUrl": "property-unit-wa-subiaco-431418922",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 6261 0666",
+    "website": "http://www.ppmwa.com",
+    "phoneNumber": "08 6261 0666",
+    "powerProfile": false,
+    "jobTitle": "Director",
+    "name": "Kristy Copping",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/72cdc5324ebf65669acb7963435154afadfe2b224f28902895eb00e159ea5139/main.jpg"
+    },
+    "id": "2679218",
+    "email": "leasing@ppmwa.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "EXCLUSIVE 1 bedroom unit situated in the heart of trendy Subiaco. The home boasts an open floor plan with plenty of living space, prime location and a LARGE courtyard, perfect for entertaining family and friends.<br/><br/>This exclusive home boasts fantastic lifestyle choices at your doorstep including parks, restaurants, shops and schools. Conveniently just metres the beautiful Market Square Park, 400m to the Subiaco Square shopping Centre, 350m to the trendy Rokeby Road cafe strip and JUST 2.5km to the CBD.<br/><br/>Property features include:<br/>- refurbished 1x1x2 unit located just off Hay Street and Rokeby Road<br/>- Open plan living <br/>- Large private courtyard perfect for relaxing or alfresco dining<br/>- Kitchen features quality appliances, a dishwasher and plenty of storage space<br/>- Spacious combined living and dining area includes split system air conditioning<br/>- Generously sized bedroom complete with built in wardrobes <br/>- Modern bathroom<br/>- Secure complex with security gate access <br/>- 2 car bays (one undercover) <br/>- Visitor Bays<br/>- Polished floorboards throughout<br/>- LOCATION, LOCATION LOCATION!<br/><br/>If you are seeking VALUE, CONVENIENCE and LIFESTYLE don't delay! Call the PPM team TODAY on (08) 6261 0666 to book a viewing ANYTIME! Alternatively, you can schedule a home open through our online booking system by clicking on the \"Book an Inspection Time\" button.<br/><br/>Perth Property Management, offering Perth Rentals and Property Management Services in Perth and metro suburbs.",
+  "showAgencyLogo": true,
+  "title": "FANTASTIC HOME OFFERING SUBIACO CAFE LIFESTYLE",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6261 0666",
+      "website": "http://www.ppmwa.com",
+      "phoneNumber": "08 6261 0666",
+      "powerProfile": false,
+      "jobTitle": "Director",
+      "name": "Kristy Copping",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/72cdc5324ebf65669acb7963435154afadfe2b224f28902895eb00e159ea5139/main.jpg"
+      },
+      "id": "2679218",
+      "email": "leasing@ppmwa.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6887c8f6b29a33c20a7d355c052613969f74180968868198daf00b0dea2b97ba/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a80e3cba2346e3620aa2f0a0697f6f4c624ca4136986a11442b7eba0693629ff/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/038872ea2de293ac4e52e62b27c13e57026b27a347163b5d7891241aa7ec406d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/907638d38c345887ca4a46925b77f0df3f933204510b0108118bd9113ce64091/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8a183271eca35458e621b1b0d35086dcc50cebc00591789b1d4a8c0ab749287a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/364ecb169a27435dd447d8a85e11aee3726c3d31f7139ff34210ab1560cd9e7c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d6a5d701833f8f399e80072c545c88db5daeaf73427d046bc70b8ec62ff1e1d4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2ca7ddff3e7c913dd5aa628b88c6b8f7022faf0f496a7b4fbc1535ad504b2977/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/69cf6a489841a758d6b365dbbedd1ed5065dbb25be602255fc68111f581f10ba/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "3/250 York Street",
+    "locality": "Subiaco",
+    "postcode": "6008",
+    "suburb": "Subiaco",
+    "postCode": "6008",
+    "location": {
+      "latitude": -31.94594182,
+      "longitude": 115.82690661
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ppmwa.com",
+    "address": {
+      "streetAddress": "1232 Hay Street",
+      "postcode": "6005",
+      "suburb": "West Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6261 0666",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#84bc03"
+    },
+    "name": "Perth Property Management",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/283f9e32ca2b2d6eb7e22aaf573efa15f7ad13e0873262c30eb2013d9e4cdcb8/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg",
+        "hero image": "/1536x800/283f9e32ca2b2d6eb7e22aaf573efa15f7ad13e0873262c30eb2013d9e4cdcb8/main.jpg",
+        "default": "/160x30/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg",
+        "large": "/170x32/4f5498e8f18338dde652b6338aa57a25c15bdbdf3fc4c1c606299f532ef91a04/logo.jpg"
+      }
+    },
+    "agencyId": "SUMTDY",
+    "email": "kristy@ppmwa.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R1055254",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 2",
+        "Courtyard",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Floorboards",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "431418922",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/f782d92e48bc9b85ebf1610bd8f3913f28881f6a864f15919be6426bfc7c59d8/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "18 Dec 2026",
+    "dateDisplay": "18 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

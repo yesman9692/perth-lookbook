@@ -1,0 +1,177 @@
+{
+  "prettyUrl": "property-studio-wa-west+perth-445323404",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0487477771",
+    "website": "http://www.socorealty.com.au",
+    "phoneNumber": "0487477771",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Karen Sullivan",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/c2578e3845aff136e19abf19d2fcc25faa9e39c0768c3acfb828dc1aa489dc34/main.jpg"
+    },
+    "id": "1893618",
+    "email": "leasing@socorealty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Freshly renovated studio apartment with three separate areas... Kitchen/Bathroom/Living & Sleeping<br/><br/>* Split system Air Con<br/>* Brand new Gas Appliances<br/>* Fridge included<br/>* New flooring<br/>* Street parking permit for one vehicle<br/><br/>Register your interest on line and call Karen on 0487 477 771 with enquiries.",
+  "showAgencyLogo": true,
+  "title": "Cool Vibe! More photos coming soon!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0487477771",
+      "website": "http://www.socorealty.com.au",
+      "phoneNumber": "0487477771",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Karen Sullivan",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/c2578e3845aff136e19abf19d2fcc25faa9e39c0768c3acfb828dc1aa489dc34/main.jpg"
+      },
+      "id": "1893618",
+      "email": "leasing@socorealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "studio",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [],
+  "address": {
+    "streetAddress": "13/45 Malcolm Street",
+    "locality": "West Perth",
+    "postcode": "6005",
+    "suburb": "West Perth",
+    "postCode": "6005",
+    "location": {
+      "latitude": -31.95338661,
+      "longitude": 115.84707071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.socorealty.com.au",
+    "address": {
+      "streetAddress": "57 Angelo Street",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6186 4131",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#011414"
+    },
+    "name": "Soco Realty - South Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/eb3d7076ac0542d684399754d0b31bb4a00a627219251c04be5d552909ece805/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/eb3d7076ac0542d684399754d0b31bb4a00a627219251c04be5d552909ece805/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/eb3d7076ac0542d684399754d0b31bb4a00a627219251c04be5d552909ece805/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/50f779072c9450fbb9b10fa89cb29b38e8430544684b2b0859b6dcd7cafeec3f/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/eb3d7076ac0542d684399754d0b31bb4a00a627219251c04be5d552909ece805/logo.jpg",
+        "hero image": "/1536x800/50f779072c9450fbb9b10fa89cb29b38e8430544684b2b0859b6dcd7cafeec3f/main.jpg",
+        "default": "/160x30/eb3d7076ac0542d684399754d0b31bb4a00a627219251c04be5d552909ece805/logo.jpg",
+        "large": "/170x32/eb3d7076ac0542d684399754d0b31bb4a00a627219251c04be5d552909ece805/logo.jpg"
+      }
+    },
+    "agencyId": "DZSFIG",
+    "email": "ashleigh@socorealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b4ef00762c4141febd9b296545d5c824",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445323404",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/ade754527ac4c0432146daf256fc02ccb428cda6f8499f8c69a8d8d78c0ce4ed/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "02 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

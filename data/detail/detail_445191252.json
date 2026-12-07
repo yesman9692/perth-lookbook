@@ -1,0 +1,233 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445191252",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9225 7000",
+    "website": "http://www.markhay.com.au",
+    "phoneNumber": "08 9225 7000",
+    "powerProfile": false,
+    "name": "Property Management Team",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/7750a4e46f63bc08df8c86c522982e874e7c704e1694966bd5bf029fdc6aefaf/main.jpg"
+    },
+    "id": "1706686",
+    "email": "leasing@markhay.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This property is perfectly located in the heart of the East Perth and nestled away in a quiet spot and ready for you to enjoy now. <br/><br/>This property comes furnished and features one bedroom, separate lounge, kitchen, bathroom and car bay. <br/><br/>Close to Public Transport, Cafe's, Restaurants, Parks and much more it is the ideal location for anyone looking for that lock and leave lifestyle. <br/><br/>Features:<br/>-Furnished<br/>-1x Car bay<br/>-Ideal inner city location<br/>-10th floor<br/>-Large apartment with separate lounge/dining area<br/>-Neat, tidy and clean<br/>-Close to Public Transport, Cafe's and much more<br/><br/>We would love to see you at our next Home Open. To book an inspection, please register your details through the “Book an Inspection” button and confirm your attendance when prompted.<br/> <br/>As we are proactive at leasing properties, home open times are subject to change/cancel due to the property leasing quickly. If your details are registered, you will be notified of any changes. <br/>If you do not confirm your attendance, the viewing may not proceed. To help you secure a rental property, we invite you to hit the 'apply now' button. Thank you.<br/> <br/>Check out our other properties at www.markhay.com.au.",
+  "showAgencyLogo": true,
+  "title": "Prime East Perth Location",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9225 7000",
+      "website": "http://www.markhay.com.au",
+      "phoneNumber": "08 9225 7000",
+      "powerProfile": false,
+      "name": "Property Management Team",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/7750a4e46f63bc08df8c86c522982e874e7c704e1694966bd5bf029fdc6aefaf/main.jpg"
+      },
+      "id": "1706686",
+      "email": "leasing@markhay.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$460 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/276f32871bac60da2e46e4b298f4ff9a11f59f173ee6c16d9344ed53f3b97182/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/700bc5f0e6fd73b853fb01b3757eb4335028644c2c48bdc8fd29812cf1cafa7d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40967c6b5ec9090768d740f81c0383f98d300554d49b09b290d8cb79fef4b2fc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/56e03426b5ac52ca8e22f8f50c6eadd22366a124610240b941b8eff628e164a5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/54adc91893fe71f22f57547e8b8fde52db2c5b49f7578630daba3383e5c28a3a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fcada2f66920df596fa64c911e412ef3d6dc01725145e329e94e7e0003266095/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61b03172466c06a414a8f937d2f33e5d1025391688d80e6a4a89c3f3d99bb1d5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/aeaf99598d5957a84f6e4f6efb17ff1d8614d9b2cb793d787c917a88cf474f1a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1002/112-122 Goderich Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.9563263,
+      "longitude": 115.87025473
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.markhay.com.au",
+    "address": {
+      "streetAddress": "28/118 Royal Street",
+      "postcode": "6004",
+      "suburb": "East Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9225 7000",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#1ab7ea"
+    },
+    "name": "Mark Hay - East Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/642750df3679d327c833c767e348a18705ac94a351c1c7b8d113a321e7760e6d/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif",
+        "hero image": "/1536x800/642750df3679d327c833c767e348a18705ac94a351c1c7b8d113a321e7760e6d/main.gif",
+        "default": "/160x30/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif",
+        "large": "/170x32/75aad0a2b7ff6e92068ba7fcf2e4396fe096d6263778cb0858f4c7a3ee3aceed/logo.gif"
+      }
+    },
+    "agencyId": "MAHEAA",
+    "email": "salesadmin1@markhay.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5281887",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Intercom",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445191252",
+  "bond": {
+    "display": "$1,840",
+    "value": 1840
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a61b103ee15c83475677d241f41bfe6cf3ee32af6905f42b80ca1fecf04b2879/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "07 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,208 @@
+{
+  "prettyUrl": "property-unit-wa-victoria+park-445513112",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6118 2766",
+    "website": "http://https://www.platinumpropertyco.com/",
+    "phoneNumber": "08 6118 2766",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Dolina Sekodel",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/274ed6922e37b2e61d393147edc2d52bff807c707a700f071ad2586f2b1ecede/main.jpg"
+    },
+    "id": "3703892",
+    "email": "pm5@platinumpropertyco.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Positioned within a secure apartment complex, this charming one-bedroom apartment offers comfortable, low-maintenance living with the added bonus of breathtaking city views.<br/><br/>Inside, you will find a spacious living area providing plenty of room to relax and unwind, complemented by a practical kitchen featuring ample storage options. The well-sized bedroom offers a comfortable retreat, while the neat and modest bathroom provides everything you need for easy everyday living.<br/><br/>Ideal for a single occupant or couple seeking a convenient lifestyle without the upkeep of a larger property, this apartment offers simplicity, comfort and an excellent location.<br/><br/>Enjoy being just moments from the vibrant Victoria Park café and restaurant strip along Albany Highway, where an abundance of popular eateries, cafés and local attractions await. With nearby shopping outlets, chemists and everyday amenities all within easy reach, convenience is right at your doorstep.<br/><br/>Property Features:<br/><br/>One well-sized bedroom<br/><br/>Spacious living area<br/><br/>Practical kitchen with ample storage<br/><br/>Neat and functional bathroom<br/><br/>Breathtaking city views<br/><br/>Secure apartment complex<br/><br/>Low-maintenance lifestyle<br/><br/>Convenient location close to Albany Highway cafés, restaurants and shopping amenities<br/><br/>Location Highlights:<br/><br/>Moments from the vibrant Albany Highway café and restaurant precinct<br/><br/>Close to local shopping outlets and chemists<br/><br/>Convenient access to everyday amenities<br/><br/>Enjoy the lifestyle and convenience of Victoria Park living<br/><br/>If you're looking for a simple, comfortable and conveniently located apartment with beautiful city views, this one is well worth your inspection!<br/><br/>Disclaimer: All information contained has been prepared for advertising and marketing purposes only and is not intended to form part of any contract. Whilst every effort is made for the accuracy of this information, which is believed to be correct, neither the Agent nor the client nor employees of both, guarantee their accuracy and accept no responsibility for the results of any actions taken, or reliance placed upon this document. Interested parties should make enquiries and rely on their personal judgement to satisfy themselves in all respects.",
+  "showAgencyLogo": true,
+  "title": "City Views & Convenient Victoria Park Living!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6118 2766",
+      "website": "http://https://www.platinumpropertyco.com/",
+      "phoneNumber": "08 6118 2766",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Dolina Sekodel",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/274ed6922e37b2e61d393147edc2d52bff807c707a700f071ad2586f2b1ecede/main.jpg"
+      },
+      "id": "3703892",
+      "email": "pm5@platinumpropertyco.com"
+    },
+    {
+      "mobilePhoneNumber": "08 6118 2766",
+      "website": "http://https://www.platinumpropertyco.com/",
+      "phoneNumber": "08 6118 2766",
+      "powerProfile": false,
+      "jobTitle": "Leasing Agent",
+      "name": "Leasing Agent",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/57c5eaba65898cad1d5f27f7d93f5dd8c4969a9aa672e63d23293bdbd30678db/main.jpg"
+      },
+      "id": "3942996",
+      "email": "leasing@platinumpropertyco.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ef5e46d49fa6ddb0fcec7ebf974092f6a9805f8e7aef46eec08117fc3f7eb96/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bcde3cc82719eaf88b09e7bd30c0982e631c79516b71e63e27c4916e8a21d719/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "26/68 McMaster Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97674661,
+      "longitude": 115.8907607
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://www.platinumpropertyco.com/",
+    "address": {
+      "streetAddress": "1/18 Kearns Crescent",
+      "postcode": "6153",
+      "suburb": "Ardross",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6118 2766",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#fffffe"
+    },
+    "name": "Platinum Property Co",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/9a1c1f94dc9b03d9e85d2f9d470cfcf61c8a8f3d7a1550c8ff9370428908a18c/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg",
+        "hero image": "/1536x800/9a1c1f94dc9b03d9e85d2f9d470cfcf61c8a8f3d7a1550c8ff9370428908a18c/main.jpg",
+        "default": "/160x30/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg",
+        "large": "/170x32/888f14d148cf85f9f706cf287ec9ff38ad440a4a12b798ee687acbc4daf3a88c/logo.jpg"
+      }
+    },
+    "agencyId": "HZAMDK",
+    "email": "ella@platinumpropertyco.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "9f0dfa6a-73f0-4f5c-92b0-545b27e47c22",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445513112",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/9fb0aea786f8e48caf82e064cac01dcbd4ef0bc49541ba03dcdc60d48bd5daa3/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

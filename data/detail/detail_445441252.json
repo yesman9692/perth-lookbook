@@ -1,0 +1,206 @@
+{
+  "prettyUrl": "property-unit-wa-north+perth-445441252",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6385 6800",
+    "website": "http://www.kprperth.com.au",
+    "phoneNumber": "08 6385 6800",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Tina Stevens",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/06843b5bed974ebcfccc95ae3d4068a663855a7a1ee54aa9f0b0e90882ab2cc2/main.jpg"
+    },
+    "id": "3594220",
+    "email": "pm1@kprperth.com.au,3975.73094@leaddrop.rexsoftware.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Step into effortless living with this updated and neatly presented fully furnished apartment. Perfect for tenants seeking peace, privacy, and convenience, surrounded by leafy greenery and only moments from the vibrant Beaufort Street precinct.<br/><br/>Property Features:<br/><br/>* Move-in ready and well maintained throughout<br/>* Modern open-plan kitchen complete with gas cooktop, dishwasher and fridge included<br/>* Well-laid-out living area opening onto a private covered balcony with tranquil treetop views<br/>* Neat and tidy bathroom featuring shower, vanity and toilet<br/>* Abundance of natural light <br/>* Communal laundry facilities for added convenience<br/>* Peaceful and well-maintained complex environment<br/><br/>Location Highlights:<br/><br/>* Walking distance to cafés and Hyde Park<br/>* Close to ECU Mount Lawley, local shops, restaurants and public transport<br/>* Easy access to Perth CBD<br/><br/>Offering the perfect combination of comfort, convenience and lifestyle, this neat, fully furnished apartment is ready for its next tenant to move in and enjoy. Don't miss this fantastic opportunity to secure a quality rental in a sought-after location.",
+  "showAgencyLogo": false,
+  "title": "Full furnished 1-bedroom apartment - available 11th December",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6385 6800",
+      "website": "http://www.kprperth.com.au",
+      "phoneNumber": "08 6385 6800",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Tina Stevens",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/06843b5bed974ebcfccc95ae3d4068a663855a7a1ee54aa9f0b0e90882ab2cc2/main.jpg"
+      },
+      "id": "3594220",
+      "email": "pm1@kprperth.com.au,3975.73094@leaddrop.rexsoftware.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fdbb83e9107bee7ff2565afb31a430d2f596c8e6d4d9bc486a431562d5611898/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ac22c3aa9fa7404d3e6d5334d5bfc310aa9cbddce045d27b47f52b0bac21550c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/67061f626a3679b21e8591073a713464c40712168b1da1801b5b7b1aac4667f6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6e22644a70a57b8b69131509083cfeaa83760accacdc5fe6673d438ad79ba146/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4fb4f7a4ad41530e7c5d9ee999de20d3e1ce2adcfd2d6c4e6d966b50f72821ee/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "Unit 22/209 Walcott Street",
+    "locality": "North Perth",
+    "postcode": "6006",
+    "suburb": "North Perth",
+    "postCode": "6006",
+    "location": {
+      "latitude": -31.92699276,
+      "longitude": 115.86285289
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.kprperth.com.au",
+    "address": {
+      "streetAddress": "338 Beaufort Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6385 6800",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#144069"
+    },
+    "name": "KPR Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg",
+        "default": "/160x30/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg",
+        "large": "/170x32/b735bbcbda4e01d2bc9a59b006ecf0a3081aaac67d8da4ce14c404505942c4ed/logo.jpg"
+      }
+    },
+    "agencyId": "DABWAN",
+    "email": "support@kprperth.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5333802",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445441252",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/7fd2f08d3e19733a7ca94db7c651f1759fb26841a95cb307acc9c927b182e2e0/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "15 Dec 2026",
+    "dateDisplay": "15 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "4:30 PM",
+      "endTimeDisplay": "4:45 PM",
+      "startTime": "2026-12-09T16:30:00",
+      "endTime": "2026-12-09T16:45:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,255 @@
+{
+  "prettyUrl": "property-apartment-wa-como-445671848",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0416148486",
+    "website": "http://www.bourkes.com.au",
+    "phoneNumber": "0416148486",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Ellie Flannery",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ad7e7dc9edf21c897eb00721995b2cd10f30798dc72bbafe36a3f689defea918/main.jpg"
+    },
+    "id": "3427592",
+    "email": "ellie@bourkes.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Get in early for this 2 bedroom and 1 bathroom unit located in Como. <br/><br/>And with all the convenience of a ground floor apartment in this location, you will find a cafe, major bus route, a train station and a beautiful park all within a short walking distance.<br/><br/>This property features:<br/>- Modern kitchen with electric cook top, plenty of storage space.<br/>- Large bathroom laundry combination.<br/>- Master bedroom with built in robes.<br/>- Single car bay <br/>- Sorry this home is not suitable for pets. <br/><br/>This location offers:<br/>200m walk to Neil McDougall Park<br/>250m walk to Canning Highway bus stop<br/>1.1km to Canning Bridge Train Station / Swan River<br/>1.3km to Ley Street Café strip<br/>1.5km to Preston Street restaurant and cafe precinct<br/>12 minute drive (8km) to Perth CBD<br/><br/>Please register your details by clicking the button to \"book an inspection\" or \"register for an inspection\". You will then receive an email with a link to apply.",
+  "showAgencyLogo": true,
+  "title": "FANTASTIC 2 BEDROOM 1 BATHROOM UNIT IN COMO!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0416148486",
+      "website": "http://www.bourkes.com.au",
+      "phoneNumber": "0416148486",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Ellie Flannery",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ad7e7dc9edf21c897eb00721995b2cd10f30798dc72bbafe36a3f689defea918/main.jpg"
+      },
+      "id": "3427592",
+      "email": "ellie@bourkes.com.au"
+    },
+    {
+      "mobilePhoneNumber": "0419536954",
+      "website": "http://www.bourkes.com.au",
+      "phoneNumber": "0419536954",
+      "powerProfile": false,
+      "name": "Leasing Manager",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/b1a47c6f48b40e5593f8037eae55822127ca2f2cb8b2a844dba7725dd2b783e1/main.jpg"
+      },
+      "id": "3544300",
+      "email": "leasing@bourkes.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/45b3095c94498b5f2c1f798305c20a013edd60acffa5daa484cc414c93688330/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/18c784bf4c2eb7aeecd30a7b6d5c615fb4f7db68f98cdbfee877a567afec4e63/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0ec761c0176354f32d2b1bcec3eefae46c304c4562cddfc370a10c0511e97ef2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8ecc4e927af91b3aae8a2b1d320124a0079fb2de9ac2edc104e072dfac949091/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0a8449dca36595edd2d6eb28e8dc71a9d49ee47fad2b61018b18e6bf2fdfce11/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f4760f0c24c67a98858234c3efad7840e945c931cd73d9c332e4f063c116fbf9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2ec5944e6b9ae3dcdd645163b0d754f5736e0d4a476e77f7a004637caa44d162/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4bca6687518f6b4ae9ed69a98a5dfa51314681fd18da7c8702e998672de4aaa1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8ef4cbf174f8589cb737f6b55be5e5cb5e3a07a49065e72d1e092caf1664fdb4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a8accdf7f6fb9def95a3938c8a68c7464b78e27c0a68633c78b30d2a79de2e78/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "10/26 Baldwin Street",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -32.00358243,
+      "longitude": 115.8636934
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.bourkes.com.au",
+    "address": {
+      "streetAddress": "272 Canning Highway",
+      "postcode": "6152",
+      "suburb": "Como",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9474 2000",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#383839"
+    },
+    "name": "Bourkes - South Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/56565f750bdb3cabea2662a058ca9d3640488f7a9c50fdb3c645c8be25ee4a1a/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg",
+        "hero image": "/1536x800/56565f750bdb3cabea2662a058ca9d3640488f7a9c50fdb3c645c8be25ee4a1a/main.jpg",
+        "default": "/160x30/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg",
+        "large": "/170x32/ed80db0ba89a6f13e27449fea7db47fd3cc8db75b0aa1bd67e79a3f750a58895/logo.jpg"
+      }
+    },
+    "agencyId": "OPRVGJ",
+    "email": "sales.admin@bourkes.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6945960",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Gas Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445671848",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/eef05256fbae47e2c900d7b7bc4158a2116ee3167073aa9a3ab5f9f93087d2de/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "10 Dec 2026",
+    "dateDisplay": "10 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "prettyUrl": "property-unit-wa-east+perth-434748863",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "(08) 9344 1322",
+    "website": "http://www.raywhite.com/cgi-bin/rsearch?a=xrw&ag=XRWXDL&cu=XRW2&page=home",
+    "phoneNumber": "(08) 9344 1322",
+    "powerProfile": false,
+    "name": "Jo Nguyen",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ef45187fcc1b8ca6d5ac9883895d03da1d9669ee695bb76072323bb6e51f355b/main.jpg"
+    },
+    "id": "3519840",
+    "email": "pm6.whiteman@raywhite.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "**Enjoy convenient inner-city living in this well-located studio apartment, offering one bedroom and one bathroom. Situated close to the WACA Ground, cafés, public transport and local parks, this property is ideal for students or couples seeking easy access to the city.<br/><br/>* Property Features:<br/><br/>Fridge included.<br/><br/>Shared on-site laundry facilities.<br/><br/>One allocated parking bay, plus additional street parking.<br/><br/>No pets allowed.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "INNER CITY STUDIO APPARTMENT",
+  "listers": [
+    {
+      "mobilePhoneNumber": "(08) 9344 1322",
+      "website": "http://www.raywhite.com/cgi-bin/rsearch?a=xrw&ag=XRWXDL&cu=XRW2&page=home",
+      "phoneNumber": "(08) 9344 1322",
+      "powerProfile": false,
+      "name": "Jo Nguyen",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ef45187fcc1b8ca6d5ac9883895d03da1d9669ee695bb76072323bb6e51f355b/main.jpg"
+      },
+      "id": "3519840",
+      "email": "pm6.whiteman@raywhite.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://img.youtube.com",
+      "name": "video",
+      "id": "RGpxwZ0K1do",
+      "video": true,
+      "uri": "/vi/RGpxwZ0K1do/0.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d7f0d3eb6298cb3c992b47ba21253e5f77a6b41fd72dc166920d1042bad3a7b0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c12a11a4baf02617f04b9c9059067ff9b4e5bd274ec739b76ac48bc4fdbb5eae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5946638e93a7df97a330f1a7f8240f152cbae73389c81ecd40759a97dffe5565/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ac1533a3b365df7e0ab895cb3ccb3fe9d3a8c947a913f6f81c98b779025e6e87/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/475562c24abc6aa97da32fcb3599c88df1ae85cbe2e8f971aabf8a22f1b69c68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c12c559213bc64293a90241d6fa4f33b68bcd40a0254482340f9ecc084bb3fd9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/15414b1d29a4ebcf96371ab58e5fde0e397519142e096e08fcced0c2b4c0a357/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "63/60 Forrest Avenue",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95764,
+      "longitude": 115.8756
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.raywhite.com/cgi-bin/rsearch?a=xrw&ag=XRWXDL&cu=XRW2&page=home",
+    "address": {
+      "streetAddress": "MORLEY",
+      "postcode": "6061",
+      "suburb": "Mirrabooka",
+      "state": "WA"
+    },
+    "phoneNumber": "(08) 9344 1322",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffe512"
+    },
+    "name": "Ray White - Whiteman & Associates",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/84af0895c1bea2bb30ddb4073764d43652812d349c804e8f42885bd29691a755/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/84af0895c1bea2bb30ddb4073764d43652812d349c804e8f42885bd29691a755/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/84af0895c1bea2bb30ddb4073764d43652812d349c804e8f42885bd29691a755/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/84af0895c1bea2bb30ddb4073764d43652812d349c804e8f42885bd29691a755/logo.jpg",
+        "default": "/160x30/84af0895c1bea2bb30ddb4073764d43652812d349c804e8f42885bd29691a755/logo.jpg",
+        "large": "/170x32/84af0895c1bea2bb30ddb4073764d43652812d349c804e8f42885bd29691a755/logo.jpg"
+      }
+    },
+    "agencyId": "XRWXDL",
+    "email": "whiteman.wa@raywhite.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R1404947",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "434748863",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/5287e764d3ffa3ce05f94188100b92f28c47224be861248ea39b90ba01dc2bc9/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "23 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

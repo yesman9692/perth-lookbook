@@ -1,0 +1,207 @@
+{
+  "prettyUrl": "property-apartment-wa-west+perth-445643648",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "(08) 9207 2088",
+    "website": "http://www.xceedre.com.au",
+    "phoneNumber": "(08) 9207 2088",
+    "powerProfile": false,
+    "jobTitle": "Investment Consultant",
+    "name": "Aamber Saunders",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/3faf6d9ca06f7c7973739f82248596390fb3d14ea2abe58692d02e3fe9a6003b/main.jpg"
+    },
+    "id": "3663312",
+    "email": "Q562IPVY@mail.snug.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Enjoy the best of inner-city living in this beautifully presented one-bedroom apartment, perfectly positioned within a charming classic West Perth complex. Offering comfort, convenience and a fantastic location, this apartment is ideal for those wanting to enjoy a relaxed lifestyle just moments from the Perth CBD and the beautiful surrounds of Kings Park.<br/><br/>Featuring a spacious balcony, modern kitchen and a light-filled living area, this apartment offers the perfect combination of low-maintenance living and everyday convenience.<br/><br/>Property Highlights:<br/>- Unfurnished apartment<br/>- One generous bedroom with built-in robes and elegant French doors opening onto the balcony<br/>- Well-appointed modern kitchen with ample storage<br/>- Comfortable living area with air conditioning<br/>- Generous private balcony, perfect for enjoying your morning coffee or unwinding after a busy day<br/>- Bathroom incorporating laundry facilities, complete with dryer<br/>- One allocated storeroom<br/>- One undercover, secure car bay<br/><br/>Complex Features:<br/>Secure complex with intercom access<br/>Fantastic rooftop garden and BBQ entertainment area<br/>Within walking distance of the beautiful Kings Park<br/>Convenient access to the Perth CBD, local cafes and surrounding amenities<br/>Excellent connectivity to both the Mitchell and Kwinana Freeways<br/>Enjoy the Best of West Perth!<br/><br/>Location is everything, and this apartment certainly delivers! Take advantage of being just moments from Kings Park, where you can enjoy beautiful walking trails, open green spaces and stunning city views. With the Perth CBD, local cafes, restaurants and everyday conveniences all within easy reach, you'll have everything you need right at your doorstep.<br/><br/>Whether you're commuting into the city or enjoying everything West Perth has to offer, this is an opportunity to secure a fantastic low-maintenance lifestyle in a sought-after location.<br/><br/>Please Note Complex Facilities:<br/>Due to time constraints and apartment building policies, the complex facilities will not be available for viewing during scheduled home opens.<br/><br/>Available: 22 December 2026<br/>Lease term: 12 months minimum<br/>Please include a cover letter in your application.<br/><br/>Please attend the home open under the name you intend to apply with.<br/>If you're viewing the property on behalf of someone else, make sure you're registered to attend using your own details, as you wont be able to submit an application unless your attendance has been recorded.<br/><br/>Life is better with Xceed!",
+  "showAgencyLogo": true,
+  "title": "CITY FRINGE LIVING WITH A TOUCH OF CLASS!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "(08) 9207 2088",
+      "website": "http://www.xceedre.com.au",
+      "phoneNumber": "(08) 9207 2088",
+      "powerProfile": false,
+      "jobTitle": "Investment Consultant",
+      "name": "Aamber Saunders",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3faf6d9ca06f7c7973739f82248596390fb3d14ea2abe58692d02e3fe9a6003b/main.jpg"
+      },
+      "id": "3663312",
+      "email": "Q562IPVY@mail.snug.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$630 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/97372be0aebcaa0152c4c7bbd37253e6de6eba029a7c9b7a2910dd48aa428667/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bad2d9e06692fc9e0333d206f8750b46da05a50827172440c2df3e2193e3c0e1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5cb81d58e251afc9438f9c5ac5b05e456460beb68726e6931b7caac71feed403/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e9c8cec53f10cc799e56cf05d76e01bb71b157436d09d8fa9fde7b44dd602db9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2a64ec0d16ebf6c96b586da4a8dfa90ecbdc64026dc77b4d505ed5c07c4c6f85/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "14/48 Havelock St",
+    "locality": "West Perth",
+    "postcode": "6005",
+    "suburb": "West Perth",
+    "postCode": "6005",
+    "location": {
+      "latitude": -31.95017368,
+      "longitude": 115.84440387
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.xceedre.com.au",
+    "address": {
+      "streetAddress": "Level 8, 3 Hasler Road",
+      "postcode": "6017",
+      "suburb": "Herdsman",
+      "state": "WA"
+    },
+    "phoneNumber": "(08) 9207 2088",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#2c2c2c"
+    },
+    "name": "Xceed Real Estate - HERDSMAN",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/d47e8d278789eb5489da7cba2dbe4c0dd46ca86d60ce43f389fd0b8dd2c0b054/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/d47e8d278789eb5489da7cba2dbe4c0dd46ca86d60ce43f389fd0b8dd2c0b054/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/d47e8d278789eb5489da7cba2dbe4c0dd46ca86d60ce43f389fd0b8dd2c0b054/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/828b1650e159bbbd1e606e09ffa7d84f9729e2ae49336922947ca33fae49cf06/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/d47e8d278789eb5489da7cba2dbe4c0dd46ca86d60ce43f389fd0b8dd2c0b054/logo.jpg",
+        "hero image": "/1536x800/828b1650e159bbbd1e606e09ffa7d84f9729e2ae49336922947ca33fae49cf06/main.jpg",
+        "default": "/160x30/d47e8d278789eb5489da7cba2dbe4c0dd46ca86d60ce43f389fd0b8dd2c0b054/logo.jpg",
+        "large": "/170x32/d47e8d278789eb5489da7cba2dbe4c0dd46ca86d60ce43f389fd0b8dd2c0b054/logo.jpg"
+      }
+    },
+    "agencyId": "HCAPAD",
+    "email": "hello@xceedre.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "2009900",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445643648",
+  "bond": {
+    "display": "$2,520",
+    "value": 2520
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/319771d0cbc0917b4030380eac15a3093019fb7d121ba783fdbf8907b9bd1616/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "22 Dec 2026",
+    "dateDisplay": "22 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

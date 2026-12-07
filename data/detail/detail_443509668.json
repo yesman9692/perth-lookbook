@@ -1,0 +1,193 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-443509668",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "1300841864",
+    "website": "http://www.SaleByHomeOwner.com.au",
+    "agentId": "b8f9185e-6f02-4e4b-ac9c-596a12cf4daa",
+    "phoneNumber": "1300841864",
+    "powerProfile": false,
+    "jobTitle": "Sell your own Home & pay NO Agent's commission! - Save Thousands!",
+    "name": "Sale By Home Owner",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/e652be525dc9c5e3a2aab9321cda1fe2fab855a6d77490d9a131b53328dff1d6/main.jpg"
+    },
+    "id": "1549798",
+    "email": "enquiry@salebyhomeowner.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Please note: for all enquiries please only submit an email enquiry via this website**<br/><br/><br/>This studio apartment is just what you’re looking for. Boasting your own bathroom and kitchen, this sweet space also comes with a comfy double-size bed, plenty of storage and a built-in desk.<br/><br/>You can also enjoy our communal areas, including rooftop, gym, laundry facilities, and co-working spaces.<br/><br/>Must be a student of some capacity. TAFE and Apprentices are accepted. <br/><br/>Available for move in anytime in February.<br/><br/>$658 per week rent including bills.<br/>Move in costs $3948.00 being two weeks of rent in advance and security bond.",
+  "showAgencyLogo": false,
+  "title": "Studio apartment in Perth CBD",
+  "listers": [
+    {
+      "mobilePhoneNumber": "1300841864",
+      "website": "http://www.SaleByHomeOwner.com.au",
+      "agentId": "b8f9185e-6f02-4e4b-ac9c-596a12cf4daa",
+      "phoneNumber": "1300841864",
+      "powerProfile": false,
+      "jobTitle": "Sell your own Home & pay NO Agent's commission! - Save Thousands!",
+      "name": "Sale By Home Owner",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/e652be525dc9c5e3a2aab9321cda1fe2fab855a6d77490d9a131b53328dff1d6/main.jpg"
+      },
+      "id": "1549798",
+      "email": "enquiry@salebyhomeowner.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$658 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6852210d21e2c3f8142c1917065020822407e970827367d2d3b7f7545233b596/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/82aac6d5c5fcb6a8c2cbe5ee3da075413b16793b9af14b60c7f2bbd74acae922/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fff9f12adb0550de81227f283d147e3778c94d18b60e4f3965226a612a0a8706/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0ee0183074e56b60655f56732165ad12e9bdfa604f83e9284e8d7ff46bfae5bd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19ce25fb6877d1b65e9a191b4a253ccb86a1cff3f2b9cfc5d11484fb92f83f37/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/40f5a7da466a5669cb15c6f0b3a7e66cbd0318e4a3a4d23cc5a444d69bd2cfdd/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "1125/80 Stirling Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95013053,
+      "longitude": 115.86457682
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.SaleByHomeOwner.com.au",
+    "address": {
+      "streetAddress": "GPO BOX 2002",
+      "postcode": "4000",
+      "suburb": "Brisbane City",
+      "state": "QLD"
+    },
+    "phoneNumber": "1300 609 392",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "SaleByHomeOwner.com.au",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c7cf6a51b1195a272654d65f692555a348907fdecb3631c1648488698b8bffef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c7cf6a51b1195a272654d65f692555a348907fdecb3631c1648488698b8bffef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c7cf6a51b1195a272654d65f692555a348907fdecb3631c1648488698b8bffef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/56708ee154db22862d8095193e3601630ed46fa59a446e6115a2993d4d758c0b/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c7cf6a51b1195a272654d65f692555a348907fdecb3631c1648488698b8bffef/logo.gif",
+        "hero image": "/1536x800/56708ee154db22862d8095193e3601630ed46fa59a446e6115a2993d4d758c0b/main.jpg",
+        "default": "/160x30/c7cf6a51b1195a272654d65f692555a348907fdecb3631c1648488698b8bffef/logo.gif",
+        "large": "/170x32/c7cf6a51b1195a272654d65f692555a348907fdecb3631c1648488698b8bffef/logo.gif"
+      }
+    },
+    "agencyId": "OLMQJE",
+    "email": "admin@salebyhomeowner.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "a07Mn00002VpulpIAB",
+  "listingId": "443509668",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/cc05434a564f6e4099d9fcff5d2ceb7a8d59fd4485c7aa8ef3f7d86cdbd19448/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Feb 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

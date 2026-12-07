@@ -1,0 +1,203 @@
+{
+  "prettyUrl": "property-unit-wa-victoria+park-445328672",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0488533367",
+    "website": "http://www.timeconti.com.au",
+    "phoneNumber": "0488533367",
+    "powerProfile": false,
+    "name": "Amangul Stevenson",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/38ad52230ca7ba469a689b52c882e43e1eff6e1a2c33e01062a7e2deafbb5033/main.jpg"
+    },
+    "id": "3777704",
+    "email": "rentals@timeconti.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Unfurnished one bedroom, one bathroom unit with fantastic views. Located on the 5th floor right at the end so is ideal for some added privacy.<br/> <br/>Kitchen featuring ample cupboards space with gas cooking and gas hot water.<br/> <br/>Large bedroom with built in wardrobe and Ensuite bathroom. Open plan lounge/dining which leads to a private balcony. The apartment is in a secure block with swipe/remote card access, parking for 1 x car and an onsite pay as you go laundry for tenants use. Fridge is present in the unit.<br/> <br/>Electricity and gas are separately metered but water is included in the rent.<br/> <br/>Great Location - close to the Victoria Park cafe strip, shops, parks and public transport. All within 10 minutes of the CBD and the Burswood entertainment complex.<br/> <br/><br/>* ****************************** ****************************** ******************************<br/><br/>Important notice:<br/><br/>In order that we can provide you with personalised communication as to viewing times, cancellations and other notifications register your details through the “Book a Viewing” button above.<br/><br/>This will ensure that you will be notified if a viewing time has been changed or is cancelled. Thank you.<br/><br/>* ****************************** ****************************** ******************************",
+  "showAgencyLogo": false,
+  "title": "AMAZING VIEWS!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0488533367",
+      "website": "http://www.timeconti.com.au",
+      "phoneNumber": "0488533367",
+      "powerProfile": false,
+      "name": "Amangul Stevenson",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/38ad52230ca7ba469a689b52c882e43e1eff6e1a2c33e01062a7e2deafbb5033/main.jpg"
+      },
+      "id": "3777704",
+      "email": "rentals@timeconti.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 2
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d155d9dbb6ecc4db5338f70e06d4e44f47bc64f9784aa0e456787ed94c521804/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c633ebd3f5c37c714929b4d184ce7859c7536d8462bd6758a2af40b39abe236d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ff5e7a998000696ff85d0e0cc6c925ec90a6ebc15423933a1d00e804ec507a7/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "511/69 King George Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97811557,
+      "longitude": 115.88943107
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.timeconti.com.au",
+    "address": {
+      "streetAddress": "338 Albany Hwy",
+      "postcode": "6100",
+      "suburb": "Victoria Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9362 5333",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#882345"
+    },
+    "name": "Time Conti Sheffield - VICTORIA PARK",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/ed62e7d54ad7df7f384dcbc769a78a148336cbcde8b50f7a736ea2c5d6e0d294/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif",
+        "hero image": "/1536x800/ed62e7d54ad7df7f384dcbc769a78a148336cbcde8b50f7a736ea2c5d6e0d294/main.gif",
+        "default": "/160x30/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif",
+        "large": "/170x32/2d6717de842a09d548eeb68e1fbfc33eebf5a34f6925f1c25e5e65ad2ecb91ef/logo.gif"
+      }
+    },
+    "agencyId": "ZWQVTU",
+    "email": "cknight@timeconti.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6871324",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Garage: 1",
+        "Secure Parking",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445328672",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a01ae21e599a7ff38edffebefe5d2f0cf7b46cc76210797a1d3476efbea65887/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "26 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "4:15 PM",
+      "endTimeDisplay": "4:30 PM",
+      "startTime": "2026-12-08T16:15:00",
+      "endTime": "2026-12-08T16:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 2",
+      "type": "parkingSpaces",
+      "value": 2
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

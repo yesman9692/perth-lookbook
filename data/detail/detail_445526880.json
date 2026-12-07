@@ -1,0 +1,223 @@
+{
+  "prettyUrl": "property-unit-wa-south+perth-445526880",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0437880761",
+    "website": "http://www.housesmart.com.au",
+    "phoneNumber": "0437880761",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Grace Lopez",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/03ef7a3e298ba73959412a50d7a205f9607c4eb2d5feeeeb82ee92ddbabaa43e/main.jpg"
+    },
+    "id": "3406304",
+    "email": "pm5@housesmart.com.au,leasing@housesmart.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Looking for a place that's easy to look after and close to everything? This 1-bedroom apartment at 20/134 Mill Point Road is well worth a look!<br/><br/>Enjoy a convenient lifestyle with everything you need just moments away.<br/><br/>Property Features:<br/><br/>1 good-sized bedroom<br/>1 bathroom<br/>Easy-care, low-maintenance apartment<br/>Practical and comfortable layout<br/>Convenient location along Mill Point Road<br/>Close to local cafes, restaurants and shops<br/>Easy access to public transport<br/>Just minutes from the Perth CBD<br/>Enjoy the nearby South Perth foreshore and riverside walks<br/><br/>Whether you're a busy professional, a single occupant or a couple looking for a convenient place to call home, this apartment ticks the box for easy living and a great location.<br/><br/>Don't miss out! Register your interest and come along to the next home open.",
+  "showAgencyLogo": true,
+  "title": "Convenient South Perth Living",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0437880761",
+      "website": "http://www.housesmart.com.au",
+      "phoneNumber": "0437880761",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Grace Lopez",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/03ef7a3e298ba73959412a50d7a205f9607c4eb2d5feeeeb82ee92ddbabaa43e/main.jpg"
+      },
+      "id": "3406304",
+      "email": "pm5@housesmart.com.au,leasing@housesmart.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/39aeb5c8acf34976b45c9aadc2aff8e57ec66d8b59c9dc41dd11449a899edbd6/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4f76c3d6dcf659b0e98325675b64f004df9e91f90d570bc38946650018a2144f/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6934f36fab514dc556982f44ca949de68c8716c3f3d93681c1849db238d358c8/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8116d085f26be0e9cb0eaccc5e1c0ccc3b38ad7087e48464627354672c3f5287/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e92128e1702e5670e39a129ffba4ffdfd616f35f7a78618c953eebfba6730640/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bd1f426a6405cb0b687843d70a560fd6f0598637b6be21742f345057efb50ef8/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/666c110cf4f3c434baef329474b9d39f1a36d25bea4e558affc6f6d3668ba869/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2d816f791a41039837c563bbd20c6ded870f0279c581d4c9a06b7399ec484413/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9e87b56c647ff3816df85f94f2dad83c720da55cc8968402853f14783936d764/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9db5a3a8cdbd4dbca6aeba5885e296f13c04831a69ebed5aff18196b2043813e/image.png"
+    }
+  ],
+  "address": {
+    "streetAddress": "20/134 Mill Point Road",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97390872,
+      "longitude": 115.85411387
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.housesmart.com.au",
+    "address": {
+      "streetAddress": "Shop 18 & 19, 222-226 Belmont Avenue",
+      "postcode": "6105",
+      "suburb": "Cloverdale",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9378 2555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#01AEEF"
+    },
+    "name": "HouseSmart Real Estate Pty Ltd - CLOVERDALE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "hero image": "/1536x800/fcdfa73cb5239930241f1b6f9e2c1656a5869bfd0a5e7ee618c94cda85446ac8/main.gif",
+        "default": "/160x30/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg",
+        "large": "/170x32/28347fe8897c4ef73b1a74e9fbe33c9583a8c641aedb9270e7630ded8b27adee/logo.jpg"
+      }
+    },
+    "agencyId": "GRRBEE",
+    "email": "enquiries@housesmart.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "IRE5024266",
+  "listingId": "445526880",
+  "bond": {
+    "display": "$2,640",
+    "value": 2640
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c026459aa52a877d67bf7ce999c84c01764fe8d9a4f09aa471f46b048a911f9f/image.png"
+  },
+  "dateAvailable": {
+    "date": "07 Dec 2026",
+    "dateDisplay": "07 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Fri 11 Dec",
+      "startTimeDisplay": "11:00 AM",
+      "endTimeDisplay": "11:15 AM",
+      "startTime": "2026-12-11T11:00:00",
+      "endTime": "2026-12-11T11:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

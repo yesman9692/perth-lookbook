@@ -1,0 +1,236 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445655760",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0419047745",
+    "phoneNumber": "0419047745",
+    "powerProfile": false,
+    "jobTitle": "Director/Licensee",
+    "name": "Connie Cooksley",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/caa715b37d7646f556f4cb32c74321add9cc78afeb78f08256225a9ce5882a9c/main.jpg"
+    },
+    "id": "77189",
+    "email": "connie@midlandproperty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Perfectly positioned in the heart of Maylands, this 2-bedroom, 1-bathroom unit offers comfortable, low-maintenance living in one of Perth's most sought-after suburbs. <br/><br/>Whether you're commuting to the city, enjoying a morning stroll along the Swan River or exploring the vibrant café and dining scene, this fantastic location has everything you need right at your doorstep.<br/><br/>Inside, you'll find the living area complete with split system air conditioning, a functional kitchen with ample cupboard and bench space, two bedrooms with wardrobes, and a neat bathroom featuring a large bath - perfect for relaxing after a long day.<br/><br/>Enjoy the convenience of being just moments from public transport, local parks, shopping centres, restaurants, cafés and the beautiful Swan River, making this an ideal opportunity for investors, couples or anyone looking to enter the property market and enjoy the Maylands lifestyle.<br/><br/>PROPERTY FEATURES:<br/>- 2 Bedrooms <br/>- 1 Bathroom with Bath<br/>- Open Living Area<br/>- Allocated Parking Bay<br/>- Functional Kitchen with Ample Storage <br/>- Split System Air Conditioning <br/>- Neutral Décor Throughout <br/>- Well-maintained Complex <br/>- Convenient Location Close to Everyday Amenities <br/>- Walking Distance to Public Transport <br/>- Close to Maylands Café Strip, Restaurants and Boutique Shopping <br/>- Minutes from the Swan River and Nearby Parklands <br/>- Easy Access to Perth CBD <br/>- Close to Local Schools and Recreational Facilities <br/><br/>For more information please contact Connie on 0419 047 745.",
+  "showAgencyLogo": false,
+  "title": "2 Bedroom Unit in the Heart of Maylands!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0419047745",
+      "phoneNumber": "0419047745",
+      "powerProfile": false,
+      "jobTitle": "Director/Licensee",
+      "name": "Connie Cooksley",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/caa715b37d7646f556f4cb32c74321add9cc78afeb78f08256225a9ce5882a9c/main.jpg"
+      },
+      "id": "77189",
+      "email": "connie@midlandproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/17b516c804090c2a8eb7165783de55bb9bfd825932096657a5f19ad6d7ac4a27/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ba3e2f2f807693bf2914143b62301a6523e40616030d64e0fa8e9dc8d2c7e0e8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1f6cffeb67fc126ac76e6214e2a03d5b99749addc439eb92019d7f74f6b254ef/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c25cd3c933a8ff40d8bb75e42aeee744aeeb493c6648500b60e7b0900092d7fb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3e36fdb7b4cdf8bb59769199ab223348e3df8693f91e8d1195f7d1a42499ddb5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fadc9b262dc8d2ff313b78988bc5e465630aa33e9878dcb287c62e7d448997a6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/07cc86bac7b634fb10a1ff94dd4227ae5c6e78a3a9fe7282fdf29ef03c6bfd65/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0be477c5f7b9857587218c36f9b9e8f0231bf92ee0a7859aa0bd12a9de599e05/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b6948d64d142e7070afe9bf924b73fc00bfc0e464a45918af1df9da161f6c661/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9bf4881f1e9efebec51b61b2eef51dd2bbce611cc252f9b89c52f29a2ea780f9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dc641a8aa2172dcedfd755148afa08ec72a94b661675b198ee28f89c56cc31de/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1e2421c3bf979e309b9a65d3e48ca7349298b7c7b9af5e81165a6b8c63f2ece2/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "11/66 Central Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.9295298,
+      "longitude": 115.88790873
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "Unit 9 - 27 Old Great Northern Hwy",
+      "postcode": "6056",
+      "suburb": "Midland",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9250 6070",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "MPG Real Estate - MIDLAND",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ef9cfc906e3a07e7ea39f3b3389ff10358dc7f511108e134f01cf073076fe0e9/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ef9cfc906e3a07e7ea39f3b3389ff10358dc7f511108e134f01cf073076fe0e9/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ef9cfc906e3a07e7ea39f3b3389ff10358dc7f511108e134f01cf073076fe0e9/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ef9cfc906e3a07e7ea39f3b3389ff10358dc7f511108e134f01cf073076fe0e9/logo.jpg",
+        "default": "/160x30/ef9cfc906e3a07e7ea39f3b3389ff10358dc7f511108e134f01cf073076fe0e9/logo.jpg",
+        "large": "/170x32/ef9cfc906e3a07e7ea39f3b3389ff10358dc7f511108e134f01cf073076fe0e9/logo.jpg"
+      }
+    },
+    "agencyId": "ROYMID",
+    "email": "mpg@midlandproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R4563487",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445655760",
+  "bond": {
+    "display": "$2,200",
+    "value": 2200
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/1686af8457fe3dc554a7a38a05b3c263f529504d81c0ac62b5c06dc04a4a7479/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "02 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-445690484",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9368 1855",
+    "website": "http://www.primusrealty.com.au",
+    "phoneNumber": "08 9368 1855",
+    "powerProfile": false,
+    "name": "Primus Realty",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ab31508a2b93020901aba0f29602cb10b00a3d8a238679bef0fb43334d6eaba3/main.jpg"
+    },
+    "id": "2056870",
+    "email": "primusrealty@mail.inspectrealestate.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Located on the fifth floor in boutique development of only twenty eight – Pulse apartments.<br/><br/>The complex has a discreet and secure entry and lift access to your floor.<br/><br/>Floor to ceiling glass windows and a balcony with a birds eye view down Murray Street.<br/><br/>Additional features:<br/>- Split system air conditioning <br/>- Easy care timber look flooring<br/>- Electric cooktop<br/>- Dishwasher<br/>- Built in robe<br/>- Combined bathroom/laundry<br/>- Single secure car bay<br/>- Storage cage<br/><br/>Please note this apartment is furnished and equipped. Linen is not provided.<br/><br/>Pulse Apartments is conveniently located between the West Perth and the CBD, this apartment is perfect for executives working in the city who like to walk to work. Enjoy living in the heart of the CBD with great restaurants, bars, cafes and retail stores on your doorstep. Walking distance to Perth Arena, Northbridge link and Kings Park. Walking distance to Perth Arena, Northbridge link and Kings Park.<br/><br/>ENQUIRE: to express your interest, kindly submit an inquiry through the website where you are currently viewing this listing. It's important to note that all attendees must register their attendance for any advertised Home Opens. To ensure a seamless experience, we kindly request your attendance registration, as failure to do so may lead to the cancellation of the Home Open.<br/><br/>APPLY: Applying is a straightforward process. If you're interested in a Primus Realty property, please utilize the 2Apply website and app at https://www.2apply.com.au/Agency/PrimusRealty. Do keep in mind that applications will be processed only after the applicant has viewed the property. If an in-person viewing isn't feasible, we're here to assist. Feel free to contact our office at (08) 9368 1855 to explore alternative options.<br/><br/>When submitting an application, ensure you include the requested information, documents, and identification specified in the application form. For a comprehensive guide, please refer to the application form for detailed instructions.<br/><br/>DISCLAIMER: While meticulous care has been invested in preparing this information-including property area, floor size, general property description, and proximity to amenities-it is intended for advertising and marketing purposes exclusively. The particulars provided do not constitute a representation by the Lessor or their Agent, nor do they form part of any contract. Tenants are encouraged to conduct their own inquiries and take necessary actions to ensure their satisfaction with relevant matters.<br/><br/>Thank you for considering Primus Realty. We're here to assist you every step of the way to ensure a smooth and informed process.",
+  "showAgencyLogo": true,
+  "title": "Fully furnished one bedroom apartment",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9368 1855",
+      "website": "http://www.primusrealty.com.au",
+      "phoneNumber": "08 9368 1855",
+      "powerProfile": false,
+      "name": "Primus Realty",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ab31508a2b93020901aba0f29602cb10b00a3d8a238679bef0fb43334d6eaba3/main.jpg"
+      },
+      "id": "2056870",
+      "email": "primusrealty@mail.inspectrealestate.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/784fdc279bebd740451371990475020ad8944d5bc411fc1bebf7a6bcab947828/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a852c8152c7067dce902987f60f7f5714a64bb6e78dc6ae75c72ae2f49df7c3e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2c12ea1b8d64e2bd02361797e188bd5322d65fc962e00afeb19f4d194d806087/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eb29f0d1063ffb9e172564b339d5aeae364344671219ce1cafd6842bf6ffb528/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f12170e80fbbae9481514c8e9a762db68861fbc3acd41f9cb957388e408d9569/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0f6636628debb68c1934ab443486760505caf37d9c84e3b050d719eec20375aa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a10b964c1a4168d59769a54f80ee70ef314094d042927c415e51dc2f459ea583/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0fb0d4b256e83a34a37f9dff8e6babce26bd4e492c45b300f6d3dd57de8a7abf/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9c7bf8bc3e45a7e9a8afba5c2a84fe82d9043f90f181757168f3e63ef50e9805/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/75e92c827497a602e4844926855db88c7cf12842692572261a26ea33272643cd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/64e5df82e9b1c3b928bc6f957f161bb8e5b3d1a852fec435f535cb2e4cbb6689/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/91eebad8cceaaa884be83db9a017742f5234b8e49bca9d5fd953464f253f997c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/683742fba7d62b8f6f814ec61e0b76a3a11005e8a7c2031789bb604e9a086460/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d2b1417375b0df51c810b2c5c2edf61b9a7afb614aade8d21eea79f3159ceda3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6a2e401d8bff9251060f4bdd216060abb355ec6ce89dc9561e234508ae42f9b1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/c301d77f180aa89ff2bcec8e0585bb1bf3408b690068e2edf8def6558947712b/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "23/448 Murray Street",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95056359,
+      "longitude": 115.85263156
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.primusrealty.com.au",
+    "address": {
+      "streetAddress": "9/100 Mill Point Road",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9368 1855",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#603584"
+    },
+    "name": "Primus Realty - South Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/64c80f78caea6fed4eea8ddc6dfdf357b6db4c966eb656d517d2fbaad438feb2/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif",
+        "hero image": "/1536x800/64c80f78caea6fed4eea8ddc6dfdf357b6db4c966eb656d517d2fbaad438feb2/main.gif",
+        "default": "/160x30/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif",
+        "large": "/170x32/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+      }
+    },
+    "agencyId": "PVFSOU",
+    "email": "assistant@primusrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "1P1478",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Garage: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Living Areas: 1",
+        "Reverse-cycle Air Conditioning",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445690484",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/ad9a07c8d73449a9b08e04773f939b83bda6175917f3d4791062a6dc16dfd389/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "29 Dec 2026",
+    "dateDisplay": "29 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Thu 17 Dec",
+      "startTimeDisplay": "12:00 PM",
+      "endTimeDisplay": "12:15 PM",
+      "startTime": "2026-12-17T12:00:00",
+      "endTime": "2026-12-17T12:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "prettyUrl": "property-unit-wa-west+leederville-445510828",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9325 0700",
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "phoneNumber": "08 9325 0700",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Kayleigh Fox",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+    },
+    "id": "3920532",
+    "email": "leasing.cityresperth@ljhpxp.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Unfurnished: This newly renovated first floor, one bedroom, one bathroom unit is part of a complex of 8. <br/><br/>With brand new renovations including new kitchen benchtops, fresh painting and new flooring throughout this unit is ready for the next person to call home.<br/><br/>Located in a prime location, walking distance to Leederville Train Station and close to all main arteries. Sitting in the corner of West Leederville close to Loftus Street, Railway Street, Leederville Train Station and Mitchell Freeway. Public Transport close to local Shopping strip on Cambridge Street. <br/><br/>Property Features Include <br/>- 1 bedroom <br/>- 1 ensuited bathroom with mirrored cupboard<br/>- 1 open plan living, dining and large kitchen <br/>- Security screen door to entry and sliding door<br/>- Washer/Dryer supplied <br/>- Communal parking<br/><br/>***Please note the lessor makes no representations about the availability of telephone lines, internet lines or any other communications services to the premises. The tenant must make their own enquiries regarding the availability, cost and/or installation of those services.<br/> <br/>**TO ARRANGE A VIEWING PLEASE CLICK ON THE 'CONTACT THE AGENT' BUTTON OR THE 'BOOK INSPECTION' BUTTON AND YOU WILL BE SENT AN INSTANT REPLY TO REGISTER FOR THE SCHEDULED VIEWING/S**<br/> <br/>***BEWARE OF SCAMS ONLY ARRANGE PROPERTY VIEWINGS THROUGH US, NOT DIRECTLY WITH ANYONE CLAIMING TO BE THE OWNER.<br/> <br/>**HOME OPEN TIMES ARE SUBJECT TO CHANGE WITHOUT NOTICE.** Please be on time so you have sufficient time to fully view the property and ensure that it meets your requirements as viewing times cannot be extended, so as not to cause delays for the next home open. See You There.**<br/> <br/>***ARE YOU A LANDLORD? If you are looking for property management services, we would love to hear from you. Contact our office at 9325 0700 or hello@ljhpxp.com.au for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "Renovated Unit in Great Location!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9325 0700",
+      "website": "http://propertyexperience.ljhooker.com.au",
+      "phoneNumber": "08 9325 0700",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Kayleigh Fox",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+      },
+      "id": "3920532",
+      "email": "leasing.cityresperth@ljhpxp.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$580 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/33b3130c76a4182b34552e51f4c972c4818da1f5dbb619ebaff1d9182ebf0ed4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6fc994e1ead5eac1ae15e80f4d208e96c51ec30c62de8140cef7179d8a49aa1f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/138e5e010c3ecf97fd97ce1280696be2a0f6c35714280eed7b864d4e64babbee/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e81b9054350dd449ee518348b1a97dc4e2fbc65bac75565a8b1c38f09317451b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/abfd96359571dad537e46bfe019f8a43e02ee3e7061f9fc3200252538a8aaca8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5eccdeedab5810766aca3934566434b985b0477eca9c3710f04311c08c57d037/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/accecff0535802365a5195204eb498683e9737e6ed0059431136d6ad6ed8411e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/82593dfed9c037d365e7c48061ddc8d3108ec9f86ec05b85e003d624696d821a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/83b934caadade4bfba1220b8c799e58657db2797e17716b997b7d2452f642a1e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f6e1ff1b80406d34ab55503f28b026ecba8b17418f2ac3627c5218e3dde73be7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/725eeff6a97a44cbd225c3755f17f54e73b0da6a92285f374c57d8c4678d21a2/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "4/16 Cambridge Street",
+    "locality": "West Leederville",
+    "postcode": "6007",
+    "suburb": "West Leederville",
+    "postCode": "6007",
+    "location": {
+      "latitude": -31.94042661,
+      "longitude": 115.84054071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "address": {
+      "streetAddress": "30/82 Royal Street",
+      "postcode": "6004",
+      "suburb": "East Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9325 0700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FFFAEB"
+    },
+    "name": "LJ Hooker - Property Experience",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/bb1b13d61f7e84f45ff39613159ff473dc6bf6bc2a88d8b62d216c38037282dd/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "hero image": "/1536x800/bb1b13d61f7e84f45ff39613159ff473dc6bf6bc2a88d8b62d216c38037282dd/main.jpg",
+        "default": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "large": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+      }
+    },
+    "agencyId": "RYKWCH",
+    "email": "hello@ljhpxp.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5346031",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445510828",
+  "bond": {
+    "display": "$2,320",
+    "value": 2320
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/151d57de4c4566a9ab90121bc922d915e7b6a2143d4766b7eac74f2a9b89d9d2/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "16 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

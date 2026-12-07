@@ -1,0 +1,228 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445407948",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "1800234397",
+    "website": "http://www.rentbetter.com.au",
+    "phoneNumber": "1800234397",
+    "powerProfile": false,
+    "jobTitle": "",
+    "name": "RentBetter",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/fceac892064355b30cf5ede9ff4eaa67a2223e475c88fa9b1761929b502207ba/main.jpg"
+    },
+    "id": "1486286",
+    "email": "rea@reply.rentbetter.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "RentBetter Property ID: 441649 (quote when calling)<br/><br/>APPLY: Send through an enquiry and you'll receive the link to apply<br/><br/>Fully Furnished lovely 1x1x1 apartment on the 3rd floor, Queens Garden Town Units. Equipped with kitchen utensils. Available now. <br/><br/>$530 per week. Bond @ 4 weeks rent.<br/><br/>Features include car bay with security gate, communal laundry, built-in robes with mirrored doors, queen bed, fridge, dining table and chairs, microwave oven, wide screen TV, portable air conditioner, etc. Brand new carpets to be installed in mid-Dec.<br/><br/>Situated in one of East Perth's most convenient locations, this apartment offers an enviable inner-city lifestyle just moments from Queens Gardens, the Swan River foreshore, WACA Ground, Gloucester Park and Optus Stadium. Enjoy easy access to cafés, restaurants, public transport and Perth CBD, all within walking distance. Combining convenience, lifestyle and connectivity, this is an ideal city base for anyone seeking a low-maintenance lock-and-leave home.<br/><br/>Short walk to free Yellow CAT bus services, providing convenient access throughout Perth CBD and West Perth.<br/>Easy access to Claisebrook Station, Perth CBD, Royal Perth Hospital, RAC Arena and the city shopping precinct via free CAT transport.<br/><br/>Apartment is for a maximum of 2 people. Carbay permit for one car within the building complex. Eligible residents may apply for a City of Perth residential parking permit (subject to City of Perth approval and eligibility requirements).<br/><br/>Total Moving in Cost: Bond + 2 weeks rent in advance<br/><br/>Employment / Rental history and rental references are preferred and will be considered favorably. Please provide driver's license, passport or other means of identification.<br/><br/>12-month lease that can be renewed every 12 months. Arrange for an inspection on Sat, Sun or Mon, or after 5pm on weekdays.",
+  "showAgencyLogo": false,
+  "title": "Fully Furnished 1x1x1 apartment on 60 Forrest Ave, East Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "1800234397",
+      "website": "http://www.rentbetter.com.au",
+      "phoneNumber": "1800234397",
+      "powerProfile": false,
+      "jobTitle": "",
+      "name": "RentBetter",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/fceac892064355b30cf5ede9ff4eaa67a2223e475c88fa9b1761929b502207ba/main.jpg"
+      },
+      "id": "1486286",
+      "email": "rea@reply.rentbetter.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$530 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/43f50df43774caf52eed9f855c03df6be038e415eed7146f97be963527bf9d50/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4166f310c0b10e9f35f224ab39e202a1e189df973254cfeeec21d759cf43615c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4825e039ebf14a46119c34192c2a89a8ec3dec03e5b85304f375efb8fe07c732/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6bd34447a98c18f41c4dbc4a34833563777146aece92f590980e1fe518e535c0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0ef0630a36540cfd6e9bbbb371ce829ee44f152dfcb1abc7284cbfb0651b3580/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/49eb7a7f7bad8b314889af97553943b71d665bb6f4152b544b7634cc9a3dbc86/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "Address available on request",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": false
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.rentbetter.com.au",
+    "address": {
+      "streetAddress": "-",
+      "postcode": "2026",
+      "suburb": "Bondi",
+      "state": "NSW"
+    },
+    "phoneNumber": "1800 234 397",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#082642"
+    },
+    "name": "RentBetter",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/2b88d73bceb509a5b7d3f0c98ea039f1cec824a07db2b98ea2f32f1e60f90d84/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg",
+        "hero image": "/1536x800/2b88d73bceb509a5b7d3f0c98ea039f1cec824a07db2b98ea2f32f1e60f90d84/main.jpg",
+        "default": "/160x30/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg",
+        "large": "/170x32/cc8fa1105f89428d23c2fa5898874275e027adcdc35600c4c14a082da10da688/logo.jpg"
+      }
+    },
+    "agencyId": "AWOVDV",
+    "email": "rea@reply.rentbetter.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "rb:live:75519bc3",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445407948",
+  "bond": {
+    "display": "$2,120",
+    "value": 2120
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/b2ca4b5bbf4deb79f72f7762c709d8ae7549f74feab9d6dcef98352b33c78ff3/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "03 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Today",
+      "startTimeDisplay": "5:00 PM",
+      "endTimeDisplay": "5:30 PM",
+      "startTime": "2026-12-07T17:00:00",
+      "endTime": "2026-12-07T17:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

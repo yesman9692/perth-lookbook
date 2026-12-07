@@ -1,0 +1,322 @@
+{
+  "prettyUrl": "property-apartment-wa-maylands-445654148",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0468039397",
+    "website": "http://www.hereproperty.com.au",
+    "phoneNumber": "0468039397",
+    "powerProfile": false,
+    "jobTitle": "Business Development Manager & Sales Executive",
+    "name": "Meagen Crump",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/fcaf39935c567f42107446b6254fce96f497bec709aa6fc4f65344a12e8e4000/main.jpg"
+    },
+    "id": "3904204",
+    "email": "meagen.crump@hereproperty.com.au,4825.72820@leaddrop.rexsoftware.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Welcome to this stylish apartment, offering a comfortable and low-maintenance lifestyle in the heart of Maylands. With a spacious private balcony, practical open-plan living and excellent access to local amenities and transport, this home is ideal for those seeking convenience without compromising on lifestyle.<br/><br/>Why you will love living HERE:<br/>- Spacious two-bedroom apartment with built-in wardrobes<br/>- Open-plan living and kitchen flowing onto a generous private balcony<br/>- Split-system reverse-cycle air conditioning and secure gated complex<br/><br/>Pets: Considered on application<br/>Lease Term/Commencement: To be discussed with the HERE Team at viewing<br/>Parking: One carport<br/><br/>The Location...<br/>- Enjoy the vibrant café, dining and shopping precincts along Whatley Crescent and Eighth Avenue<br/>- Conveniently located approximately 7–8km from Perth CBD, with easy access to public transport<br/>- Spend your weekends exploring Bardon Park, the Swan River foreshore and surrounding parks and recreational spaces<br/><br/>What to do next:<br/>It is essential that you register for a home open, or to be advised when a viewing time becomes available. Please visit www.hereproperty.com.au and click the 'Book Inspection' button.<br/><br/>Please ensure you are registered for all viewings so we can keep you updated on any changes.<br/><br/>Once you have viewed the property, you will be sent an SMS and email with a link to apply.",
+  "showAgencyLogo": true,
+  "title": "Live, Relax & Entertain in the Heart of Maylands",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0468039397",
+      "website": "http://www.hereproperty.com.au",
+      "phoneNumber": "0468039397",
+      "powerProfile": false,
+      "jobTitle": "Business Development Manager & Sales Executive",
+      "name": "Meagen Crump",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/fcaf39935c567f42107446b6254fce96f497bec709aa6fc4f65344a12e8e4000/main.jpg"
+      },
+      "id": "3904204",
+      "email": "meagen.crump@hereproperty.com.au,4825.72820@leaddrop.rexsoftware.com"
+    },
+    {
+      "mobilePhoneNumber": "0419521033",
+      "website": "http://www.hereproperty.com.au",
+      "phoneNumber": "0419521033",
+      "powerProfile": false,
+      "jobTitle": "Leasing Coordinator",
+      "name": "Juliet Illich",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/8cf4029d684dd31dffc54201fb60e1e8d732efde54e9b6bfac1985f32b8694af/main.jpg"
+      },
+      "id": "3700112",
+      "email": "Juliet@hereproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/88c6ba2ad4a41b2c07880b3e985d3c4e7df465e963ffb8f94bb2731e8a0845f5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8d6c80af6ff8a6481d676825caa66b720bb3fc8089ec9813fdf0eebe85f1cbd3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/af9b8084541d903966ab2c9f9a9024b3436f224641578d5758838abd8d5f6c3b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fc3f089d38be6b763577dfb5e48a2f3ea21684bb2125de423f6812131d234f66/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fb8e0d5a44d303fb07fd8c131fa157bf54e52fe44ec77076deca23efce309f72/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/45306858ea985eac29b6cb9c49d9715d926bce926a0d7579364bf7e12e980fcd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e8998352762cddd1a0fff4886ade18b38ad85b8835b45218063028af5ee84253/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/63a69443856bd85d7f4539443a8471751673fec91bcfab7ca356f4474b9e8a86/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/28a91b3dd87c75340e3572dda7f9d664fb37f98f4521974c0b1faae03856330f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b78b43deeacd8daac6ed1e55d15459e58352cf4845810131d1f37c95fa4b2850/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/33eb4be123dc4c18ebe1db9dbd04d07b6f11c103e87cdb3e03f450adc3e2251d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/015a45c2149d6d8cefd253d071311d2f031ba46ee498b4f426a80b3985e5ec0b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4c9c6cdbbf6d9f3495844f863bdfaf8e1193ea3c408c549478d4967f260d0555/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1b52e50697102359685cf42b91b844b766a103dfc32e76dfd6a3ee5194edff03/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e3d88859a0d63a409d87cd273863f4ed64f0f4d76c1eb467608fcdf7815c7613/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6902cffdca5961491830d4d605437df7e90159a0b19969329042f741f0d3e8b6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8554b5e37bc61ac396a93fa6524e02be0e00ef45687e37ce831aef09f0e8b7d6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/638a8a069ab5f6d8ce12be6ec00802e52dbd139789ce29c518667bbca3c74cf6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/837d291df5399656e8e3c74a5fc0f41521cdd0d769bd33ad768f211df78076af/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9ca5b877f0c349b01c3ed01438e4af89e6de093b1b9ab72273238d90069c0fa0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/adc278e8fa507425b8d8dcaa8bb74206ed72cd61c5388760511bcff78ba99252/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4eb6e2de1b7d2fb99f375a6a9214c52a325ffc8348ec8eaca118370ce4aa7786/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/6f0928c7271f381a2df8c7293c2fbb1b4f8166a7cab809500bf58d2ab60b8726/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "13/7 Kathleen Avenue",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93596375,
+      "longitude": 115.89997429
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.hereproperty.com.au",
+    "address": {
+      "streetAddress": "356 Oxford Street",
+      "postcode": "6007",
+      "suburb": "Leederville",
+      "state": "WA"
+    },
+    "phoneNumber": "1300 077 005",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#252525"
+    },
+    "name": "HERE Property - LEEDERVILLE",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/0c64ccc1336a5d9b912df62542c648485828d92680c9710f4db027184dc7e9a4/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg",
+        "hero image": "/1536x800/0c64ccc1336a5d9b912df62542c648485828d92680c9710f4db027184dc7e9a4/main.jpg",
+        "default": "/160x30/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg",
+        "large": "/170x32/c42a76b7cd8bc7b9ee891582ece249a2a8027dea365b0a01c5f182419e6bab98/logo.jpg"
+      }
+    },
+    "agencyId": "ABCLEF",
+    "email": "hello@hereproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5385719",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445654148",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/2c8a775c59f01b8d3545e9b6e6a86197a493045dadf2e8e2b2d5c3848596b055/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "03 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Thu 10 Dec",
+      "startTimeDisplay": "4:45 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-12-10T16:45:00",
+      "endTime": "2026-12-10T17:00:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

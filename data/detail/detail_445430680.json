@@ -1,0 +1,154 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445430680",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "phoneNumber": "0894220700",
+    "email": "communications@foundationhousing.org.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "The rental price depends on your assessed household income and the rent-setting arrangements that apply. Upon reviewing your eligibility, we will confirm your weekly rent.<br/><br/>Pets: The building’s strata rules do not allow pets. <br/>Car bays: No car bays are currently available. <br/>Bond will be 4 weeks rent.<br/><br/><br/>PLEASE NOTE THESE INCOME AND ELIGIBILITY REQUIREMENTS:<br/><br/>Household Income Eligibility<br/>Use your gross household income before tax. <br/>-One person: more than $568 per week and no more than $1,249 per week ($65,180 per year).<br/>-Two adults or a couple with one income: more than $718 per week and no more than $1,727 per week ($90,117 per year).<br/>-Two adults or a couple with two incomes: more than $856 per week and no more than $1,727 per week ($90,117 per year).<br/><br/>Eligibility requirements<br/>- must be a resident of Western Australia<br/>- must hold Australian citizenship or have permanent residency (PR) status<br/>- not own, or be part owner of property <br/>- Assets must be below: Single - $332,000.00 or Partnered (combined) - $412,500.00 <br/><br/>Apartment availability<br/>• Studios: Good availability.<br/>• 1-bedroom apartments: Limited availability.<br/>• 2-bedroom apartments: None currently available.<br/><br/>About Q4<br/>Q4 at Queens Riverside offers studio, 1-bedroom and 2-bedroom apartments, providing predominantly affordable housing alongside some social housing. It supports eligible tenants to maintain affordable rental accommodation as they enter employment or their circumstances change.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "1 bedroom apartment | *Income Eligibility requirements apply* Q4 at Queens Riverside - Affordable Housing",
+  "listers": [
+    {
+      "phoneNumber": "0894220700",
+      "email": "communications@foundationhousing.org.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/999f559958422b4753e49fdbd550eec98a92e99e099cc5db2da48cb690d34912/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "10  Adelaide Terrace",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.96089698,
+      "longitude": 115.87696109
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "297 Vincent Street",
+      "postcode": "6007",
+      "suburb": "Leederville",
+      "state": "WA"
+    },
+    "phoneNumber": "0894220700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#10203e"
+    },
+    "name": "Foundation Housing Limited",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/c6049aa3c0cb6e86bb8eb0142fbbd37cd080e3dad0a026a6f223b46e24086e16/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg",
+        "hero image": "/1536x800/c6049aa3c0cb6e86bb8eb0142fbbd37cd080e3dad0a026a6f223b46e24086e16/main.jpg",
+        "default": "/160x30/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg",
+        "large": "/170x32/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+      }
+    },
+    "agencyId": "LMVNPH",
+    "email": "communications@foundationhousing.org.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "59330187-e6ec-49aa-b43c-503c2cd97c0e",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Air Conditioning",
+        "Ducted Cooling",
+        "Ducted Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445430680",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a71e4dfc17bcdd7b716449dae6b26338dfc7f9273a8c7bea810ec760e3ab8f87/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "09 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

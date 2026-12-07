@@ -1,0 +1,234 @@
+{
+  "prettyUrl": "property-unit-wa-east+perth-440348496",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9417 1199",
+    "phoneNumber": "08 9417 1199",
+    "powerProfile": false,
+    "jobTitle": "Leasing Agent",
+    "name": "Ella Pugh",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/2d01b9ae2944cc6a1f5852bdfcf615d9987a62b5363686051d58c7905f97b57c/main.jpg"
+    },
+    "id": "3558012",
+    "email": "epugh@harcourtsps.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Unfurnished: Spacious studio apartment with a stunning window view of the night lights from the famous WACA, Crown, and surrounding architectural buildings.<br/><br/>This apartment is located in a superb location with easy access to free public transport (CAT Bus), cafes, restaurants, parks, shopping, Perth CBD, Queens Gardens, Swan River, Optus Stadium, Crown entertainment complex, etc. <br/><br/>Features:<br/>- Spacious studio with plenty of natural light <br/>- Modern kitchen with plenty of storage space<br/>- Stainless steel cooker with gas cooking<br/>- Tiled bathroom with low maintenance <br/>- Wardrobe with mirror sliding door<br/>- Laminate flooring<br/>- Securely gated established complex<br/>- Communal laundry & drying lines on site<br/>- Lift service<br/><br/>Please drive by this property, and if the home and location are suitable, please register your interest via email from this website.<br/><br/><br/><br/>*** ARE YOU A LANDLORD? If you are looking for property management services, we would love to hear from you. Contact our Business Development Manager Ervina on 0430 705 375 or edeng@harcourtsps.com.au for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "SPACIOUS STUDIO APARTMENT",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9417 1199",
+      "phoneNumber": "08 9417 1199",
+      "powerProfile": false,
+      "jobTitle": "Leasing Agent",
+      "name": "Ella Pugh",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/2d01b9ae2944cc6a1f5852bdfcf615d9987a62b5363686051d58c7905f97b57c/main.jpg"
+      },
+      "id": "3558012",
+      "email": "epugh@harcourtsps.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$525 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a4de0f89df948c212afef18fcb612bf7c394934f9095cae794f3c66920d9720e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5e322fbb6181f69d620b9c6c9e3227221eafbc8d69dbd7942fc382fb4fb82c70/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4c59c6178d4e61c8a83d4bddf2ffe45fe8e4caa42ea62c0f71e7e0cdce3585d5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/51aafab1577583fc67d4240c53406793334bde777d195462ee62d4f4469fe9a6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8e624115db032d3f0d7b0d05ad31bebdb1c5401b3ad9e356524090a35ba2610a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b52c3b92400f1e3fcdec41f2b472e799b6c83b06754d634f34fe3a75d9920501/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1699e07fc21511217806f0f7a88a62ee2f2b56f455c99a73b4b386ba394472bd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a15ff0211fd52dfab4ab444331512bdfc402c0caa98e5c1b522bf26e574df128/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c653c5d1d5105858300e47616d35464e7f471a565009cc7c1525df296949ff90/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a8d2e5dea0eed6327679760e24208cbf19eaf76504de8b35853a6448d3a37281/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7a4013db0ad126e6da39af9ea93e1f0cd46f983080bcdfc2277cf08413a8275a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "46/60 Forrest Avenue",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95762661,
+      "longitude": 115.8756107
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "1 Rimmington Court",
+      "postcode": "6164",
+      "suburb": "South Lake",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9417 1199",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#001f49"
+    },
+    "name": "Harcourts Property Specialists",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/8c15360596e6144c6873badfa2c7ae877c8fe2af6489d6908a3a920e319ea9df/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg",
+        "hero image": "/1536x800/8c15360596e6144c6873badfa2c7ae877c8fe2af6489d6908a3a920e319ea9df/main.jpg",
+        "default": "/160x30/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg",
+        "large": "/170x32/f0fe7a0ff51159575293a416a7516278aae2306ac0bcdc27255d615a637c1d11/logo.jpg"
+      }
+    },
+    "agencyId": "FNSHIZ",
+    "email": "vpaz@harcourtsps.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3599559",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "440348496",
+  "bond": {
+    "display": "$2,100",
+    "value": 2100
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/2059e3eb937c54bc3cad2aa3445c269f65436e0da3cc287ebd89c3525be57479/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "14 Dec 2026",
+    "dateDisplay": "14 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Thu 10 Dec",
+      "startTimeDisplay": "3:30 PM",
+      "endTimeDisplay": "3:45 PM",
+      "startTime": "2026-12-10T15:30:00",
+      "endTime": "2026-12-10T15:45:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

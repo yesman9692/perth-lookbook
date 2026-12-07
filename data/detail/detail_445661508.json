@@ -1,0 +1,261 @@
+{
+  "prettyUrl": "property-apartment-wa-victoria+park-445661508",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0433112116",
+    "website": "http://www.realstarproperty.com.au",
+    "phoneNumber": "0433112116",
+    "powerProfile": false,
+    "jobTitle": "Principal & Licensee",
+    "name": "Patricia Tay",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/c1759c39d98bcfa4fbab81e740ed8c026ca7dab2e408e126c3d05aade961caa9/main.jpg"
+    },
+    "id": "2562942",
+    "email": "patricia@realstarproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Top-Floor One-Bedroom Unit <br/><br/>This neat and well-presented one-bedroom unit sits on the top floor, offering comfort, convenience and an easy-care lifestyle.<br/><br/>Key Features:<br/><br/>Unfurnished – photos are for illustration only. Only the washing machine is included.<br/><br/>Internal living area of approx. 40m², plus a large 8m² balcony<br/><br/>Modern bamboo flooring throughout<br/><br/>Split-system air conditioner in the lounge for year-round comfort<br/><br/>Washing machine located in the bathroom<br/><br/>Spacious bedroom with a large double wardrobe<br/><br/>Fantastic location on a bus route and within walking distance to Albany Highway with its many shopping and dining options<br/><br/>Available: 15 Dec 2026<br/><br/>Note: We have a 'shoes outside' policy for home opens - Thank you.",
+  "showAgencyLogo": true,
+  "title": "Top -Floor One-Bedroom Unit",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0433112116",
+      "website": "http://www.realstarproperty.com.au",
+      "phoneNumber": "0433112116",
+      "powerProfile": false,
+      "jobTitle": "Principal & Licensee",
+      "name": "Patricia Tay",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/c1759c39d98bcfa4fbab81e740ed8c026ca7dab2e408e126c3d05aade961caa9/main.jpg"
+      },
+      "id": "2562942",
+      "email": "patricia@realstarproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$490 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e9ff5ca0ff1d1008c1424fe4fac8f5816aa34f6dea0376f8edaa547a821fb8ac/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e56ef4e284f0088640a57e5cbc1ac4137428e418836f2c13ee3c761f021a5e29/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a9d7508d233da75e869c967977286b4af4212e38015312be71102b63aaf17e2e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6c0e1b6e291da3301f085253644e3f0a1bcd8a6f194ae526fa185b6aa0401497/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7e76311d6712edde21d8415fa316aeb9fe15a5b395eaea795ab61bff7e8e4ac6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/df4b8ab0adc14c98bd2e7998a43ff1954ca4f13eca43ac20ca05dc5ff47c15c4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/45544c1198814ffc50a66fdcc60923abccbace41d77360eb96759d195f29130e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/359f76072231df73339330253d411688f18236a838840570e8b229c5c8796837/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61204214ccaa51c6723017483f47d10854f0bf003a839267283cf80902deec9a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a01286e08fd4bfd01ed985af9af34288452cccce36208bb80c0481991b8e4d3a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/927199c1ad4247832cee58b73eb1ebe8eed38eb8b658cc82fc52614be0d7e51e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b6c6bf55bd44478eb3e3c366f47ca735aaf32434508d0564fddaec379efef6a2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/598186bec3478f70747b255c0c88723a272023591d0a86cabe04478b71972936/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/379918ee290d1c1f72a156b01a3454d1c6454cd50a6a6d072ef61230b4a73ee6/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "Unit 12 / 43 King George Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97603461,
+      "longitude": 115.89236733
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.realstarproperty.com.au",
+    "address": {
+      "streetAddress": "PO Box 2638",
+      "postcode": "6030",
+      "suburb": "Clarkson",
+      "state": "WA"
+    },
+    "phoneNumber": "0433112116",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#9df35e"
+    },
+    "name": "RealStar Property",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg",
+        "hero image": "/1536x800/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/main.jpg",
+        "default": "/160x30/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg",
+        "large": "/170x32/3b4d593872e87769ea125d2ba19636243f7281593d6c64a5492b48bb1d2d5df2/logo.jpg"
+      }
+    },
+    "agencyId": "OPBGQM",
+    "email": "patricia@realstarproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6942796",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445661508",
+  "bond": {
+    "display": "$1,960",
+    "value": 1960
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/b131190fe95992b8c70246f44750ed0422ddb81b2d451a3d45d2a946e3210661/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "15 Dec 2026",
+    "dateDisplay": "15 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Tomorrow",
+      "startTimeDisplay": "4:00 PM",
+      "endTimeDisplay": "4:15 PM",
+      "startTime": "2026-12-08T16:00:00",
+      "endTime": "2026-12-08T16:15:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

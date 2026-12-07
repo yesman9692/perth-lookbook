@@ -1,0 +1,254 @@
+{
+  "prettyUrl": "property-townhouse-wa-highgate-445360296",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0892081999",
+    "website": "http://https://abelproperty.com.au/",
+    "phoneNumber": "0892081999",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Rachel Blair",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/2b71570eeb60b9d113984c5294c7b5d838c1e25e9e3c8e4211d62a370588ba6a/main.jpg"
+    },
+    "id": "3496840",
+    "email": "leasing.leederville@abelproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Be in quick to secure this amazing 1 bedroom, 1 bathroom split level townhouse in the sought after Highgate area. <br/>Only one street away from the bustling, vibrant Beaufort Street, and all it has to offer. Just a short walk to dinner, take your pick of the cafes, restaurants and lively bars. <br/>This home is light and bright, with an open plan kitchen and dining. <br/>Modern kitchen with loads of storage. Upstairs you will find the master bedroom, a true retreat, complete with a landing/extra living space, small balcony and air conditioning. <br/>The bathroom is modern and easily accessible from the bedroom. Secure and private garage for 1 car.<br/><br/>FEATURES:<br/>- Secure remote-control gate<br/>- Boutique complex of just 14 townhouses<br/>- CBD is within easy reach<br/>- Close to public transport <br/>- Bedroom has north and south facing balconies<br/>- Secure and private garage for 1 car with 2 extra parking permits available for roadside parking <br/>- Additional permit parking available on Stirling Street<br/>- Courtyard with extra lock up storage space<br/>- Reverse cycle air-conditioning in living and bedroom",
+  "showAgencyLogo": true,
+  "title": "Fabulous Location - Walk to Dinner",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0892081999",
+      "website": "http://https://abelproperty.com.au/",
+      "phoneNumber": "0892081999",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Rachel Blair",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/2b71570eeb60b9d113984c5294c7b5d838c1e25e9e3c8e4211d62a370588ba6a/main.jpg"
+      },
+      "id": "3496840",
+      "email": "leasing.leederville@abelproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "townhouse",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b532209ce4ef55347b0e0d1e23d5681d58274a67d93296d69fb48a33ff5b54f2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/deee3f4def2d95f669b67820cd5986203b44b539f0fcd6d52a38519004eb2676/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1057146b359e523805dd127279f71a3848f6724f48c33bfee5bbb8a0db1192e9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/57ec303f3e8a6e0bb3b001befe2128dd6645880e536afa45d3bfdb4a7abb0a2d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8da733eac80fbd96becf77d085dc673f24fed7411daee1f6d529e16d97f10f76/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/36216316bb4c1346ca7df5ca8c559aab7528f81083fe56469fd7e3c1c898e56a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/23f58b20a6c88cbc3198de9bedd04f1041ad603b5c0ca096c63ad283aa26c6bc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/613aeb8ec34c18e456531501b82eca9aa7b7f56d3279affb23076d28af6b1a9f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1fd41497fec589846fd1adda40fd6ec71a4d0e95bc70ea7ea9dea5a92c630948/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b9fbd03d85701b499f8e162d204315200ff50ed2b62fabaa038510a4a8658839/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/25fbab94f073f1d3ecef5717c3cf83049269706a053af1f89d22dea094b3ccf8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/879117d32fe122ad75415f8576abd3282b70a0e57d220f56c3df0c02a797b6b2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0b1843766656a8cd8f49f6c3fe22c1ce809bf3e8494d2903a835f57af206d47a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "4/386 Stirling Street",
+    "locality": "Highgate",
+    "postcode": "6003",
+    "suburb": "Highgate",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.93898661,
+      "longitude": 115.8714907
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://abelproperty.com.au/",
+    "address": {
+      "streetAddress": "622 Newcastle Street",
+      "postcode": "6007",
+      "suburb": "Leederville",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9208 1999",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#585b58"
+    },
+    "name": "Abel Property - Rentals",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/16b339df4fb91a0839e76d92e0611fe18a08ed381c45e920e8e818bcfe5d3c00/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/16b339df4fb91a0839e76d92e0611fe18a08ed381c45e920e8e818bcfe5d3c00/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/16b339df4fb91a0839e76d92e0611fe18a08ed381c45e920e8e818bcfe5d3c00/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/b01db55cbf2e8dd24eb62980d12ece5c2edcee8ae45eead60cd90615e3bbc605/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/16b339df4fb91a0839e76d92e0611fe18a08ed381c45e920e8e818bcfe5d3c00/logo.jpg",
+        "hero image": "/1536x800/b01db55cbf2e8dd24eb62980d12ece5c2edcee8ae45eead60cd90615e3bbc605/main.jpg",
+        "default": "/160x30/16b339df4fb91a0839e76d92e0611fe18a08ed381c45e920e8e818bcfe5d3c00/logo.jpg",
+        "large": "/170x32/16b339df4fb91a0839e76d92e0611fe18a08ed381c45e920e8e818bcfe5d3c00/logo.jpg"
+      }
+    },
+    "agencyId": "LDAEYQ",
+    "email": "salesadmin@abelproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "6880460",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Courtyard",
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Living Areas: 1",
+        "Reverse-cycle Air Conditioning",
+        "Split-system Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445360296",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/6ea66de4712a5d6dfdd727a16200be8a6dab668d45e9640ae99feca55135ef7d/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "30 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

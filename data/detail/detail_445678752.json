@@ -1,0 +1,279 @@
+{
+  "prettyUrl": "property-apartment-wa-victoria+park-445678752",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0419841285",
+    "website": "http://www.notteproperty.com.au",
+    "phoneNumber": "0419841285",
+    "powerProfile": false,
+    "jobTitle": "Director/Licensee",
+    "name": "Michele Notte",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/994ab6f04d744143c6beee5e4183440b78c0b1716910fe00db7965bfdb6e4f6a/main.jpg"
+    },
+    "id": "3271400",
+    "email": "michele@notteproperty.com.au"
+  },
+  "featured": true,
+  "signature": false,
+  "channel": "rent",
+  "description": "Discover this ultra-affordable apartment on Heirisson Way, perfectly situated in the lively suburb of Victoria Park. With two spacious bedrooms, both featuring built-in robes, and a well-appointed bathroom, this rental offers comfort and convenience at an unbeatable price. The open-plan living area flows seamlessly onto a private balcony, perfect for taking in the fresh air after a long day.<br/><br/>This apartment is ideal for those who value location and lifestyle. Enjoy the convenience of being close to shops and public transport, making your daily commute a breeze. The vibrant caf culture and diverse dining options of Victoria Park are just moments away, giving you plenty of choices for weekend brunches or evenings out with friends. Nearby, you'll find beautiful parks and recreational areas, perfect for leisurely strolls or picnics.<br/><br/>Residents will appreciate the array of amenities available within the complex. Take advantage of secure parking, lock-up storage, a refreshing pool, and a well-equipped gym to maintain your active lifestyle. The outdoor entertaining area provides a great space for social gatherings or simply relaxing with neighbors. Don't miss this opportunity to secure an affordable home in one of Perth's most dynamic suburbs. Act now to make this apartment your new home!<br/><br/>Disclaimer:<br/>The details shown are for information only and may contain errors or omissions. Please check all details and measurements and do not rely solely on the information contained herein<br/>",
+  "showAgencyLogo": true,
+  "title": "Relaxed Victoria Park Living",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0419841285",
+      "website": "http://www.notteproperty.com.au",
+      "phoneNumber": "0419841285",
+      "powerProfile": false,
+      "jobTitle": "Director/Licensee",
+      "name": "Michele Notte",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/994ab6f04d744143c6beee5e4183440b78c0b1716910fe00db7965bfdb6e4f6a/main.jpg"
+      },
+      "id": "3271400",
+      "email": "michele@notteproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$675 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "featured",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/020945275478c83d96f13b81edec17301131fbb87d2ee413e81cdf79926f9e2b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d1dcca32fd0b4cdc3edc1afec4a873f802ddc5354771e061e7f21e884c634da/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ddd7fdfe7a3f6e72bb5634fc5cc2212119ffd8168103ac7344b9b776bfe98261/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0f09a821bb0335d4ce82b50c829410a8222b02c166ff599049376eb2587d6d6f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/39ab4d05465bc48123b035f5832a05e03b00ea48a71b08c818e9d570b3b1c6d5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/020945275478c83d96f13b81edec17301131fbb87d2ee413e81cdf79926f9e2b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/015a69b254de84c2d8502b49337d3a34490d468c265a1c386fa34255e56ce417/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3b8e419b0ca11188303e56901a09772003a651ac9b907afb9f39b7430fb73ede/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/47339388e9e53f57023ab49b15a4e325d4af9dd5154a5abd1beb2369078bdcb8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ef0b2c0105a415f7d876f045222f774963b5311bf93b0b13596c84a842d91e62/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7b2ae131889670c7953c3ce0fef171eab1720f338c3b423c644a88440bfefa6f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/38150b9270232ad529a05fd9d18ed4075f6dae471b44be92e6ac1467e520f8ab/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/aac796454ddcbfce6bbdd6ce9fba936e75d676651845c35a10d79d8875fac4c7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d27bb5638c0b1aaf22a6fdbecd934179d8d522cc74132540a85e552e677709fd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b555028fb4f646939166bb832b9444ce178c1be1951eef263cd345cf39adec62/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c59467d0a1c3a66bf75e8e6eec6f06bde1892ee6b8977e0b686f20f3fe049694/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/90bf9fb63665b3b201afd4585cc39bea4d3c598f5c6e84fcc6974504160f4c0d/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "110/7-11 Heirisson Way",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97021729,
+      "longitude": 115.88661791
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.notteproperty.com.au",
+    "address": {
+      "streetAddress": "8 / 342 Albany HWY",
+      "postcode": "6100",
+      "suburb": "Victoria Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08  6255 7711",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#0d0c0c"
+    },
+    "name": "NOTTE PROPERTY GROUP",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/a73495af40666da8cf9ed4beab4891faf1109da2fef93ea5e77b34969e123bee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/a73495af40666da8cf9ed4beab4891faf1109da2fef93ea5e77b34969e123bee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/a73495af40666da8cf9ed4beab4891faf1109da2fef93ea5e77b34969e123bee/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/3396fae0221962bebe5b8977e957513c7b02da76334f58349056aeae29964765/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/a73495af40666da8cf9ed4beab4891faf1109da2fef93ea5e77b34969e123bee/logo.jpg",
+        "hero image": "/1536x800/3396fae0221962bebe5b8977e957513c7b02da76334f58349056aeae29964765/main.jpg",
+        "default": "/160x30/a73495af40666da8cf9ed4beab4891faf1109da2fef93ea5e77b34969e123bee/logo.jpg",
+        "large": "/170x32/a73495af40666da8cf9ed4beab4891faf1109da2fef93ea5e77b34969e123bee/logo.jpg"
+      }
+    },
+    "agencyId": "FRMELV",
+    "email": "admin@notteproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "70f432dc-7744-4774-a2ad-d0c4f26a4a90",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Carport: 1",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Gym",
+        "Split-system Air Conditioning",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445678752",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a3afd1da90f4ef8205cd56e874c85d06a4d7a69f75d855392dd8796ca3eee88b/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

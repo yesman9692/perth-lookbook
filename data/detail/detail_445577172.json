@@ -1,0 +1,276 @@
+{
+  "prettyUrl": "property-unit-wa-east+perth-445577172",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0424476345",
+    "website": "http://www.moorerealtyinvestments.com.au",
+    "phoneNumber": "0424476345",
+    "powerProfile": false,
+    "jobTitle": "Licensee/Director",
+    "name": "Rebekah Moore",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/f6291ff2d16b29ce0279ec80db464c4c8a7934707557c000ec8cbebe2bc729c1/main.jpg"
+    },
+    "id": "3893296",
+    "email": "Rebekahmoore@mooreri.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Moore Realty Investments is proud to present 810/112–122 Goderich Street, East Perth to the Perth rental market. A stylish and conveniently located apartment offering affordable modern living in one of Perth’s sought-after inner city suburbs.<br/><br/>This well-positioned residence provides an excellent lifestyle with easy access to Perth CBD, public transport, cafés, restaurants, shopping, parks and the Swan River. Whether you’re a professional, couple or someone looking for a convenient city lifestyle, this apartment offers a fantastic place to call home.<br/><br/>Property highlights:<br/>*Renovated kitchen and bathroom<br/>*Air conditioning<br/>*Secure car bay<br/>*Convenient access to Perth CBD and surrounding amenities<br/>*Close to cafés, restaurants, shops and public transport<br/>*Easy access to parks, riverfront areas and recreational facilities<br/>*Secure and convenient inner-city lifestyle<br/><br/>Units in this building, never last long, register to view today!<br/>",
+  "showAgencyLogo": true,
+  "title": "Central East Perth Apartment",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0424476345",
+      "website": "http://www.moorerealtyinvestments.com.au",
+      "phoneNumber": "0424476345",
+      "powerProfile": false,
+      "jobTitle": "Licensee/Director",
+      "name": "Rebekah Moore",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/f6291ff2d16b29ce0279ec80db464c4c8a7934707557c000ec8cbebe2bc729c1/main.jpg"
+      },
+      "id": "3893296",
+      "email": "Rebekahmoore@mooreri.com.au"
+    },
+    {
+      "mobilePhoneNumber": "0424476345",
+      "website": "http://www.moorerealtyinvestments.com.au",
+      "phoneNumber": "0424476345",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Jayke Moore",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/4bbb0356d7b7b5f2c9ef3efb29e4e104059aa718dc1d8f45f71f8df058767eca/main.jpg"
+      },
+      "id": "4007028",
+      "email": "jaykemoore@mooreri.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$590 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/111e7d53b79ac9ce117884ed417195b64cd56d44bf83479c9bdf35d0bc04c020/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/67fb7a7f6aced78d5caa20d9a88abb0e61261a674c20ec9c518ac6eb1ece1086/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b730504acb585b2e664c276e9ff96e18b02141a8b4335ca9985ec2b5189a120b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8554a42ed433b53a76821a180e5dd3731b7b373441d549aaf82b9bfadd56d589/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/087e0c8573795f7a38328aed51d2e45a35b343fa949217998058db8dac7971cc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a3081c31c2a6d094061950c01b697b0ebf033a81792465031b0d76e58968b59e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/51073440df27565112fb49039af1a365083a595ddf39871a5ba29441780c60a9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/de8f470fd693713134f997128157171f86251b6a827e57b9e639e9e0c01b2594/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eb3ba5ce9aafa75cca1a0f4b9e98a89170849ad076f50b158dc3081043daedf8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19bb489d8e09b98f54dc255fb214363909bd9aeea60e5e8e54b9d0e19b8be935/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e110d80d4ce09270ba76ab9137761c97504e28c0b7153ab2f48b78b8ca37ca9c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fe37766f5c347372f3995f7d0df158bf0b683e116384ca5a3e0ba00353e9da1a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/841f0cb4e1d6bd6bf59bab71d187c6e2436472f43c188edad0a6ff5da6189683/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0f73a932f6a9256b40afa09c3fb44875d8c1abca10afe223d3933485a5e7ab2e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/058e6835d6887eb9174ad32d12b0a11fe2e44925799d5d719293c7b4b1adbda6/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "810/112-122 Goderich Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.9563263,
+      "longitude": 115.87025473
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.moorerealtyinvestments.com.au",
+    "address": {
+      "streetAddress": "3 Wattle Mews",
+      "postcode": "6065",
+      "suburb": "Hocking",
+      "state": "WA"
+    },
+    "phoneNumber": "0424476345",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffe4f2"
+    },
+    "name": "Moore Realty Investments",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/166cc06e5fd99091a7535aa07f8c88d7580b2ab64decf7978a0607e50f624448/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/166cc06e5fd99091a7535aa07f8c88d7580b2ab64decf7978a0607e50f624448/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/166cc06e5fd99091a7535aa07f8c88d7580b2ab64decf7978a0607e50f624448/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/c78f2fcd2e45bbbe5447625ee658bc0eb41fa2b10619816452426c1ed2649231/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/166cc06e5fd99091a7535aa07f8c88d7580b2ab64decf7978a0607e50f624448/logo.jpg",
+        "hero image": "/1536x800/c78f2fcd2e45bbbe5447625ee658bc0eb41fa2b10619816452426c1ed2649231/main.jpg",
+        "default": "/160x30/166cc06e5fd99091a7535aa07f8c88d7580b2ab64decf7978a0607e50f624448/logo.jpg",
+        "large": "/170x32/166cc06e5fd99091a7535aa07f8c88d7580b2ab64decf7978a0607e50f624448/logo.jpg"
+      }
+    },
+    "agencyId": "XTABBQ",
+    "email": "rebekahmoore@mooreri.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "1b8c6bc8-805e-4b48-ab86-8fa84e3e0ed1",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445577172",
+  "bond": {
+    "display": "$2,360",
+    "value": 2360
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/86a54d8eb05ff826a40811bfc746a034347a6c1eabf2ca50de7d911f616bb035/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "27 Nov 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,245 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-443104712",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9269 6100",
+    "website": "http://www.rmaproperty.com.au",
+    "phoneNumber": "08 9269 6100",
+    "powerProfile": false,
+    "name": "Stella Rossiter",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3732736",
+    "email": "inspect.joondalup@rmaproperty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Urban Living Like No Other !<br/><br/>A taste of New York in the East End of the city, with incredible nightime city views from your spacious balcony... The location, presentation and the resort style facilities means this is one of the finest examples of inner-city urban living we have seen. This contemporary apartment has had many thoughtful additions that can be seen throughout such as air con in living and bedroom, flooring and blinds added to the balcony space which creates expanded space and brings in the natural light creating an indoor-outdoor vibe which adds functionality and visual impact with an overall sense of luxury.<br/><br/>The complex features a gym, pool, spacious store room and secure car parking. Ideally located on the flanks of upgraded Wellington Square, just minutes away from the city centre on one side and Claisebrook to the other. You will be spoilt with fantastic shopping, cafes, restaurants and nightlife on a daily basis as well as the free cat bus and train options close by, your lifestyle never looked so good. <br/><br/>Property Features:Living:- Master with AC and built- in robes - Combined bathroom and laundry with lots of storage- Open-plan kitchen, living, dining that opens onto a large balcony with City views<br/><br/>Key features:- Split system air-conditioning in living area and bedroom- Clever storage and shelving solutions throughout- Secure complex- Water included in rent- TV in living, sonos speaker, shelving, outdoor setting, fridge and washer & dryer will remain at the property<br/>Outside/ Exterior - Balcony with City views, flooring and blinds to create an additional all year round living space - <br/>Pool & gymParking & Storage:- Secure carbay - Secure store room with storage space<br/><br/>HOW TO INSPECT THIS PROPERTY<br/>Arranging inspections is easy.<br/>Simply click on the button above 'Book an inspection' or alternatively go to our website and book the inspection on this site by entering your details and choose an appointment time that suits YOU.<br/><br/>You will be INSTANTLY informed of any updates, changes or cancellations for your appointment.<br/><br/>If no one registers for an appointment time - then that appointment may not proceed.<br/>So DON'T MISS OUT book for an appointment today<br/><br/>To apply for this property, please use the 'APPLY FOR PROPERTY' button on our website at rmaproperty.com.au<br/>*Important* Whilst every care is taken in the preparation of the information contained in this marketing, Rental Management Australia will not be held liable for any errors in typing or information. All information is considered correct at the time of printing.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "Contemporary Apartment Living",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9269 6100",
+      "website": "http://www.rmaproperty.com.au",
+      "phoneNumber": "08 9269 6100",
+      "powerProfile": false,
+      "name": "Stella Rossiter",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3732736",
+      "email": "inspect.joondalup@rmaproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$630 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/02d6913db8c85fab8e80c9216659c1fd7250103bc00a7943c64a38f7c6ac2b60/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/79d2b6002b9d702f7c9eeeac5b7f1351fa4ee5bd3dd906922044dae8ac89d324/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/989d54b0e21e828d9d6f03adc35fc267340c5ca3bf4141d236d75270bb39583e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f020f48651e114ae56d8730af7e587d22a4acdf0be4def38092d7898d0824f06/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/57a1e47c72e322d575ff2280840075741a629f2f5fafd524c1b2c1d3f42e7f0d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/041b81ffbf4e758e4c503b7391bcb33ec441c9511a9009b3bae4b8b1382f5469/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61019f2d78f1f6c62cc4661a07f884067159445b8c9f4e38373820620c5d36c3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e0ddc42205e3da0a19f5f0f55b98cf54462c3dfafcad68a66ed0ec2e31f103a4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/113ae8159436a118ca5601425fe53e8762a55dff7f4d0f361333c553d90d3931/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e7fc3478e8b5e988083bb8e23b8ca16a7e53090b6c8fb2d88698e4dcb2e7be99/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b21d583fb41760e3a96db98e27ebe315c17dc694436284fd91294aacaf8e088c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f0b548d7dd28a3929d98f339766b6265f4d7ec22b736606d53487d101bcb3679/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4126dfd40d329c09aaa06a98e8d7619befc0640fcde52fcd77bb71d2aa43d689/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "31/35 Wellington Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95696359,
+      "longitude": 115.87434939
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.rmaproperty.com.au",
+    "address": {
+      "streetAddress": "17 Drake Steet",
+      "postcode": "6017",
+      "suburb": "Osborne Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9269 6100",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Rental Management Australia - OSBORNE PARK",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/db62cba2e93d1995a98ad6c9eab73016679ebd27adeb63b19d54ecdb3b1471a0/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg",
+        "hero image": "/1536x800/db62cba2e93d1995a98ad6c9eab73016679ebd27adeb63b19d54ecdb3b1471a0/main.jpg",
+        "default": "/160x30/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg",
+        "large": "/170x32/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+      }
+    },
+    "agencyId": "GOGBAY",
+    "email": "info@rmaproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3944068",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "443104712",
+  "bond": {
+    "display": "$2,520",
+    "value": 2520
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/59b3ee05e370035be422456bba63f1506d8f157127de49be13a08e0e47a9822b/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "29 Jan 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

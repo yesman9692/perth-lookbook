@@ -1,0 +1,232 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-445001812",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0402615981",
+    "website": "http://www.urbanresidential.net.au",
+    "phoneNumber": "0402615981",
+    "powerProfile": false,
+    "jobTitle": "Licensee",
+    "name": "Amanda Dorn",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ca28c10a569695f55a1983e671f1b90984ec070ce7263e7e9a58e9f973761945/main.jpg"
+    },
+    "id": "784731",
+    "email": "amanda@urbanresidential.net.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This lovely 1 bedroom, 1 bathroom apartment within this complex, located on the 1st level is the perfect base for anyone wanting convenience by day and a vibrant lifestyle after hours.<br/>You’ll love being so close to the city business precinct—ideal for a smooth weekday routine—then stepping straight into the energy of the neighbourhood when the workday ends. <br/><br/>Spend your weekends exploring, meeting friends, and discovering new favourites, with Northbridge cafés and restaurants just a short walk away.<br/><br/>Whether you’re commuting, studying, or simply enjoying the lock-and-leave lifestyle, this apartment offers a comfortable, low-fuss home in a location that keeps you connected to everything.<br/><br/>Additional features:<br/>Airconditioning<br/>Balcony<br/>Dryer<br/><br/>Parking is taken care of too, with your own dedicated car bay in the garage, accessed via an electronic gate—perfect for added convenience and peace of mind.<br/>To arrange a viewing, please register your interest today—this is city living made simple.",
+  "showAgencyLogo": false,
+  "title": "THIS IS CITY LIVING MADE SIMPLE",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0402615981",
+      "website": "http://www.urbanresidential.net.au",
+      "phoneNumber": "0402615981",
+      "powerProfile": false,
+      "jobTitle": "Licensee",
+      "name": "Amanda Dorn",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ca28c10a569695f55a1983e671f1b90984ec070ce7263e7e9a58e9f973761945/main.jpg"
+      },
+      "id": "784731",
+      "email": "amanda@urbanresidential.net.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/86575a732de5fcd25d106d4af46bc4215ff31f5eef6f9b56395514d0bf779b7f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2c5f8044e5a1a1ad3c679eabe506596b35c4aaeb2235d9f911379bb996b4fbd4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c8d445df9510439c4afdbf455f05e05ba16b5717eb7506f05c27e9475a7cac79/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1fd7196eaaf216c9ff63efb50c6ea6e85a665982fd4cf5d4c21fbb2e3dc65a71/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ec35daa6b91a7c2865278023ba596ccbdc95967a8a1989a784a046f198691aa6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/aa6d185a42224b3e60b630e64998ce8c7788cd629551a65fa1c65038f315ba21/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/298944f00412611cdf0d885930bd65ec0cc828a4bbdc65b37831017f120ee77a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/62bbecb46d085d0fbd307c35046eaf8ff66a75b0b96bd21e28ddf6fb8ca1080f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bcbc1e9703f6453d41d0567bf7a7deb3bc0cc6a0c7fb0b4f5f18eee345422b47/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5905848d85548cb97b5d80b2a48c02b4327f7b525abc951a4252ce0aafc0d234/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/981924deada8eabb78ef1f0139a16acb0f08a7a7bf42e76c24b428c823309e69/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/56dab514ec4699492bc4fb7a7bc68922223f74aa1ffd38f5aa147ec74b61b165/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "3/24 Lindsay St",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94630374,
+      "longitude": 115.8638456
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.urbanresidential.net.au",
+    "address": {
+      "streetAddress": "PO Box 547",
+      "postcode": "6100",
+      "suburb": "Victoria Park",
+      "state": "WA"
+    },
+    "phoneNumber": "0402 615 981",
+    "branded": false,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#0167b1"
+    },
+    "name": "Urban Residential - VICTORIA PARK",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/b1e920e59ca77b8502ae844d40c6cffca6a5868eb0bb745b4d004b65de068cd5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/b1e920e59ca77b8502ae844d40c6cffca6a5868eb0bb745b4d004b65de068cd5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/b1e920e59ca77b8502ae844d40c6cffca6a5868eb0bb745b4d004b65de068cd5/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/b1e920e59ca77b8502ae844d40c6cffca6a5868eb0bb745b4d004b65de068cd5/logo.jpg",
+        "default": "/160x30/b1e920e59ca77b8502ae844d40c6cffca6a5868eb0bb745b4d004b65de068cd5/logo.jpg",
+        "large": "/170x32/b1e920e59ca77b8502ae844d40c6cffca6a5868eb0bb745b4d004b65de068cd5/logo.jpg"
+      }
+    },
+    "agencyId": "EJGJIK",
+    "email": "amanda@urbanresidential.net.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b4bf006683624e0388e0d1cbf96b8ce0",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445001812",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/1f5c97b50bf6a0ef0242cd3ccc447555fc55ef4ea2e4aa80e7638d5458da5b01/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "06 Jul 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

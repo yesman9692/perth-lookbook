@@ -1,0 +1,235 @@
+{
+  "prettyUrl": "property-apartment-wa-victoria+park-445664496",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0423912928",
+    "website": "http://www.myrealtyplus.com.au",
+    "phoneNumber": "0423912928",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Oliver Locke",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+    },
+    "id": "3672720",
+    "email": "oliver@myrealtyplus.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Welcome to 11/74 McMaster Street, Victoria Park – a beautifully presented and renovated unit offering comfortable, low-maintenance living in a fantastic location.<br/><br/>Boasting a fresh, modern feel throughout, this well-maintained home provides an inviting space to relax and enjoy. Take in the great views while enjoying the convenience of being just moments from the vibrant Albany Highway entertainment strip, where you'll find an excellent selection of cafes, restaurants, bars and local amenities.<br/><br/>With its appealing presentation, convenient location and easy-care lifestyle, this property is an excellent opportunity to enjoy everything Victoria Park has to offer.<br/><br/>Contact oliver@myrealtyplus.com.au to inspect",
+  "showAgencyLogo": true,
+  "title": "BREAK LEASE - READY TO MOVE IN!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0423912928",
+      "website": "http://www.myrealtyplus.com.au",
+      "phoneNumber": "0423912928",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Oliver Locke",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+      },
+      "id": "3672720",
+      "email": "oliver@myrealtyplus.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$575 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/69f91c5e036492682b69309d3573fcfe25ab2340e9e64182ad264c1d3fa8d4d0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c3a3391956737fca1bf3ebe9ceaf271b58d1cd80bf3069f676e68542bb81ce68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5679b85e9cdfc72c27b36379620eeeed8015482ad2544a2e12c5fef9af5f363b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8ea0ba568ed0b3dcad5ec1756d14215a0372dc35396b3d4246d124106b61e544/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40850e36884b817236ed8b185f60e1ef1c3b9868b83e825a27aa6d39912b26d9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7a822a3432fbdcc309bc06e3f312781e779f1c5724e5227d681e18cff26efa53/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/404227bd1c9aa98f6b1de74c9d58f067c9b5405a7598483ceb95b63f1b02ae4c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0d0b57e11eedb16943e43c383ffff8998bf1064e2cf2d019b0bb97d734d79ab3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6c85b68b29198d42ea3fac0ffb6be54ecef450876f70cd8722c0d4578603249e/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "11/74 McMaster Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97704174,
+      "longitude": 115.89039109
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.myrealtyplus.com.au",
+    "address": {
+      "streetAddress": "96/262 Lord Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6102 6696",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "My Realty Plus - PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "hero image": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg",
+        "default": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "large": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+      }
+    },
+    "agencyId": "OTEKCP",
+    "email": "pm@myrealtyplus.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "p_01a23a41-aa3f-7bbc-b933-a92fbc163083",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445664496",
+  "bond": {
+    "display": "$2,300",
+    "value": 2300
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/2510da3a64465a0e36df2661b3fc438954424da5f0047a0ace9e3cfff941d817/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-438335964",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9269 6100",
+    "website": "http://www.rmaproperty.com.au",
+    "phoneNumber": "08 9269 6100",
+    "powerProfile": false,
+    "name": "Stella Rossiter",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3732736",
+    "email": "inspect.joondalup@rmaproperty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This 1 bedroom unit has the best location of the whole complex. Sit on the balcony and enjoy views across Langley Park over Swan river. The perfect place to enjoy all the activities the City has to offer.<br/><br/>Features include: -<br/><br/>* One bedroom <br/>* Separate bathroom <br/>* High ceilings throughout <br/>* Modern kitchen <br/>* Large open-plan living area <br/>* Located on the top floor at the front of the complex<br/>* Free CAT bus on your doorstep <br/>* Walking distance to Perth train station <br/>* Short stroll to Elizabeth Quay <br/><br/>Sorry no pets.<br/><br/>HOW TO INSPECT THIS PROPERTY<br/>Arranging inspections is easy. Simply click on the button above 'Book an inspection' or alternatively go to our website and book the inspection on this site by entering your details and choose an appointment time that suits you. You will be INSTANTLY informed of any updates, changes or cancellations for your appointment.<br/><br/>If no one registers for an appointment time - then that appointment WILL not proceed. So DON'T MISS OUT book for an appointment today.<br/><br/>To apply for this property, please use the 'APPLY FOR PROPERTY' button on our website at rmaproperty.com.au<br/><br/>*Important* Whilst every care is taken in the preparation of the information contained in this marketing, Rental Management Australia will not be held liable for any errors in typing or information. All information is considered correct at the time of printing.<br/><br/>",
+  "showAgencyLogo": true,
+  "title": "Location, location, location",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9269 6100",
+      "website": "http://www.rmaproperty.com.au",
+      "phoneNumber": "08 9269 6100",
+      "powerProfile": false,
+      "name": "Stella Rossiter",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3732736",
+      "email": "inspect.joondalup@rmaproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/746f59dded1fb70d377120c59bdeffa1888b15ea78b88754ec19526645cded0d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/39207898d5b84e6b060f52ef2bfdee9af515b831203369e21218e6e08dfe2294/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/347dfd0f02f5ce3c850cd0bc39d48018b55acfd0e38b5228939a69f69abbf3f4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/17a33aeb588dc48acdc5788ea221d9f8a8bbfc46116902f59d639cc9bb10742f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/96f5ab96fbe031c4ab69e57eb9b1d8d8e02105c83476d194f9a9472265198a93/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9f8941098563fe2e783e5a1cb672613b64ffe7dacd423c110e946a173e6af5ea/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/34ccdee23f6b6accf261707bdf324549339d5c8243769db67a629865243ae59d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/909784c57940d438f7382f19ce78e67b1bd19066c52b15faaa18f6d074cf12cf/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c60d6b1c989f42b9e2ddb16272617e459dd042d48a712f64699c52ec8e14cf60/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f84c6013add3ffefdce9920fc8f9d95604ef6b38b529654a9fdba790b743ca69/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b8eb2acc6b38470c58160d43080bccb3edabda505af0e1ddc39964c87afcb802/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2c33af3cddc8718af18dff274eb3ad4e5ddb096a0963b2760e45b00f638304af/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2b3f86035b2aa6c72ec471cd3432199204da229f56af04a5104439eba9287705/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "201/106 Terrace Road",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95997,
+      "longitude": 115.8682
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.rmaproperty.com.au",
+    "address": {
+      "streetAddress": "17 Drake Steet",
+      "postcode": "6017",
+      "suburb": "Osborne Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9269 6100",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "Rental Management Australia - OSBORNE PARK",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/db62cba2e93d1995a98ad6c9eab73016679ebd27adeb63b19d54ecdb3b1471a0/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg",
+        "hero image": "/1536x800/db62cba2e93d1995a98ad6c9eab73016679ebd27adeb63b19d54ecdb3b1471a0/main.jpg",
+        "default": "/160x30/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg",
+        "large": "/170x32/f1f5becf02780c3517942e9a1f20d70fb791de812ed3d0f4e3fe55087d6b1564/logo.jpg"
+      }
+    },
+    "agencyId": "GOGBAY",
+    "email": "info@rmaproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3364649",
+  "listingId": "438335964",
+  "bond": {
+    "display": "$2,200",
+    "value": 2200
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/7062a7e034954ec2bfe728fc3f3eec65afbc6b79c12805e53abab12420b0621c/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "16 Dec 2026",
+    "dateDisplay": "16 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

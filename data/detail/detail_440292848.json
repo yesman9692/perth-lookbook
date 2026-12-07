@@ -1,0 +1,236 @@
+{
+  "prettyUrl": "property-apartment-wa-victoria+park-440292848",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0433664575",
+    "website": "http://www.century21.com.au/perthcity",
+    "phoneNumber": "0433664575",
+    "powerProfile": false,
+    "jobTitle": "Licensee/Principal",
+    "name": "Joseph Lai",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/010caa9b549001ec7a6660d2ff41a7fbef85bdef145bf4478c57abf134514297/main.jpg"
+    },
+    "id": "779647",
+    "email": "joseph.lai@century21.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Located in one of Perth best suburbs, this secure one bedroom apartment is bursting at the seams with ample space and invites plenty of natural light. This wonderful apartment is walking distance from the vibrant Victoria Park café strip, and a not far from Perth CBD, Curtin University, public transport, shops, parks and schools. It is beautifully presented and enjoy the comfort of a lock-up and leave apartment in the sought after inner city suburb of Victoria Park!<br/><br/>Features you will LOVE:<br/>* 2 bedrooms<br/>* Laminated Flooring<br/>* Balcony<br/>* Gas Stove<br/>* Common Laundry<br/>* Parking Space<br/>* Public Transport<br/><br/>LOCATION LOCATION LOCATION<br/>* Cafe and restaurants not far away<br/>* Carousel Shopping Centre Approx 10 mins Drive<br/>* Curtin University Not Far<br/>* Colliers Golf Club<br/>* Crown Casino<br/>* Optus Stadium<br/>* Perth CBD<br/>* Perth Airport<br/>* DFO<br/><br/>CALL CENTURY21 GRAND ALLIANCE FOR MORE INFORMATION.<br/><br/><br/>DISCLAIMER: The information in this advertisement has been prepared for advertising and marketing purposes only. It is believed to be reliable and accurate, all interested parties should undertake their own due diligence in order to determine the accuracy of this information. Century21 Grand Alliance provides this information without any express or implied warranty as to its accuracy or currency.",
+  "showAgencyLogo": true,
+  "title": "WALK TO THE SHOPS @$630per week",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0433664575",
+      "website": "http://www.century21.com.au/perthcity",
+      "phoneNumber": "0433664575",
+      "powerProfile": false,
+      "jobTitle": "Licensee/Principal",
+      "name": "Joseph Lai",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/010caa9b549001ec7a6660d2ff41a7fbef85bdef145bf4478c57abf134514297/main.jpg"
+      },
+      "id": "779647",
+      "email": "joseph.lai@century21.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$630 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5a3f1834c24f0a3c55ab0bba6367deef090e190fda0d9a3a14a4833bd877919e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e217f2b00e5ac8550e88c867a3796fbceac248f5e6ece9057cbc2d0c15475895/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8a02b689d81d084f295b90b12de2809e88a52c801e7e18a9e02d6d35c6eb5a39/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/742c6e4e731a4d604b81b4ccde5f913a32c0d6bbd0ff6cc59bd2261d10052672/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c7f414cc000f95c664dd357bbf85039f7e7452fc361bd1edc0d0e9c109c47ced/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d660dadfb1549e599c8312f6b469a931f95ee14482070ac568980238e9645919/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ae9b9323f0d9baae12bc99e440e1e5483e1fe94df96ced5b2dfcb9a8a401f6a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c006d05ada7de34ec59e2b0b2542baef381564aff4da0faf2bd8c1b9528d096c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6e49b533a5697a7b8905e81f5cabf7793adbba7cb5a5b74bb4ae42436ff8ff29/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/61ab2c23bc9c1ed11f413fa5eb2a0f7aa71b32cb4f7101a6bb048d27e3b18d62/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19c7ddbbc0b2778c775b00b4684b2ca68d8155e5b7c5080d446279509d0141ca/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/53c2794692474a0b479e4c311be74b7dc7f38c1909d745084fe472fb741a2a6e/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "16/44 Mcmaster Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97528,
+      "longitude": 115.89251
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.century21.com.au/perthcity",
+    "address": {
+      "streetAddress": "2/280 LORD STREET",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6230 2488",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#252526"
+    },
+    "name": "Century 21 Grand Alliance - PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.jpg",
+        "default": "/160x30/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.jpg",
+        "large": "/170x32/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.jpg"
+      }
+    },
+    "agencyId": "XRWXND",
+    "email": "gareception@century21.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "WA8896881",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "440292848",
+  "bond": {
+    "display": "$2,520",
+    "value": 2520
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/38c1b922aa37c7222a334b3d0fd7b345f52b2e759b35560ccc73943fb32649f0/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "18 Dec 2026",
+    "dateDisplay": "18 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "prettyUrl": "property-unit-wa-maylands-445631340",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0475000309",
+    "website": "http://www.ntypropertygroup.com",
+    "phoneNumber": "0475000309",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Maylene Joanne Suresh",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/bf28e2d109c70f9ca038f38b7469872986f714025e16aea2947678445716854f/main.jpg"
+    },
+    "id": "4056040",
+    "email": "pm3@ntypropertygroup.com"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "This first floor apartment offers inner city lifestyle whilst being close to parklands, river and public transport, Coles, IGA and local restaurants/cafes. <br/><br/>Features include:<br/>- 1 Bedroom with built in robe<br/>- Spacious open plan kitchen, living and dining area <br/>- Air Conditioning <br/>- Ceiling fan to bedroom <br/>- Stone bench tops in kitchen <br/>- Gas Cooking <br/>- Balcony <br/>- Car Bay <br/>- Small Unit Group of 12<br/><br/>Primary Schools:<br/>Maylands Peninsula Primary School (0.5 km)<br/>Bayswater Primary School (2.0 km)<br/><br/>Secondary Schools:<br/>John Forrest Secondary College (3.6 km)<br/>Mount Lawley Senior High School (3.6 km)<br/><br/>*If there are no home open times listed on the advert, please email the agent using the “contact agent” button and we will let you know when the next home open time is.",
+  "showAgencyLogo": true,
+  "title": "1 Bedroom Apartment - Great Location!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0475000309",
+      "website": "http://www.ntypropertygroup.com",
+      "phoneNumber": "0475000309",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Maylene Joanne Suresh",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/bf28e2d109c70f9ca038f38b7469872986f714025e16aea2947678445716854f/main.jpg"
+      },
+      "id": "4056040",
+      "email": "pm3@ntypropertygroup.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7d4f2b51c2d87d88c644da6d5300554b485af665a60e4e04b3180d846b19ad49/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e56ec800c18b86b0c41b00f11ea489b12cc0140e89c693dd3dbbfd5f8157b293/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/42a12a48da68ad90c24bb3138cfc69615804caf47847227bec18ba6d44f56027/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cfb67be24a1e035989929615201e676e3dec33be8afd518c59419a7aac4a7029/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cb73a042aaf7f84ce5af8b6c38beb03c94824fb00e50bc3dd6ed2d0bb0f699a1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/21c9168b24695911b7d304dab85f0efb9b56a737db62277db3df85ef9f8f0d0f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ca2975ae75b23e2b38467380ba8780bcf05afb83e459fcb1b292483fe86d737a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8eb600418aa16303395713bb39ecc0d5545d4ed6828e686a8011f27dcf2c7dff/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a6e64f7025ee34890cdbbb3bdd0202769895ca61392dc6078067e719b79b6580/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/637cf82e7579e2ad176b24fadfe1311d522ad37cfbd4c08a2dff141f8dbfd548/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/863ac4483e79823db677cf349544de51936a98c096a00776f50f752e555bd47c/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "8/5 Hillside Crescent",
+    "locality": "Maylands",
+    "postcode": "6051",
+    "suburb": "Maylands",
+    "postCode": "6051",
+    "location": {
+      "latitude": -31.93675073,
+      "longitude": 115.90294218
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.ntypropertygroup.com",
+    "address": {
+      "streetAddress": "170 Whatley Crescent",
+      "postcode": "6051",
+      "suburb": "Maylands",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9271 2777",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#003973"
+    },
+    "name": "NTY Property Group Maylands - MAYLANDS",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/eb7565d94077096fd7eb75fca227bb2f27688a611c593566cca6bd209b7ae75f/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg",
+        "hero image": "/1536x800/eb7565d94077096fd7eb75fca227bb2f27688a611c593566cca6bd209b7ae75f/main.jpg",
+        "default": "/160x30/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg",
+        "large": "/170x32/81b14e63ef2b11064597600cea79622f697283a52ae688f6800a99508cccd170/logo.jpg"
+      }
+    },
+    "agencyId": "NTYEAS",
+    "email": "salesadmin@ntypropertygroup.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5383565",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Living Areas: 1",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445631340",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/342269a11c464995e98f57223efaba37819232b538656ebda2a9c5e9845a34b1/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "13 Jan 2027",
+    "dateDisplay": "13 Jan 2027"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 16 Dec",
+      "startTimeDisplay": "4:45 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-12-16T16:45:00",
+      "endTime": "2026-12-16T17:00:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

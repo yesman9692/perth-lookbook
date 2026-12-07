@@ -1,0 +1,208 @@
+{
+  "prettyUrl": "property-house-wa-east+perth-445578036",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0423912928",
+    "website": "http://www.myrealtyplus.com.au",
+    "phoneNumber": "0423912928",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Oliver Locke",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+    },
+    "id": "3672720",
+    "email": "oliver@myrealtyplus.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "203/106 Terrace Road, East Perth<br/><br/>Step into this beautifully renovated, fully furnished and fully equipped apartment located on prestigious Terrace Road, just metres from the Swan River and riverside parklands.<br/><br/>This stylish residence offers a truly effortless lifestyle-simply bring your suitcase and move straight in!<br/><br/> Property Features:<br/><br/>- Fully furnished & equipped<br/>- Recently renovated throughout - modern finishes, fresh interiors, quality fittings<br/>- Light-filled open-plan living with contemporary styling<br/>- Sleek kitchen with ample storage<br/>- Generous bedroom with built-in robes<br/>- Modern bathroom with updated fixtures<br/>- Portable AC<br/>- allocated parking bay<br/><br/>Right across the road from Langleypark and riverfront pathways, short stroll to cafe's, transport and a brand new 24/7 IGA.<br/>Ideal for professionals, FIFO workers, contractor workers or anyone seeking an elevated low-maintenance lifestyle.<br/><br/>Available on the 10th of December.<br/><br/>Please contact Oliver Locke to arrange a viewing.<br/>oliver@myrealtyplus.com.au",
+  "showAgencyLogo": true,
+  "title": "FOR LEASE - Fully Furnished Apartment in East Perth",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0423912928",
+      "website": "http://www.myrealtyplus.com.au",
+      "phoneNumber": "0423912928",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Oliver Locke",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+      },
+      "id": "3672720",
+      "email": "oliver@myrealtyplus.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$575 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/20a6940ea88be7d9e101d77ea8d8ae4ce6c944cae5426828719915bb2893b84d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/327660decc75c257726bd4dfe10b1c04278b9a7b91a7586aab924ea17e8bf570/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cef0ae6cf9982cabb1a7040d750f6b35a80844ceed813d6407bf43fbdbae8cfd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eb7f26fb2840d2a4535952c13cb93be78fc632b9b670275a932a1f2c59e67d29/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/78de0e363857d00f27db3ad7d78ee56549505544b00904c65f34eb768a437769/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8c292a541701fa311879fef820b50cf1171c99ea89f7e5a9e2545fcaee0757cc/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "203/106 Terrace Road",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95995661,
+      "longitude": 115.8682107
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.myrealtyplus.com.au",
+    "address": {
+      "streetAddress": "96/262 Lord Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6102 6696",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "My Realty Plus - PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "hero image": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg",
+        "default": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "large": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+      }
+    },
+    "agencyId": "OTEKCP",
+    "email": "pm@myrealtyplus.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "p_01a20b11-9bc1-7ed3-aa95-2cdc3c6f6930",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445578036",
+  "bond": {
+    "display": "$2,300",
+    "value": 2300
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/21bce945471f4ed4586138ff3ee982b635e5320e93b2c1c2de1525ff471e3b22/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "16 Dec 2026",
+    "dateDisplay": "16 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

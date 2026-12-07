@@ -1,0 +1,221 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445244204",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0406536180",
+    "website": "http://www.thinkpinkrealty.com.au",
+    "phoneNumber": "0406536180",
+    "powerProfile": false,
+    "name": "Rebecca Voice",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "4123176",
+    "email": "pm1@thinkpinkrealty.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Welcome to your new home at 412/45 Adelaide Terrace, East Perth. This stylish one-bedroom apartment is perfect for those seeking a modern and convenient lifestyle in a vibrant location. Perfect for those working near by able to walk or commute via free CAT buses.<br/><br/>The apartment features a spacious bedroom with ample natural light, providing a comfortable retreat after a long day. The open-plan living area seamlessly connects to a well-appointed kitchen, making it ideal for entertaining guests or enjoying a quiet night in.<br/><br/>With one bathroom, the layout is both functional and efficient, catering to all your daily needs. Enjoy the convenience of in-unit laundry facilities, ensuring that chores are a breeze.<br/><br/>Located in the heart of East Perth, you'll have easy access to a variety of cafes, restaurants, and shops, as well as public transport options. Take advantage of nearby parks and the beautiful Swan River views, perfect for outdoor activities and leisurely strolls.<br/><br/>This apartment is available for lease at $500 per week. Don't miss out on the opportunity to make this delightful space your own.<br/><br/>Please note this property does not have a parking space. <br/><br/>Click on the enquire button for view times",
+  "showAgencyLogo": true,
+  "title": "So Close To Everything!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0406536180",
+      "website": "http://www.thinkpinkrealty.com.au",
+      "phoneNumber": "0406536180",
+      "powerProfile": false,
+      "name": "Rebecca Voice",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "4123176",
+      "email": "pm1@thinkpinkrealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/105ed8ef96d4c39f8b4f5df4dd24c33cc7727e0a9c325bfb36fb57e647453d52/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d54cd026f8f289ca81a3ec4a1cbfef6ab0bc4d6295d14b8c24bcf6b2e4238ac0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/734bc5c3b3f24c92e0ab5388c45c3761ed8f2cc1fc1be5c5f99c07e01a2b64ea/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/11ff3798e631717dca7863baa73f3104196e70e23fcd3c32b12bfb19a5b3ede6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e1eca473e04686e6e93cf7d129d2dffe2644df8bec909966e7669af64cb9891e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/99770ff47ade4c37272b147afc8bcf56cb8a571931b4088514e25c9c54b4ce60/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c61711b8d93372f5d6822ba30556e276835a28572b7c409581079c52cb1fee62/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1333adab966ecc3c68384f969c86881b8bc70d0b9b2d09aa959357e5326e55ae/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d105b98659488512db89c0ab246d3993fd06e804cfb0140157ecdf6c5f47726a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ff4efe66cf4a55199c52d968abca337e3f083e40928c0346518c9f3561d26f4a/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "412/45 Adelaide Terrace",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.96174531,
+      "longitude": 115.87531031
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.thinkpinkrealty.com.au",
+    "address": {
+      "streetAddress": "12A Archer Street",
+      "postcode": "6101",
+      "suburb": "Carlisle",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9362 4489",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#eb2c93"
+    },
+    "name": "Think Pink Realty - Carlisle",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/1a001f38ff6b59d2131646235aa9c72aea5ed726abfd038b0410b0ae49f6017e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/1a001f38ff6b59d2131646235aa9c72aea5ed726abfd038b0410b0ae49f6017e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/1a001f38ff6b59d2131646235aa9c72aea5ed726abfd038b0410b0ae49f6017e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/edcf7abbe1fc0b391e43ca259272d20a518048020005913cf0d9092a46646dd6/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/1a001f38ff6b59d2131646235aa9c72aea5ed726abfd038b0410b0ae49f6017e/logo.jpg",
+        "hero image": "/1536x800/edcf7abbe1fc0b391e43ca259272d20a518048020005913cf0d9092a46646dd6/main.jpg",
+        "default": "/160x30/1a001f38ff6b59d2131646235aa9c72aea5ed726abfd038b0410b0ae49f6017e/logo.jpg",
+        "large": "/170x32/1a001f38ff6b59d2131646235aa9c72aea5ed726abfd038b0410b0ae49f6017e/logo.jpg"
+      }
+    },
+    "agencyId": "BVICAR",
+    "email": "sales@thinkpinkrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R3694210",
+  "listingId": "445244204",
+  "bond": {
+    "display": "$2,000",
+    "value": 2000
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/598928e16a7ef60dbecd6dad695c81d5226dde8340ac4f6cd25ab537498bbd9c/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "16 Dec 2026",
+    "dateDisplay": "16 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "4:00 PM",
+      "endTimeDisplay": "4:30 PM",
+      "startTime": "2026-12-09T16:00:00",
+      "endTime": "2026-12-09T16:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

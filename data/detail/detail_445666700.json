@@ -1,0 +1,354 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445666700",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9325 0700",
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "phoneNumber": "08 9325 0700",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Kayleigh Fox",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+    },
+    "id": "3920532",
+    "email": "leasing.cityresperth@ljhpxp.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Unfurnished: Prepare to be impressed by this very well maintained, east facing apartment. Boasting a generous covered balcony leading from an open planned living space, this is the perfect setting for all events.<br/><br/>Located in a secure, boutique complex which offers resort style facilities including a pool, gym and residents social lounge - You simply MUST SEE IT!<br/><br/>Packed with an endless list of features including:<br/>* Open planned living and meals with direct outdoor access - perfect for hosting<br/>* Large covered balcony which easily fits an outdoor lounge & BBQ<br/>* Reverse Cycle Ducted Air Conditioning to Main Living space & Bedroom. <br/>* Comfortable sized walk-through wardrobe and en suite bathroom<br/>* Concealed, internal European style Laundry with Washer/Dryer combo <br/>* Sleek Kitchen with ample storage space, stone benchtops & Bosch Dishwasher<br/>* On site facilities including pool, gym, residents lounge and BBQ area<br/>* Secure parking for ONE vehicle and a generous lockable store room<br/>* Close to East Perth village, free CAT bus , new stadium and so much more<br/><br/>***Please note the lessor makes no representations about the availability of telephone lines, internet lines or any other communications services to the premises. The tenant must make their own enquiries regarding the availability, cost and/or installation of those services.<br/> <br/>***TO ARRANGE A VIEWING PLEASE CLICK ON THE 'CONTACT THE AGENT' BUTTON OR THE 'BOOK INSPECTION' BUTTON AND YOU WILL BE SENT AN INSTANT REPLY TO REGISTER FOR THE SCHEDULED VIEWING/S***<br/> <br/>***BEWARE OF SCAMS ONLY ARRANGE PROPERTY VIEWINGS THROUGH US, NOT DIRECTLY WITH ANYONE CLAIMING TO BE THE OWNER.<br/> <br/>***HOME OPEN TIMES ARE SUBJECT TO CHANGE WITHOUT NOTICE.*** Please be on time so you have sufficient time to fully view the property and ensure that it meets your requirements as viewing times cannot be extended, so as not to cause delays for the next home open. See You There.**<br/> <br/>***ARE YOU A LANDLORD? If you are looking for property management services, we would love to hear from you. Contact our office at 9325 0700 or hello@ljhpxp.com.au for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "Unfurnished Delight!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9325 0700",
+      "website": "http://propertyexperience.ljhooker.com.au",
+      "phoneNumber": "08 9325 0700",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Kayleigh Fox",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+      },
+      "id": "3920532",
+      "email": "leasing.cityresperth@ljhpxp.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$670 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ceeb7c6d5f13f05da344aeb79d486142befa8d522ed696da6eb4e0b5ce5b8a2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/11cca711e89d081ab020c8457b410fa62eeb8ac9ca662ecdde04bc6126f29bc4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/84a8465b6423ceec0d5b251dad0483c85fcef0b9628031c18b0d7afc24886c21/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b6a70999133a8edc5b84b2c30879e4aad3cd26c2a8c0d15790f8be830c884b54/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/26f277165cc440a5004685b3b8985655abb20030b7bec29919982d300867a8f9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e7ee26cdf95471c9f50fc86375c606f49906f60a696831f956522655ef7ad460/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/742bc3c59a957f3b730f20268454ca0493fead8069e85af13ada13c6a54c7b0a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a838c36b9532ad1dcfd55849dc44d099a7f7d47657c21a2e6747f83d36b3de30/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2f7a8bd240b4f3692d29620cbaf783b238a1176eafc67baae3db5b758539bf4b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/910fdf466c988f0815d3417f8cd688e09cdb14d90c28319a5b66ca7b23537ada/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fa99adbd176d35125b312d1004b8c80a5f70b0e8129ce801a782de414bd11002/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2b7b455465bf99b19e3996cec123b4621aea0f2250fcff6cc4686a8c5086d1b5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b67a640f96880ef9e59c8e718fcaacdac7652542479eb60765918be8d7a804cb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fedd3a3429f3ebb914266fb7a56b2d99ebe07eebde6f0fa351f09467ffe0b034/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0cd7e51e6b1fc65b82f279444b221af0c919b16c4b5a18ca7f5501f72a6054e7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/bb9151ac4111e7f34ada6f06b6e7b0e955e199dc303bea563a40d6d7d5fb087b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/19a856fedfd6b21ca2878dc684269fa76d66fe2d060a3abf47a52f035c78edc1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4152da828a29db43471a9303b85814251c3870e5bbb6e695d4954b46792b4c81/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5c3d9e5d3f7043c019a85823c70ef38221bc8a615c9995ab7f81fc82430493f6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b0f5647b9b6c3bd8ffc50683d97b5dff1736bb8058cafcf2afa81eae02e720d3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/da5e00670395c1d40a6dcdf6caa2947fe231868dbe18cdbf531d0a1991720843/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a448224738218a0cd43c2c284791168ef709e746aa6aeda00db6aba243fcc7bd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4b3b221e425c53a044b6a58f0f11ad833cd60e681040aa8ade605235aed3ecd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f1c1b505c50b20b66b7cf39287c710c89812b0206bc7290177b86dda91711f91/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7fdae8eabe14198aaabd2e2292faa68620a1b19ede3071e1fbec1372805996f0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7a9a02858c0e71dd77b3848a33653c95da282be41492f780cdbb96f8a768f818/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5a25ada48ee81e1f7a338a8e2f4de341ae2dfc4bc18ea45ca4f00a4955356537/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7d07bb50f0089bb00f8fff388fb17e15b4712b50a1729d3784caae4d8cc204c1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5dac2d534835b5d2d7b107532c900df60b6b9e4d624a66b8526ade2fefa05ff2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4158031d60079145349167b3da6aa0f0f784c49306c3bfcb8d4df00e9a6b0896/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/2d52821b96d7b87b47dcb8aed0180aa8e868405aa5a76471d47f48fc677a74b3/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "46/43 Wickham Street",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95474656,
+      "longitude": 115.87489371
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "address": {
+      "streetAddress": "30/82 Royal Street",
+      "postcode": "6004",
+      "suburb": "East Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9325 0700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FFFAEB"
+    },
+    "name": "LJ Hooker - Property Experience",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/bb1b13d61f7e84f45ff39613159ff473dc6bf6bc2a88d8b62d216c38037282dd/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "hero image": "/1536x800/bb1b13d61f7e84f45ff39613159ff473dc6bf6bc2a88d8b62d216c38037282dd/main.jpg",
+        "default": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "large": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+      }
+    },
+    "agencyId": "RYKWCH",
+    "email": "hello@ljhpxp.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5389592",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Garage: 1",
+        "Outdoor Entertaining Area",
+        "Remote Garage",
+        "Secure Parking",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Dishwasher",
+        "Ducted Cooling",
+        "Gym",
+        "Intercom"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445666700",
+  "bond": {
+    "display": "$2,680",
+    "value": 2680
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/5b0c8884123017da9deddb6127c15e10e0a5c24a3b38e45db38ed78ce60ab8fd/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

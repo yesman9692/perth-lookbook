@@ -1,0 +1,199 @@
+{
+  "prettyUrl": "property-unit-wa-victoria+park-445676300",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0418948834",
+    "website": "http://www.saramuirrealestate.com.au/",
+    "phoneNumber": "0418948834",
+    "powerProfile": false,
+    "name": "Brooke Lee-Ann Hunt",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/a4d4dfd5f12a33292181440bff344f36a969ed51e8ccd129c42ad0454190f16d/main.jpg"
+    },
+    "id": "3270540",
+    "email": "brooke@saramuirrealestate.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "7/52 King George Street, Victoria Park WA 6100<br/>$650 per week | 2 bedrooms | 1 bathroom | 1 allocated parking bay<br/><br/>OPENS WILL BE LISTED HERE - Coming Soon<br/><br/>This charming two-bedroom unit has been freshly updated throughout, with new flooring and blinds and a fresh coat of paint to the walls, ceilings, doors and frames. Split-system air conditioning and an allocated parking bay make everyday living easy.<br/><br/>Property features<br/>- Two bedrooms and one bathroom<br/>- Freshly painted walls, ceilings, doors and frames<br/>- New flooring and blinds<br/>- Split-system air conditioning<br/>- One allocated parking bay<br/><br/>Enjoy the Victoria Park location<br/><br/>Grab a coffee or dinner along the Albany Highway café and dining strip, pick up groceries at Victoria Park Central, or catch a local bus towards the Perth CBD. Victoria Park Primary School and Victoria Park Christian School are also nearby.<br/><br/>PHOTOS AND WALK-THROUGH VIDEO TO COME - WATCH THIS SPACE <br/><br/>OPENS WILL BE LISTED HERE<br/><br/>Brooke Lee-Ann Hunt <br/>Sara Muir Real Estate",
+  "showAgencyLogo": true,
+  "title": "COMING SOON - Freshly Updated 2-Bedroom Unit Near Albany Highway",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0418948834",
+      "website": "http://www.saramuirrealestate.com.au/",
+      "phoneNumber": "0418948834",
+      "powerProfile": false,
+      "name": "Brooke Lee-Ann Hunt",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/a4d4dfd5f12a33292181440bff344f36a969ed51e8ccd129c42ad0454190f16d/main.jpg"
+      },
+      "id": "3270540",
+      "email": "brooke@saramuirrealestate.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f67115868b3c09706fe7f6e07f35c4d739d2f23055e527ff993e5fbfeadaad74/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/011132a4162f1088f0fb38839cee519b7cee7c67cb6538849677d3ea13e86ae6/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/52 King George Street",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97706398,
+      "longitude": 115.8922059
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.saramuirrealestate.com.au/",
+    "address": {
+      "streetAddress": "766 Rowley Road",
+      "postcode": "6121",
+      "suburb": "Oakford",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9397 0744",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#8f1ed0"
+    },
+    "name": "Sara Muir Real Estate - Oakford",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/8f79599ec2a9b1b041ad29cd9668f555c3528a6a833e8e500b330530e5f2a77a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/8f79599ec2a9b1b041ad29cd9668f555c3528a6a833e8e500b330530e5f2a77a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/8f79599ec2a9b1b041ad29cd9668f555c3528a6a833e8e500b330530e5f2a77a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/857c885fc73f71f0982e52c74091da070e73533a9b06175cb8dabed4d711a7c2/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/8f79599ec2a9b1b041ad29cd9668f555c3528a6a833e8e500b330530e5f2a77a/logo.jpg",
+        "hero image": "/1536x800/857c885fc73f71f0982e52c74091da070e73533a9b06175cb8dabed4d711a7c2/main.jpg",
+        "default": "/160x30/8f79599ec2a9b1b041ad29cd9668f555c3528a6a833e8e500b330530e5f2a77a/logo.jpg",
+        "large": "/170x32/8f79599ec2a9b1b041ad29cd9668f555c3528a6a833e8e500b330530e5f2a77a/logo.jpg"
+      }
+    },
+    "agencyId": "SAEFOR",
+    "email": "sara@saramuirrealestate.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b51600df6cd544e3949eb1a11c5cc1dc",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Broadband Internet Available"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445676300",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/6211e28d788df4768d07c29f2d4c509cea3c076b7af7488bebee93c127fed21a/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "10 Dec 2026",
+    "dateDisplay": "10 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "prettyUrl": "property-apartment-wa-west+perth-445676844",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0477644614",
+    "website": "http://www.mackhall.com.au",
+    "phoneNumber": "0477644614",
+    "powerProfile": false,
+    "jobTitle": "Executive Leasing Manager",
+    "name": "Kailyn Walker",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/30a320234f2b00ffe5832ba94bf6e66656b316baa97eaef96374da42616bd445/main.jpg"
+    },
+    "id": "3692140",
+    "email": "executiveleasing@mackhall.com.au,open@ourproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Set in a boutique complex of just 24 residences, this spacious one-bedroom apartment enjoys uninterrupted views across the leafy treetops of Totterdell Park. The generous north-facing balcony is a lovely spot for a morning coffee or a quiet evening outdoors.<br/><br/>The kitchen features stone benchtops and a dishwasher, while reverse-cycle air conditioning keeps the apartment comfortable year-round. A secure basement car bay and private storeroom round out this low-maintenance home.<br/><br/>Property features<br/>- Spacious one-bedroom apartment<br/>- Generous north-facing balcony with uninterrupted park views<br/>- Kitchen with stone benchtops and dishwasher<br/>- Reverse-cycle air conditioning<br/>- Secure basement car bay and private storeroom<br/>- Boutique complex of just 24 apartments<br/><br/>Totterdell Park is on your doorstep, with Harold Boas Gardens, City West Train Station, free CAT bus stops and local cafés all within walking distance. Kings Park and the Perth CBD are also an easy walk away.",
+  "showAgencyLogo": true,
+  "title": "North-Facing Unfurnished Apartment Overlooking Totterdell Park",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0477644614",
+      "website": "http://www.mackhall.com.au",
+      "phoneNumber": "0477644614",
+      "powerProfile": false,
+      "jobTitle": "Executive Leasing Manager",
+      "name": "Kailyn Walker",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/30a320234f2b00ffe5832ba94bf6e66656b316baa97eaef96374da42616bd445/main.jpg"
+      },
+      "id": "3692140",
+      "email": "executiveleasing@mackhall.com.au,open@ourproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$670 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/daa4fcd789e389ece45ed22379dd163a29fe6aa3425e56fd2bc4c3202c25a4d8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3ec2a6331799168498bf1a9acfa04c9cb59f3524e355ab2cc6897efba32387f8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/37668ad9eb4fbc8d78f8155d2ef24b1c60f394fd21787c9d358e0e79ae8c6beb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ea4685efa836b8de494bc90dd6f3c326701ece6bd4570cf33ab5aaa8dc441698/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/00268571fd3a5526ae570b3c4e652ac065e6347311e69a7f22c47484ecca6c04/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0cc8e56c6d0f9c38f4a092c50862cef63ee83598bd3a98024b823fccd6589ae4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6c1398da89c37a4780ccd0a7ddc78667306ff5c89d6b4985d926dc41e3f2dfcb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4a9f83b24ea0ba1a12c97107f0519b7d08d68c1d7750186bc532d7b5c97e6bb9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fc3354f8c5b826c74f15632c8e019f5f1da6d07ce2a08c2540cf9ea1eb336afb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7af3cf039a9ab9865146c26834186aae80f8a7e5e9cf6ea1205638392fcf3522/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2f9a0d002c32a5e51025fddc38810d6bfbbbb41e7085dbb2c5bffae763af7eed/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/485263d9522c8b4c25d5ae5fc2a2c495b5565c3e7456af47e5d0f207b640293d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8d55bd2a384f97a5cde827b83f412e327d3e8398fdd4d10eab89fa5b675faf5b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d5f5a8a5277203e4aa1127ce9649d60f3b6f00f2646289bef589cd628284f0b3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6141b6bcf2da003cf008f31c3cbb7a835beca58f028ede9c4f61a05bf612eafb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/729d3e4a052a6f2966f1248d1cc07fafdd12a447c29972f9e15e3ad7b15fe860/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/b7ca413d694ebf06296ec3bcb5d8d7b0333d125b4fcb4b6dbc72ec180ab9b432/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "4W/161 Colin Street",
+    "locality": "West Perth",
+    "postcode": "6005",
+    "suburb": "West Perth",
+    "postCode": "6005",
+    "location": {
+      "latitude": -31.9446886,
+      "longitude": 115.84301834
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.mackhall.com.au",
+    "address": {
+      "streetAddress": "35 Gugeri Street",
+      "postcode": "6010",
+      "suburb": "Claremont",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9286 5555",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#9ed9d9"
+    },
+    "name": "Mack Hall Real Estate - in association with Knight Frank        ",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/09524b178a170931c810a195971a2ee1342def9b7a9b6cd8da22f98422f50b97/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/09524b178a170931c810a195971a2ee1342def9b7a9b6cd8da22f98422f50b97/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/09524b178a170931c810a195971a2ee1342def9b7a9b6cd8da22f98422f50b97/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/fedd99982393804a5e769c70143eebee85932d3dd4c3bacac0900c16ae12f6bf/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/09524b178a170931c810a195971a2ee1342def9b7a9b6cd8da22f98422f50b97/logo.jpg",
+        "hero image": "/1536x800/fedd99982393804a5e769c70143eebee85932d3dd4c3bacac0900c16ae12f6bf/main.jpg",
+        "default": "/160x30/09524b178a170931c810a195971a2ee1342def9b7a9b6cd8da22f98422f50b97/logo.jpg",
+        "large": "/170x32/09524b178a170931c810a195971a2ee1342def9b7a9b6cd8da22f98422f50b97/logo.jpg"
+      }
+    },
+    "agencyId": "MZBCLA",
+    "email": "forsale@mackhall.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R1054711",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "445676844",
+  "bond": {
+    "display": "$2,680",
+    "value": 2680
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/01ba992f36ce2a00ce780b8b91791ab84a32f4e303d07eae8ef873d352d910bc/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

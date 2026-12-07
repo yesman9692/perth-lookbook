@@ -1,0 +1,251 @@
+{
+  "prettyUrl": "property-house-wa-mount+hawthorn-445664480",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9361 6888",
+    "website": "http://https://carlisle.century21.com.au/",
+    "phoneNumber": "08 9361 6888",
+    "powerProfile": false,
+    "name": "Century 21 Jones Property Group Leasing",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/7f2f82eeae7706ebcf18c6a5536d04652f2b4156eb183a922b57d7758f0afaa2/main.jpg"
+    },
+    "id": "1975446",
+    "email": "leasing@c21jonesproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Located in the sought-after suburb of Mount Hawthorn, this freshly painted two-bedroom, one-bathroom home offers comfortable living with generous space and practical features throughout.<br/><br/>The home features an open-plan living and dining area, complete with two ceiling fans and a split-system air conditioner for year-round comfort. The well-appointed kitchen offers ample storage, a gas stovetop and ceiling fan.<br/><br/>Both bedrooms are fitted with ceiling fans, with the second bedroom also featuring wardrobe cabinetry. The bathroom includes a vanity and shower/bathtub recess, while a separate toilet and internal laundry add to the home's everyday practicality.<br/><br/>Outside, enjoy the generous enclosed verandah and rear yard, providing a great space for entertaining or relaxing. A single carport offers convenient off-street parking.<br/><br/>Conveniently located close to local schools, public transport and shopping amenities. Don't miss the opportunity to secure this well-located home in the popular suburb of Mount Hawthorn!",
+  "showAgencyLogo": true,
+  "title": "Charming Home in a Prime location of Mount Hawthorn",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9361 6888",
+      "website": "http://https://carlisle.century21.com.au/",
+      "phoneNumber": "08 9361 6888",
+      "powerProfile": false,
+      "name": "Century 21 Jones Property Group Leasing",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/7f2f82eeae7706ebcf18c6a5536d04652f2b4156eb183a922b57d7758f0afaa2/main.jpg"
+      },
+      "id": "1975446",
+      "email": "leasing@c21jonesproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$600 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/533593ad597a09d0b6815f133559bba4e91b83f7f8cc6b4bbceba2d45f1b96eb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/67431ac1b7c504365a2d38b78bf15770430a3e70f40d5be7b904f1ba854519ec/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/83eccf9adc6ad81f2ca5c3956bbd71d07d71dc385f57f7afcbe84545c059e8c3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7d85e6c5560d4e0395bcf10647c1e6826c7d607528bfe2a85b6d440ecb44ac44/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a8cf7152fb4b764e59cac4878af601659cebb9704d00b29ffe075107365d8beb/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/dc544cf37f5d732467ebf4ad3068ec717fb48ce6a478b8683283a71c21951fd5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5d8f0975b8767318aeac31a3a54773a2fd9859c3ea3c727421f58a605656ad0b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7df05ed101f6aebd2897832f3ba8dda00dbb5cc13d0e624416eb5f8e16d3e49b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4931dd7310c4e945d645ce14b26ba83412601dd92b855d1a2221df6d4e2e8a16/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1315a839b9cee4012671259e4755588464884f90695a8be40159ee44cf5d4b6a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/df07669244480114fe9e21e21a13dd7ffa3c16274d2a09e040348bf48c3e2377/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/47f437aac6ba1f19d8b54ecb6fdbb9e12b419150cf8e785fc35fa0df6dfe7f9f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9d3206848f0335cdd790745081106324d33861e8dacd68b6abec2abc6b69137b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/05efae68399e5fd75e25edb83c5f09f18c36cbde4636da0d83bcf03f73616048/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "8 Birrell Street",
+    "locality": "Mount Hawthorn",
+    "postcode": "6016",
+    "suburb": "Mount Hawthorn",
+    "postCode": "6016",
+    "location": {
+      "latitude": -31.91626661,
+      "longitude": 115.82920071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://carlisle.century21.com.au/",
+    "address": {
+      "streetAddress": "4/55 Archer St",
+      "postcode": "6101",
+      "suburb": "Carlisle",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9361 6888",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#252526"
+    },
+    "name": "Century 21 Jones Property Group - Carlisle ",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif",
+        "default": "/160x30/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif",
+        "large": "/170x32/1729626b45093386ea4e76923164c19a9410572e9e9eda7b19e04aaaa75ad538/logo.gif"
+      }
+    },
+    "agencyId": "JQVCAR",
+    "email": "matt@c21jonesproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "WA88424064",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445664480",
+  "bond": {
+    "display": "$2,400",
+    "value": 2400
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/1f2aac34c0f566eb1e354593c44c2bdc487dada33ec3293f9ad1cbdf5977eabb/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "10 Dec 2026",
+    "dateDisplay": "10 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 2",
+      "type": "bedrooms",
+      "value": 2
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

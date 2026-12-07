@@ -1,0 +1,185 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445099612",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "phoneNumber": "0894220700",
+    "email": "communications@foundationhousing.org.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "AVAILABLE NOW!!!<br/><br/>Be among the first to experience this stunning new development in East Perth<br/><br/>Luxurious apartments with views of the Swan River and a short walk from the Perth CBD<br/><br/>Each apartment offers light-fille spaces with a neutral colour scheme and access to resort style facilities and communal spaces. Amenities include:<br/><br/>EXCLUSIVE RESORT-STYLE FACILITIES:<br/>**Level 6 – Wellness & Entertainment**<br/>- 21m heated swimming pool with cabana<br/>- Fully equipped gymnasium<br/>- Sauna and steam room<br/>- Private cinema<br/>- Virtual golf simulator and putting green<br/>- Yoga and meditation room<br/>- Residents' dining and entertainment spaces<br/>- Business lounge, boardroom and Zoom pods<br/>- Children's play areas and games rooms<br/><br/>The apartment does not come with any car parking <br/><br/>To be eligible you must meet the Income Eligibility criteria of<br/><br/>One Adult (Single) $55K-75K<br/>Two Adults (Couple) $60K – $100K<br/><br/><br/>www.foundationhousing.org.au<br/><br/><br/>*Pictures are indicative only.",
+  "showAgencyLogo": true,
+  "title": "Brand New 1 Bedroom - Garden Towers - East Perth",
+  "listers": [
+    {
+      "phoneNumber": "0894220700",
+      "email": "communications@foundationhousing.org.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$513 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/217ee264ec3060361e7d4853b2321d72382f2934f72e6ece58526ffdcfaa4302/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/06ad530bbaf6d119bee69bd656057808b8d056553d019ef289c07e828174ac36/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e0ce3efb102f1a1686dff0adceb4c21580c64ac084adaafa4c2a8238c7e27b67/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "110 Plain Street - Garden Towers",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.95999537,
+      "longitude": 115.87562704
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "297 Vincent Street",
+      "postcode": "6007",
+      "suburb": "Leederville",
+      "state": "WA"
+    },
+    "phoneNumber": "0894220700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#10203e"
+    },
+    "name": "Foundation Housing Limited",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/c6049aa3c0cb6e86bb8eb0142fbbd37cd080e3dad0a026a6f223b46e24086e16/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg",
+        "hero image": "/1536x800/c6049aa3c0cb6e86bb8eb0142fbbd37cd080e3dad0a026a6f223b46e24086e16/main.jpg",
+        "default": "/160x30/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg",
+        "large": "/170x32/efe568438f01aa3713e2355d80383080ea0e932c73b2323a106216dd347642e5/logo.jpg"
+      }
+    },
+    "agencyId": "LMVNPH",
+    "email": "communications@foundationhousing.org.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "7b33e5ec-00f8-4870-8aaf-cc4d6c7835fd",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Broadband Internet Available",
+        "Built-in Wardrobes",
+        "Gym",
+        "Intercom",
+        "Living Areas: 1",
+        "Split-system Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Pets Allowed"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445099612",
+  "bond": {
+    "display": "$2,052",
+    "value": 2052
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/9435b332d294f6ecf2eb4891fc1c4a69c7aee97f99ac241e5a962765d9271a7f/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "30 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

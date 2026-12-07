@@ -1,0 +1,311 @@
+{
+  "prettyUrl": "property-apartment-wa-northbridge-445603352",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 9325 0700",
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "phoneNumber": "08 9325 0700",
+    "powerProfile": false,
+    "jobTitle": "Leasing Manager",
+    "name": "Kayleigh Fox",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+    },
+    "id": "3920532",
+    "email": "leasing.cityresperth@ljhpxp.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Furnished: Welcome home to this stylish, top floor apartment which is located in a boutique complex. Ideally positioned opposite Russell Square you are well placed to enjoy the spoils of Northbridge and the CBD.<br/><br/>Boasting an open planned layout with direct balcony access the property is suited to accommodate your entertaining needs. This is a rare opportunity and is not expected to last long... BOOK NOW TO AVOID THE DISAPPOINTMENT OF MISSING OUT !<br/><br/>Offering a long list of features including:<br/>* Open planned layout with separately zoned living & dining space with direct outdoor access<br/>* Spacious balcony off living space with city aspect - Ideal for indoor/outdoor entertaining<br/>* Sleek Kitchen with ample bench/storage space. Dishwasher, Fridge/Freezer, Microwave <br/>* Master Bedroom enjoys mirrored wardrobes, A/C and en suite bathroom<br/>* Dual access bathroom with separate WC for added privacy<br/>* Separate internal laundry with Washer/Dryer provided. Adjacent storage closet<br/>* Secure, gated parking for one vehicle<br/>* Ideally positioned opposite Russell Square close to Blue Cat and entertainment precinct<br/>** Linen is NOT included in the lease<br/><br/><br/>***Please note the lessor makes no representations about the availability of telephone lines, internet lines or any other communications services to the premises. The tenant must make their own enquiries regarding the availability, cost and/or installation of those services.<br/> <br/>***TO ARRANGE A VIEWING PLEASE CLICK ON THE 'CONTACT THE AGENT' BUTTON OR THE 'BOOK INSPECTION' BUTTON AND YOU WILL BE SENT AN INSTANT REPLY TO REGISTER FOR THE SCHEDULED VIEWING/S***<br/> <br/>***BEWARE OF SCAMS ONLY ARRANGE PROPERTY VIEWINGS THROUGH US, NOT DIRECTLY WITH ANYONE CLAIMING TO BE THE OWNER.<br/> <br/>***HOME OPEN TIMES ARE SUBJECT TO CHANGE WITHOUT NOTICE.*** Please be on time so you have sufficient time to fully view the property and ensure that it meets your requirements as viewing times cannot be extended, so as not to cause delays for the next home open. See You There.**<br/> <br/>***ARE YOU A LANDLORD? If you are looking for property management services, we would love to hear from you. Contact our office at 9325 0700 or hello@ljhpxp.com.au for a no-obligation and confidential conversation.",
+  "showAgencyLogo": true,
+  "title": "Top Floor with City Views...",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9325 0700",
+      "website": "http://propertyexperience.ljhooker.com.au",
+      "phoneNumber": "08 9325 0700",
+      "powerProfile": false,
+      "jobTitle": "Leasing Manager",
+      "name": "Kayleigh Fox",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/3f55b78a33dd5304667ec84e93abbd7612b9ea673d1f1ce5a09c7ba030ec5ef5/main.jpg"
+      },
+      "id": "3920532",
+      "email": "leasing.cityresperth@ljhpxp.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$640 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e65a9267e012d2c5c9179df5a563a2452fdc634ba6284734ca8f0e170849d4e6/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/506376e8db294032c317880cf29ef018822e0f1e1fd8d1373179a3761459d159/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/864156fbec4863afe6cbb1d3f280d534436ccebaebc5e397f04a96b287e9457b/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a0080c9bbe9e06f92dd519c54e44c0528e6fe6fdc2a7def8d1740382d312461a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5441b73a127f55e9d90907eff7f354b6df98300eb5506cf1d1f76aa3645549b5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/0b901e8cd8d9d7bf1f331bd7f993c602ba1c9d20e34e58c164489b58c43b29a1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4f3494a0afdb5f90f7e4cf787bbe124be0a6613bee3697539ba4bd48d37df1dd/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/87e1bed7d39876dcfb0b3906180aed53e73943370342e41ea52894338ddd15b7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fc6147e197d259a2d9e02d22b30c6fd75a8aeb85e092e4fa8b4f7d049d31cc70/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/94ecb1bd676cabe33cc22a33011447660283a159bb8aae0183c163d8f6b6b4e0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/41002adfa1414cb8c5bd7be133e0430eceeae5d6fdfb534db067482b21dbeb1d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a73f126a2e2a86c42705826231f6ca4c75028fef767194f8674836b488c73a7/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7fef09f808e64c9b2b4943094a04a4df3e15c1fc89f9028da94b68b94600bf5d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8cb84a3ebe4e0fed97f1e3e79a8ca5e9129075bb625f5f48018511730d3321db/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f7368ad8d06db8dbb3bb41673c2cd161bc6a6fadf9fa70fc6e93aa4e5066f0d1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/60158a7faaf0ef9ebd5446305eedb6f2a97d8bf36462badea301485f0a3e882e/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a29e373637b5c6fe9808bf34762b0db7c937c2ff54fa641f6a3e38864afcabe/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/525541f0f8e8305f9ac8414aedbc26b4610b38cf788760f815c1514f8252b347/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/11ce8e8190d42aaf6657b0927dc35d76f2dceac63b68c42c68e15474c3b351ba/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a0ce849262bc3a5c43d6dc746fdab0f7447e256dc08e1046d54f618f68f40512/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/234ec58b1501f88e1372700581742dd96121987a5513ea1e40c50a95945eea4d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "floorplan",
+      "resize": true,
+      "uri": "/ec975fec7c14fbb75ddb7f86e4bc41d582ec0b0db1036c3ce1b1ff9438301394/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/154 Aberdeen Street",
+    "locality": "Northbridge",
+    "postcode": "6003",
+    "suburb": "Northbridge",
+    "postCode": "6003",
+    "location": {
+      "latitude": -31.94487661,
+      "longitude": 115.85603171
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://propertyexperience.ljhooker.com.au",
+    "address": {
+      "streetAddress": "30/82 Royal Street",
+      "postcode": "6004",
+      "suburb": "East Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9325 0700",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#FFFAEB"
+    },
+    "name": "LJ Hooker - Property Experience",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/bb1b13d61f7e84f45ff39613159ff473dc6bf6bc2a88d8b62d216c38037282dd/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "hero image": "/1536x800/bb1b13d61f7e84f45ff39613159ff473dc6bf6bc2a88d8b62d216c38037282dd/main.jpg",
+        "default": "/160x30/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg",
+        "large": "/170x32/c430379e1d0cada54522a041586ec8b4f3a747ca89576b74d29b1df855e77258/logo.jpg"
+      }
+    },
+    "agencyId": "RYKWCH",
+    "email": "hello@ljhpxp.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "R2-5375303",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Garage: 1",
+        "Outdoor Entertaining Area",
+        "Secure Parking"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Ensuite: 1",
+        "Floorboards",
+        "Intercom"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "445603352",
+  "bond": {
+    "display": "$2,560",
+    "value": 2560
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/bceef71e8f701bd6dbec7f0c551d10b80ae0c8e5cc5e6683cbae86f95c0d2371/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "15 Dec 2026",
+    "dateDisplay": "15 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,203 @@
+{
+  "prettyUrl": "property-apartment-wa-east+perth-445573040",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "08 9368 1855",
+    "website": "http://www.primusrealty.com.au",
+    "phoneNumber": "08 9368 1855",
+    "powerProfile": false,
+    "name": "Primus Realty",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/ab31508a2b93020901aba0f29602cb10b00a3d8a238679bef0fb43334d6eaba3/main.jpg"
+    },
+    "id": "2056870",
+    "email": "primusrealty@mail.inspectrealestate.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "UNFURNISHED one bedroom, one bathroom apartment situated on the third floor of this well maintained complex.<br/><br/>Recently renovated bathroom, flooring, blinds, and cook top installed.<br/><br/>Onsite, secure parking is available upon application and subject to availability - additional cost at Tenants expense.<br/><br/>Features:<br/>- Gas cooktop <br/>- Refrigerator <br/>- Easy care timber laminate flooring<br/>- Diamond grill security screen door <br/>- Built in robe<br/>- Common laundry facilities<br/><br/>This complex is immaculately maintained with manicured gardens, secure entry, lift access and caretaker. <br/><br/>Ideal city location - walk to the Swan River or jump on the free CAT bus on your doorstep and be in the heart of the CBD in seconds. <br/><br/>ENQUIRE: to express your interest, kindly submit an inquiry through the website where you are currently viewing this listing. It's important to note that all attendees must register their attendance for any advertised Home Opens. To ensure a seamless experience, we kindly request your attendance registration, as failure to do so may lead to the cancellation of the Home Open.<br/><br/>APPLY: Applying is a straightforward process. If you're interested in a Primus Realty property, please utilize the 2Apply website and app at https://www.2apply.com.au/Agency/PrimusRealty. Do keep in mind that applications will be processed only after the applicant has viewed the property. If an in-person viewing isn't feasible, we're here to assist. Feel free to contact our office at (08) 9368 1855 to explore alternative options.<br/><br/>When submitting an application, ensure you include the requested information, documents, and identification specified in the application form. For a comprehensive guide, please refer to the application form for detailed instructions.<br/><br/>DISCLAIMER: While meticulous care has been invested in preparing this information-including property area, floor size, general property description, and proximity to amenities-it is intended for advertising and marketing purposes exclusively. The particulars provided do not constitute a representation by the Lessor or their Agent, nor do they form part of any contract. Tenants are encouraged to conduct their own inquiries and take necessary actions to ensure their satisfaction with relevant matters.<br/><br/>Thank you for considering Primus Realty. We're here to assist you every step of the way to ensure a smooth and informed process.",
+  "showAgencyLogo": true,
+  "title": "RENOVATED apartment - A twelve month lease is preferred",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 9368 1855",
+      "website": "http://www.primusrealty.com.au",
+      "phoneNumber": "08 9368 1855",
+      "powerProfile": false,
+      "name": "Primus Realty",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/ab31508a2b93020901aba0f29602cb10b00a3d8a238679bef0fb43334d6eaba3/main.jpg"
+      },
+      "id": "2056870",
+      "email": "primusrealty@mail.inspectrealestate.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$500 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/af63439045fae7dbce3c8f2f4c0cd9c3d9e5cf4cfb3f8ae901173aa4d30d0959/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/eac3b8d4ac8694ad6a0d2e8cb221a31d03b0dda261c12eefadaccacb009f6c92/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/93b8b012885a2831fed657ff4ce22e401c013612cf45195a541751924ef83da0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4d64260dd97b78875550ffc49345879f923de8408b6aec202fbee62d4e5929c0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c00181dc46f152733a6bf412febb20d78cbf8c60893350ec715aa1ed56027e11/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/abe22a309bb0f6bdc3517905545f4793783a106d2f7cad7b5e662df0aab2f3fc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2ddb6787ae422bd82c85aba9c4be8419f26e672fd01669b0e16c20fbd061db9d/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "305/45 Adelaide Terrace",
+    "locality": "East Perth",
+    "postcode": "6004",
+    "suburb": "East Perth",
+    "postCode": "6004",
+    "location": {
+      "latitude": -31.96174531,
+      "longitude": 115.87531031
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.primusrealty.com.au",
+    "address": {
+      "streetAddress": "9/100 Mill Point Road",
+      "postcode": "6151",
+      "suburb": "South Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9368 1855",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#603584"
+    },
+    "name": "Primus Realty - South Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/64c80f78caea6fed4eea8ddc6dfdf357b6db4c966eb656d517d2fbaad438feb2/main.gif"
+        }
+      ],
+      "links": {
+        "small": "/114x21/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif",
+        "hero image": "/1536x800/64c80f78caea6fed4eea8ddc6dfdf357b6db4c966eb656d517d2fbaad438feb2/main.gif",
+        "default": "/160x30/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif",
+        "large": "/170x32/99de6cb70bc61b811abd7d9af4eeeafac770b76ad0727e00b11be9b6431f281e/logo.gif"
+      }
+    },
+    "agencyId": "PVFSOU",
+    "email": "assistant@primusrealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "1P1470",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Gas Heating"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445573040",
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/319a8042633ed1c855e08737218bdba0b87ad323166cb41aa72683f3967d3e1a/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "14 Dec 2026",
+    "dateDisplay": "14 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

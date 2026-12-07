@@ -1,0 +1,237 @@
+{
+  "prettyUrl": "property-unit-wa-leederville-445566168",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0862675229",
+    "website": "http://https://performanceproperty.com.au/divisions/asset-management",
+    "phoneNumber": "0862675229",
+    "powerProfile": false,
+    "jobTitle": "Leasing Concierge",
+    "name": "Leasing Concierge",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/86b21a56a80a71587bea4d91337645d284a4f21b5df86d39893f18ebd895b38c/main.jpg"
+    },
+    "id": "3865252",
+    "email": "Leasing@performanceproperty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Positioned to embrace the vibrant Leederville lifestyle, this stylish one-bedroom apartment offers private and secure living. Just moments from the Oxford Street café and dining strip, Richmond Reserve, Britannia Reserve, Leederville Train Station and Beatty Park Leisure Centre, with convenient access to Perth CBD, this is an ideal opportunity to enjoy a connected inner-city lifestyle with the comfort of your own private outdoor retreat.<br/><br/>Property features:<br/>- Modern kitchen with gas cooking, pantry, and plentiful cupboards<br/>- Spacious, light-filled open-plan living, dining, and kitchen area with split system heating and cooling<br/>- One good-sized bedroom with carpet flooring and built-in mirrored robe<br/>- One bathroom with enclosed shower, laundry facilities, and ample storage<br/>- Separate toilet<br/>- Private courtyard with paved patio<br/>- One dedicated car space<br/><br/>Please Note:<br/>Inspection times and property availability are subject to change or cancellation without notice. If no inspection times are available, or the listed times are unsuitable, please select \"Request a time\" or \"Get in touch\" and register your interest. Please note that the inspection may not proceed if there are no registrations.<br/><br/>Applications must be submitted exclusively through 2Apply.<br/><br/>Looking for someone to manage your investment property? Visit https://performanceproperty.com.au/ to learn about our unique services.",
+  "showAgencyLogo": true,
+  "title": "Inner-City Living with a Private Courtyard",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0862675229",
+      "website": "http://https://performanceproperty.com.au/divisions/asset-management",
+      "phoneNumber": "0862675229",
+      "powerProfile": false,
+      "jobTitle": "Leasing Concierge",
+      "name": "Leasing Concierge",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/86b21a56a80a71587bea4d91337645d284a4f21b5df86d39893f18ebd895b38c/main.jpg"
+      },
+      "id": "3865252",
+      "email": "Leasing@performanceproperty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4124ca4d003943c20639c91eb09e4bf552918283fbc2d60b45121754a862ab2d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f932008fdf6719236934e340a4b7efedd45edfeb31e156807b9be30790c575e2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a74bac406720619ac78480eac5266fba37e5f86259f56b23f9bb8e87314b9f4c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1e186430d0cccf1ef9b3dae1cd954b50510b6458a00640ea8e04bce76f850455/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cfc6edc945c2de76636d8a23eb94d91d16b4666a3aeae4b481eb22005a685e68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9987a410c7dfa49bfb1adae3d16b0a8ec12596d6de93a6764fc0359108b67048/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c56140cb71392e7623cb89e4ee66c490360a7f7ef9dac6e99cc86d98d9a3c3d3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5f820cf7f24940e7ec8585c24bf8aec8974ef2b7a67bdea317bcd51898ab142d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2f0da2189212c464fba771578593fb464f4a68519445e332a750b3a1badd80cc/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1/119 Richmond Street",
+    "locality": "Leederville",
+    "postcode": "6007",
+    "suburb": "Leederville",
+    "postCode": "6007",
+    "location": {
+      "latitude": -31.93372437,
+      "longitude": 115.83986321
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://https://performanceproperty.com.au/divisions/asset-management",
+    "address": {
+      "streetAddress": "Level 8,3 Hasler Road",
+      "postcode": "6017",
+      "suburb": "Herdsman",
+      "state": "WA"
+    },
+    "phoneNumber": "0862675229",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#3E7967"
+    },
+    "name": "Performance Asset Management Perth",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/85155f7e7d41dede790df30bfd66a6570c82d7d04f90e6194a62a355bc9eeb34/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/85155f7e7d41dede790df30bfd66a6570c82d7d04f90e6194a62a355bc9eeb34/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/85155f7e7d41dede790df30bfd66a6570c82d7d04f90e6194a62a355bc9eeb34/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/d1ba274347fc44d01e577eb719817fe687700b38aca138c6bae640273d2ba6bc/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/85155f7e7d41dede790df30bfd66a6570c82d7d04f90e6194a62a355bc9eeb34/logo.jpg",
+        "hero image": "/1536x800/d1ba274347fc44d01e577eb719817fe687700b38aca138c6bae640273d2ba6bc/main.jpg",
+        "default": "/160x30/85155f7e7d41dede790df30bfd66a6570c82d7d04f90e6194a62a355bc9eeb34/logo.jpg",
+        "large": "/170x32/85155f7e7d41dede790df30bfd66a6570c82d7d04f90e6194a62a355bc9eeb34/logo.jpg"
+      }
+    },
+    "agencyId": "SIIBPR",
+    "email": "perthpm@performanceproperty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "IRE6335749",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Courtyard",
+        "Open Spaces: 1",
+        "Outdoor Entertaining Area"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Dishwasher",
+        "Living Areas: 1",
+        "Split-system Air Conditioning",
+        "Split-system Heating",
+        "Toilets: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445566168",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/d3a021a3979d2ac30fed5fc5e6bddbb8b82c7d9f06da881567f0431364f8ec40/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "11 Dec 2026",
+    "dateDisplay": "11 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

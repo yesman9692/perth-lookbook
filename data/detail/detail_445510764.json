@@ -1,0 +1,268 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-445510764",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "08 6192 3023",
+    "website": "http://www.modpropertygroup.com.au",
+    "phoneNumber": "08 6192 3023",
+    "powerProfile": false,
+    "jobTitle": "",
+    "name": "Mod Leasing Team",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/aafe3703612c97f8ee72df293be8915727ea588d20024fdaddce194c35cd1f3a/main.jpg"
+    },
+    "id": "1824830",
+    "email": "leasing@modpropertygroup.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "Located right on the doorstep of Langley Park and the beautiful Swan River, this cosy studio apartment is perfect for a convenient, fuss-free life in the city. <br/><br/>Lease conditions: <br/>$550 per week <br/>Unfurnished <br/><br/>The property: <br/>Ground floor studio apartment <br/>34sqm internal living area <br/>1 bathroom <br/>1 resident bay (unallocated) <br/><br/>Key features: <br/>Open plan living and meals <br/>Separate kitchen equipped with freestanding gas cooktop / oven and rangehood <br/>Bathroom with WC, combined bath and shower <br/>Timber floorboards <br/>Built in cupboards available <br/>Common laundry <br/>Located in a secure complex <br/><br/>Location: <br/>Public transport available on Adelaide Terrace, whilst even the Elizabeth Quay train station and ferry are within walking distance <br/>Just over 1km to Hay Street mall <br/>Under 1km to the heart of the Perth CBD, Supreme Court Gardens, Barrack Square and Elizabeth Quay <br/>Under 2km to the new Northbridge / Perth City Link and Yagan Square <br/>Just over 2km to the new Matagarup Bridge providing connection to Optus Stadium<br/><br/>Contact Mod Leasing Team on (08) 6192 3023 or email leasing@modpropertygroup.com.au to arrange a time to inspect this home today! <br/><br/>Mod Property Group is a Perth Property Management Specialist assisting landlords with their rental properties in Perth and surrounding metro suburbs.",
+  "showAgencyLogo": true,
+  "title": "LIVE AND PLAY IN THE HEART OF THE CITY",
+  "listers": [
+    {
+      "mobilePhoneNumber": "08 6192 3023",
+      "website": "http://www.modpropertygroup.com.au",
+      "phoneNumber": "08 6192 3023",
+      "powerProfile": false,
+      "jobTitle": "",
+      "name": "Mod Leasing Team",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/aafe3703612c97f8ee72df293be8915727ea588d20024fdaddce194c35cd1f3a/main.jpg"
+      },
+      "id": "1824830",
+      "email": "leasing@modpropertygroup.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 0
+    }
+  },
+  "price": {
+    "display": "$550 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3a6fc830a0208045df36bcbbd26beb5da8d5c1eff3a8fefaebb4aabebb722024/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e9916f6029c46f8276bd0139914c12af402768e07cc76ac999deff583c144093/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/445a3fbf13e59f738896321d8275cff52cfca15d456bf745203acf8086b667df/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4bdbcdcea0a96f25abf4bc6b599bad488d29211e9b6e867d690583a1c04b442a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/62bf0a688e65beaffb42bf9478f3ce7653cbe368c56852dfadbc075f967c90d3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b1aad15d6dc720fc25b24ad43e4316b3f4ca351d4277b0c13874da606cf36c5f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/714bfa30fee08c2956ab10e9454909c21fdcce05baf12bffb5f54c73661304e0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/cdc970f7fde3e0d69f18c3d1c90dd8c68e0078b866a8765f7b3843bc96af4c68/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6aac20960dd7d06d3aeb0eabff9328f4afd89a26b131fa72ee32e8815faf4292/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d0a9ec66bdd46c6df50ee2dfe10a37be02c4d03c04fe467d4ff8e3db6e8379c0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e25692dae8677d1c205521e8d5da1b913f67cf80cbd5c2e2753e2a1135db92f1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8e8896409d92144ccbe32c621cbad03cfd04d8b39b3fae25e29cc79f8134ecec/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f58986f0d054457242c953582a6435f96de40a51e338ce596a29837b07fe6d47/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/256a32d3882b462f986eb1c3cdf1b5294804511a59101da2d7ee5e47e6721174/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a91b0934836dca9acdc94a2ff08fa1afe1118cf145fff2321bead012a310efde/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/73c4bc1e6689a25d6a5fc0f8c39091d5cac9c9d2599d925b87f2d39adae336fa/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/55c63a5eea676ba486238efd629cd28e3e4602d0df09d0912dcd0cf9fb5560ad/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/35c60b705d1f14f61dda039e3b09bb2aa2e8f97c87450f146771e7f7af257ef9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9daa74a78e8921f6c10e6bbd9deb3b49fae358020e4c14e3d44a8083850ec73c/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "7/122 Terrace Rd",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.95947661,
+      "longitude": 115.86676071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.modpropertygroup.com.au",
+    "address": {
+      "streetAddress": "37/328 Albany Hwy",
+      "postcode": "6100",
+      "suburb": "Victoria Park",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6192 3023",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#081C2A"
+    },
+    "name": "Mod Property Group - Victoria Park",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/90c682250a82400d1e6f37fd4efc2ab4b30308073fb4fab7050c33c086ccb39a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/90c682250a82400d1e6f37fd4efc2ab4b30308073fb4fab7050c33c086ccb39a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/90c682250a82400d1e6f37fd4efc2ab4b30308073fb4fab7050c33c086ccb39a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/0b47d63305d5c5f528ade14e297ab16871c6d51047e64b1bfecb01e295680588/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/90c682250a82400d1e6f37fd4efc2ab4b30308073fb4fab7050c33c086ccb39a/logo.jpg",
+        "hero image": "/1536x800/0b47d63305d5c5f528ade14e297ab16871c6d51047e64b1bfecb01e295680588/main.jpg",
+        "default": "/160x30/90c682250a82400d1e6f37fd4efc2ab4b30308073fb4fab7050c33c086ccb39a/logo.jpg",
+        "large": "/170x32/90c682250a82400d1e6f37fd4efc2ab4b30308073fb4fab7050c33c086ccb39a/logo.jpg"
+      }
+    },
+    "agencyId": "FGIJZX",
+    "email": "info@modpropertygroup.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "b504012525594419af27832f5d72ea82",
+  "listingId": "445510764",
+  "bond": {
+    "display": "$2,200",
+    "value": 2200
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/e26b073477949924278c69bf363cc515dff1da5d643eca1ba19bd18ade8396d0/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "24 Oct 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Today",
+      "startTimeDisplay": "5:15 PM",
+      "endTimeDisplay": "5:25 PM",
+      "startTime": "2026-12-07T17:15:00",
+      "endTime": "2026-12-07T17:25:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

@@ -1,0 +1,268 @@
+{
+  "prettyUrl": "property-unit-wa-north+perth-445664272",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0422588800",
+    "website": "http://www.radiestates.com",
+    "phoneNumber": "0422588800",
+    "powerProfile": false,
+    "name": "Carmen Nguyen",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3995524",
+    "email": "viewings@radiestates.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "Positioned in a convenient North Perth location, this GROUND FLOOR unfurnished one-bedroom apartment offers comfortable, low-maintenance living with everything you need close at hand.<br/><br/>Ideal for a single occupant or couple, the apartment provides a practical layout with a light and inviting living space, a functional kitchen and a separate bedroom offering a comfortable place to unwind.<br/><br/>Enjoy the convenience of being just moments from the popular cafés, restaurants and shopping along Walcott Street, with easy access to North Perth's vibrant café strip, local parks, public transport and the Perth CBD.<br/><br/>Whether you're looking for a convenient city base or an easy-care place to call home, this apartment is well worth your inspection.<br/><br/>FEATURES INCLUDE:<br/>-Unfurnished one-bedroom apartment<br/>-Functional kitchen<br/>-Comfortable living area<br/>-Separate bedroom with built in robe<br/>-Split system air-conditioner<br/>-Renovated Bathroom with gas hot water system<br/>-HUGE COURTYARD with direct access to carpark<br/>-Convenient location close to cafés, shops and public transport<br/>-Single Carbay<br/>-Easy access to Perth CBD and surrounding suburbs<br/><br/>LOCATION, LOCATION!<br/>Enjoy the lifestyle that North Perth has to offer, with local amenities, cafés and everyday conveniences all within easy reach. <br/><br/>Note: Some furniture is available for purchase.",
+  "showAgencyLogo": true,
+  "title": "Ground Floor Unit with HUGE Courtyard!",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0422588800",
+      "website": "http://www.radiestates.com",
+      "phoneNumber": "0422588800",
+      "powerProfile": false,
+      "name": "Carmen Nguyen",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3995524",
+      "email": "viewings@radiestates.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$580 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f815deb443ec4127e3356f1cde303358f108fe97e69f548b1cac510b7328bce2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/83e315439f15dbb724affd009438410b5740feab5b3b53270bb8de33c9947a4d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2fe69b1bbf7442c110287b19e4ad4df1d3c6b2a288e65f61951b332f86b8d5c8/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/3dbb79178fa476c86297a02fbedbbc99f020cd6e05936500e4fa1ec989438a6f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9c179b15214ff63f0765b942cc7ae4c60b78143a3be03b42e3eec74bc16900c0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ce94c729f63eb21c5f7070152103a93898f917982a288af9d34761c3a2aea2a5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8f33c9ec71e62db00295ff4c124ac08d1830ed7581b1edcfa037f4e9177d498c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/702e0959ad207be7d03ab5f982b4c8645d5487238c1499be804edd66bfbb56a2/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/980ef73d6a266f58dd24a45b887e008a805f328449aa85d6da282af6441b9778/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/983c28f11519e601f79b69ddfe7315330c491c1516641e8645170e31b4a053ac/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/69688ad04019a9b5f00104e79a247849b2987420ad95bc528e9a7bab33ece798/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/9b8621a35457764040ae54f56dc8bf01ba7e2f3e6a56ffbf7a18e1e6f1e2b860/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b51a82013e65c31eb09a036d03728662298c85bd5b0cd1c9b21991b316e02605/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/d0ca5fbb7075094ed854b17dfd806d87f31db6cfbb0441ea83aa2891721ad857/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7cdf159b8e5f2bca58633c143c110bf8ffed78ff06a88aadf25c29227f9b0587/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/f1e92dd3a8fe8b5bdc630600cfc6b398564a280077f6613bf6c14a6292a994b6/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "1a/209 Walcott St",
+    "locality": "North Perth",
+    "postcode": "6006",
+    "suburb": "North Perth",
+    "postCode": "6006",
+    "location": {
+      "latitude": -31.92699276,
+      "longitude": 115.86285289
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.radiestates.com",
+    "address": {
+      "streetAddress": "909A Beaufort St",
+      "postcode": "6052",
+      "suburb": "Inglewood",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9275 2945",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#F7e9D0"
+    },
+    "name": "Radi Estates - INGLEWOOD",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/ccf8ed0214631a41b23cb4a51cf5d770f0b399d67f067876c1c923139387b6da/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg",
+        "hero image": "/1536x800/ccf8ed0214631a41b23cb4a51cf5d770f0b399d67f067876c1c923139387b6da/main.jpg",
+        "default": "/160x30/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg",
+        "large": "/170x32/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+      }
+    },
+    "agencyId": "RNPXPH",
+    "email": "info@radiestates.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "18a1446b-bad7-42c2-a942-d1263108b102",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning",
+        "Built-in Wardrobes"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445664272",
+  "bond": {
+    "display": "$2,320",
+    "value": 2320
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/a856e994e5bef5ebd62a1f02cb2222e077c4c39b2b5aa359887e9cb88744410d/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "12 Jan 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "prettyUrl": "property-apartment-wa-perth-439285160",
+  "standard": false,
+  "midtier": false,
+  "lister": {
+    "mobilePhoneNumber": "0421799228",
+    "website": "http://www.gustorealty.com.au",
+    "phoneNumber": "0421799228",
+    "powerProfile": false,
+    "jobTitle": "Property Manager",
+    "name": "Teesha Ramsamy",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/1929e0416fdcf10a9b38c1b2455c19674efcb2ac99aa8c62c68f0ffa79884eab/main.jpg"
+    },
+    "id": "2546390",
+    "email": "rpm@gustorealty.com.au"
+  },
+  "featured": false,
+  "signature": true,
+  "channel": "rent",
+  "description": "FURNISHED ONE BEDROOM APARTMENT<br/><br/>Pack your luggage and move in immediately<br/><br/>This apartment is within walking distance to Northbridge, bus stop is not far away<br/><br/>It features:<br/>* One queen sized bedroom with access to the balcony. His and Her <br/> mirror wardrobe<br/>* Block out curtains to the sliding doors<br/>* Living area with access to the balcony too<br/>* Good size kitchen with sufficient cupboards<br/>* Bathroom and toilet which is guest accessible from living <br/>* Laundry with trough, washing machine and dryer<br/>* 1 secured car parking<br/>",
+  "showAgencyLogo": true,
+  "title": "CLOSE TO NORTHBRIDGE",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0421799228",
+      "website": "http://www.gustorealty.com.au",
+      "phoneNumber": "0421799228",
+      "powerProfile": false,
+      "jobTitle": "Property Manager",
+      "name": "Teesha Ramsamy",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/1929e0416fdcf10a9b38c1b2455c19674efcb2ac99aa8c62c68f0ffa79884eab/main.jpg"
+      },
+      "id": "2546390",
+      "email": "rpm@gustorealty.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "signature",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e6fb03ea0e8d0825dce373e3cc64a4dc0dc6bf5eeee834d7969eec70e7faa6d5/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2a21b498b5356e4acf5a1db92d8cee0a3f63cc1ab5f9bfeef084501e041c8f7c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a2a37f7e5150f058905b38c86f350b8d4fc9546ccbf2700db4d7f3de8c5505c3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/25da1cd44ddfcef757b1ffc4375b04be3e0255122045216c4aeb45fba274c3e0/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/949e8631f016347bf08d35dafe90265161d15ae27ba12a786a15d331f2d5120c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fa6f1ef53b5d769cd6019d01a4fd945d6701c06986b696fc0722b3e24fa15e4f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/169a4e496941641eb9536b89bab87a66f1e8d196bea69b1f9ff77413b240f9ff/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/ce31c2724784e8db4f7c877e6f295c0a8e7b1db59d6ae665b83851d4247102c4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/944936e5c8585db2bb9fec6d3386575f18df344a66b714bb4d9dd140dd830636/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/24d4dfb02449a3672631f37c957fddeadbaff4724933b0fecd2d451f2a675bf9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/213f40567a477f617521665dd5f584e3b3d1bdddc4542702bd85d78b6f63b940/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1411d5fa9c2c1b904bb506849622eaa0c0e2d6c158be6266fcc6915a38bcb9e3/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e1432d1ac27f7cdcc1e19cf7051eb8a28e6477c7ccf28f5137ef8a5c96c8b11b/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "9/152 FITZGERALD ST",
+    "locality": "Perth",
+    "postcode": "6000",
+    "suburb": "Perth",
+    "postCode": "6000",
+    "location": {
+      "latitude": -31.94189314,
+      "longitude": 115.85535671
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.gustorealty.com.au",
+    "address": {
+      "streetAddress": "Unit 2, 11 Gympie Way",
+      "postcode": "6155",
+      "suburb": "Willetton",
+      "state": "WA"
+    },
+    "phoneNumber": "0411728766",
+    "branded": true,
+    "brandingColors": {
+      "text": "#ffffff",
+      "primary": "#7e7e7e"
+    },
+    "name": "Gusto Realty",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/6eb2e52cd318e2e648815bca641d5e412bc026b834f0a7565e3afcefaa7fe66e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/6eb2e52cd318e2e648815bca641d5e412bc026b834f0a7565e3afcefaa7fe66e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/6eb2e52cd318e2e648815bca641d5e412bc026b834f0a7565e3afcefaa7fe66e/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/7caae62171f3b01c9baa1327672aedb584a691731032e011400a7789536237c8/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/6eb2e52cd318e2e648815bca641d5e412bc026b834f0a7565e3afcefaa7fe66e/logo.jpg",
+        "hero image": "/1536x800/7caae62171f3b01c9baa1327672aedb584a691731032e011400a7789536237c8/main.jpg",
+        "default": "/160x30/6eb2e52cd318e2e648815bca641d5e412bc026b834f0a7565e3afcefaa7fe66e/logo.jpg",
+        "large": "/170x32/6eb2e52cd318e2e648815bca641d5e412bc026b834f0a7565e3afcefaa7fe66e/logo.jpg"
+      }
+    },
+    "agencyId": "LYPDUK",
+    "email": "cedric@gustorealty.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "e7fdbd84-8a30-4e7e-ad2a-76480b54a6f3",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Garage: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    }
+  ],
+  "listingId": "439285160",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/c2e485e9152fd49b5392158c765c304f9d618fdb0a970d2fe282afed9f7f40b4/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "15 Dec 2026",
+    "dateDisplay": "15 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

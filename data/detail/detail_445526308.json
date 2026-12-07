@@ -1,0 +1,250 @@
+{
+  "prettyUrl": "property-unit-wa-victoria+park-445526308",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0422588800",
+    "website": "http://www.radiestates.com",
+    "phoneNumber": "0422588800",
+    "powerProfile": false,
+    "name": "Carmen Nguyen",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3995524",
+    "email": "viewings@radiestates.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This third floor, one bedroom apartment with great city views won't last, so register for a home open to avoid disappointment.<br/><br/>The property is ideally situated just a five-minute drive from the train station and offers easy access to local bus routes, as well as Canning and Albany Highway.<br/><br/>Enjoy the convenience of being close to Victoria Park's shopping centres, Crown Casino, and Optus Stadium. With bus stops, the train station, and major highways all within easy reach, this location offers unparalleled accessibility.<br/><br/>Key features include:<br/>- Kitchen with gas cooktop<br/>- Open-plan living<br/>- Built-in robes in the bedroom<br/>- Private balcony with city views<br/>- Rear car parking within the complex<br/>- Shared laundry facilities<br/><br/>* Photos are from a similar unit in the complex",
+  "showAgencyLogo": true,
+  "title": "3rd Floor Apartment - Great Views",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0422588800",
+      "website": "http://www.radiestates.com",
+      "phoneNumber": "0422588800",
+      "powerProfile": false,
+      "name": "Carmen Nguyen",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3995524",
+      "email": "viewings@radiestates.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$480 per week"
+  },
+  "propertyType": "unit",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/4ad97e56f02e3e20bba8ff9f9b6664f7a4422c9313abc3d19cd09a3742157e3a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/8c5d0f6685f87eb96b718ab3f617ac1929da56f4f8d3bf15cd8745a7ff3f1575/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/fc9a46a03a23ffc36ad2df70c57fb2fc1cba7697fc261f89b7251c5e4b4b693a/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/c2cf635bfbd4a96bf521d2e0ba9c2ba92ea4b56065bee4836e160db1e37543e4/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e719dc07f4c64cbabd12d60e5e42c593c4711d4e173cdd721101fcdddc96182d/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/1660dd911b18451b01951daf3179d3c008d04a1b7b8a994f952953f1976e2bd9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/85fb261cd5ed37b1119b5ab2c20077ab6a797f11db24fdaa8d0e255973a8e13f/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/63efff598ad48278550b40ea84d9b258e9c47fdb7545e89f4f9abadeee14e5ce/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/41fda54d9f043c805363f3dfba4cf035b637f22fd3d02649d8ac9673803aa4bc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6f977e60de02729f0f553d1b859096c859d5f501c9c5e1f20988f515c1492583/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7647842308d1c5809603a9a922942959c92bdb024c8b83c59f4fd31f7b21df55/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/7df7e0a001181d3e8f62af3c2772f1093bedaefdf6652f24179917e0351b132c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/74f8cedacac959f7a4d8a016c8bd53292d3f7664e28c25885a8477a46cb70149/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "12A/31 King George St",
+    "locality": "Victoria Park",
+    "postcode": "6100",
+    "suburb": "Victoria Park",
+    "postCode": "6100",
+    "location": {
+      "latitude": -31.97539661,
+      "longitude": 115.8931207
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.radiestates.com",
+    "address": {
+      "streetAddress": "909A Beaufort St",
+      "postcode": "6052",
+      "suburb": "Inglewood",
+      "state": "WA"
+    },
+    "phoneNumber": "08 9275 2945",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#F7e9D0"
+    },
+    "name": "Radi Estates - INGLEWOOD",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/ccf8ed0214631a41b23cb4a51cf5d770f0b399d67f067876c1c923139387b6da/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg",
+        "hero image": "/1536x800/ccf8ed0214631a41b23cb4a51cf5d770f0b399d67f067876c1c923139387b6da/main.jpg",
+        "default": "/160x30/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg",
+        "large": "/170x32/4b9070eb57a3dc0829560b3dd5b0681c555ac164fb1079c5269b4051e057b50a/logo.jpg"
+      }
+    },
+    "agencyId": "RNPXPH",
+    "email": "info@radiestates.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "42d5a452-ffb9-492b-84ec-3133cd8bcd06",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Balcony",
+        "Open Spaces: 1"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Built-in Wardrobes",
+        "Living Areas: 1"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445526308",
+  "bond": {
+    "display": "$1,920",
+    "value": 1920
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/b2ed8b47deb0303d3a19165f1500b6569c8ba085be8108d260553d72f3443d3f/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "04 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

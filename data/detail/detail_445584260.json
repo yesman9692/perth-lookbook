@@ -1,0 +1,222 @@
+{
+  "prettyUrl": "property-house-wa-como-445584260",
+  "standard": false,
+  "midtier": true,
+  "lister": {
+    "mobilePhoneNumber": "0423912928",
+    "website": "http://www.myrealtyplus.com.au",
+    "phoneNumber": "0423912928",
+    "powerProfile": false,
+    "jobTitle": "Senior Property Manager",
+    "name": "Oliver Locke",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+    },
+    "id": "3672720",
+    "email": "oliver@myrealtyplus.com.au"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "This 3 bedroom villa overlooks a private courtyard and is walking distance to public transport.<br/><br/>Features include<br/>~ 3 generous sized bedrooms<br/>~ large BIR in main bedroom<br/>~ air conditioning and ceiling fan<br/>~ galley style kitchen<br/>~ separate laundry<br/><br/>Just a stroll to Preston St shops, 910 bus stop to city, Canning Bridge train or Fremantle route and Swan River and Como Beach.<br/><br/>Contact oliver@myrealtyplus.com.au",
+  "showAgencyLogo": true,
+  "title": "3 Bedroom Villa",
+  "listers": [
+    {
+      "mobilePhoneNumber": "0423912928",
+      "website": "http://www.myrealtyplus.com.au",
+      "phoneNumber": "0423912928",
+      "powerProfile": false,
+      "jobTitle": "Senior Property Manager",
+      "name": "Oliver Locke",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/008a92bd1c69ef2d32ee44a754fdcb897724b9511cbeeb10d8f15340b47c091f/main.jpg"
+      },
+      "id": "3672720",
+      "email": "oliver@myrealtyplus.com.au"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$700 per week"
+  },
+  "propertyType": "house",
+  "productDepth": "midtier",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/a4363d1e669687fec8e286b55256a57f7cee94ab7d244a17dbdd1ad360072c84/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b4e99045aba5e8d76327d50c5be0229a304d444d0107f8920ecafc0476a1f855/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/adb11094fc9c6206d5d31e740905fa5c1d47f932ae6a0b9310802862e1c97f85/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b87fdf1e2f971f5d9095f034fc811968b00cec613d22cbb18b0e611ee7aafb4c/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/40c83ea31f1f5784602d98c67f26a4089f71b858946a0b3a887418931c2e88db/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/62da8bc1e3b8449f13c43ad659fb1106e43c3d0b5a45f4c773615fce402379b1/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5d050dff8b6429134f987796a6c9fe8da5ff9edd77a2520de7330d5befdfe3d2/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "2/253 Labouchere Road",
+    "locality": "Como",
+    "postcode": "6152",
+    "suburb": "Como",
+    "postCode": "6152",
+    "location": {
+      "latitude": -32.00162661,
+      "longitude": 115.86019071
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "website": "http://www.myrealtyplus.com.au",
+    "address": {
+      "streetAddress": "96/262 Lord Street",
+      "postcode": "6000",
+      "suburb": "Perth",
+      "state": "WA"
+    },
+    "phoneNumber": "08 6102 6696",
+    "branded": true,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#ffffff"
+    },
+    "name": "My Realty Plus - PERTH",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "hero image",
+          "uri": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "hero image": "/1536x800/648872d868aeb91a9ef6ff8a0f182be92b3dffaa6e6d78fb49bfb867542a7e11/main.jpg",
+        "default": "/160x30/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg",
+        "large": "/170x32/a7c434ceb3b8215d47954cc744a91b30777d7f7c6b0bda24a4371103bd490c01/logo.jpg"
+      }
+    },
+    "agencyId": "OTEKCP",
+    "email": "pm@myrealtyplus.com.au"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "p_01a20c12-440f-7c7e-9d87-9812b2227ddb",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Courtyard",
+        "Fully Fenced"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Air Conditioning"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    }
+  ],
+  "listingId": "445584260",
+  "bond": {
+    "display": "$2,800",
+    "value": 2800
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/75c12ca57ca5780b60dc6107bab4794c8b4b721f7e89b468f12108ee96d394ec/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "01 Dec 2026",
+    "dateDisplay": "Available now"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 3",
+      "type": "bedrooms",
+      "value": 3
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false
+}

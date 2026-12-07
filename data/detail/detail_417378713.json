@@ -1,0 +1,240 @@
+{
+  "prettyUrl": "property-apartment-wa-south+perth-417378713",
+  "standard": true,
+  "midtier": false,
+  "lister": {
+    "powerProfile": false,
+    "name": "Lesley",
+    "mainPhoto": {
+      "server": "https://i3.au.reastatic.net",
+      "name": "main photo",
+      "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+    },
+    "id": "3971128",
+    "email": "lapt010@hotmail.com"
+  },
+  "featured": false,
+  "signature": false,
+  "channel": "rent",
+  "description": "- Minutes from cafés, restaurants and shopping<br/>- Easy access to ferry services and public transport<br/>- Short commute to Perth CBD<br/>- Close to recreational facilities and parklands<br/>This is a rare opportunity to secure a furnished apartment in a premium South Perth location. Simply unpack, settle in and enjoy the lifestyle.<br/><br/>Available on 14/12/2026. Enquire today to arrange a viewing.<br/><br/>Note: This unit is fully furnished - the furniture has been updated since the listing photos were taken.",
+  "showAgencyLogo": false,
+  "title": "Fully Furnished South Perth Apartment | Walk to Foreshore, Ferry & CBD",
+  "listers": [
+    {
+      "powerProfile": false,
+      "name": "Lesley",
+      "mainPhoto": {
+        "server": "https://i3.au.reastatic.net",
+        "name": "main photo",
+        "uri": "/d595b4480e748e34e0d1c8e5e3dd2c0588d0a08057b4cac560561fd99c035fb3/main.png"
+      },
+      "id": "3971128",
+      "email": "lapt010@hotmail.com"
+    }
+  ],
+  "features": {
+    "general": {
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "parkingSpaces": 1
+    }
+  },
+  "price": {
+    "display": "$650 per week"
+  },
+  "propertyType": "apartment",
+  "productDepth": "standard",
+  "calculator": {
+    "brandingColors": {
+      "text": "#e4002b",
+      "primary": "#ffffff"
+    },
+    "subtitle": "Calculate repayments for this property",
+    "title": "Buy or Rent Calculator"
+  },
+  "images": [
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/e5a3126b6ed3391694c3bdfab1793aa0ef131cb8b5bed16028ab521da31a70dc/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/5b74c13d1579ded6041b883bb55015d4d037c1729d4aa1a52881ff9eb525d540/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/54ffa88ddd4d771561ed0ebe36045c60be15d1b69124fe3367100995220536b9/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/6ddd015d219b0dd872734a45fd7c705903cd57ff93c8eba76a7c2d6db77c2f79/image.jpg"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/2f1337832e93001f49464eab50a65901886eec41f860df6e2e0e25dacc3ff66c/image.png"
+    },
+    {
+      "server": "https://i3.au.reastatic.net",
+      "name": "photo",
+      "uri": "/b74c6581c92c37a7c5ae76e4c5f0482f2fbd65abe4fa3fb3996606ea2521c571/image.jpg"
+    }
+  ],
+  "address": {
+    "streetAddress": "5/134 Mill Point Road",
+    "locality": "South Perth",
+    "postcode": "6151",
+    "suburb": "South Perth",
+    "postCode": "6151",
+    "location": {
+      "latitude": -31.97390872,
+      "longitude": 115.85411387
+    },
+    "subdivisionCode": "WA",
+    "state": "WA",
+    "showAddress": true
+  },
+  "classicProject": false,
+  "agency": {
+    "address": {
+      "streetAddress": "511 Church St",
+      "postcode": "3121",
+      "suburb": "Richmond",
+      "state": "VIC"
+    },
+    "phoneNumber": "1300134174",
+    "branded": false,
+    "brandingColors": {
+      "text": "#000000",
+      "primary": "#333F48"
+    },
+    "name": "Property Owner",
+    "logo": {
+      "images": [
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "large",
+          "uri": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "default",
+          "uri": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        },
+        {
+          "server": "https://i3.au.reastatic.net",
+          "name": "small",
+          "uri": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+        }
+      ],
+      "links": {
+        "small": "/114x21/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "default": "/160x30/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg",
+        "large": "/170x32/ccbb1a538d37569e9b93e0c40ddf0e097e82829a98f1f3c1e546e3c44aea0e49/logo.jpg"
+      }
+    },
+    "agencyId": "TFKZUA",
+    "email": "customercare@reasupport.zendesk.com"
+  },
+  "isSoldChannel": false,
+  "isBuyChannel": false,
+  "signatureProject": false,
+  "agencyListingId": "79b32472-2454-4179-9b19-504106154534",
+  "propertyFeatures": [
+    {
+      "features": [
+        "Carport: 1",
+        "Outdoor Entertaining Area",
+        "Swimming Pool - Inground"
+      ],
+      "section": "outdoor",
+      "label": "Outdoor Features"
+    },
+    {
+      "features": [
+        "Broadband Internet Available",
+        "Built-in Wardrobes",
+        "Dishwasher"
+      ],
+      "section": "indoor",
+      "label": "Indoor Features"
+    },
+    {
+      "features": [
+        "Furnished"
+      ],
+      "section": "allowances",
+      "label": "Allowances"
+    }
+  ],
+  "listingId": "417378713",
+  "bond": {
+    "display": "$2,600",
+    "value": 2600
+  },
+  "mainImage": {
+    "server": "https://i3.au.reastatic.net",
+    "name": "main photo",
+    "uri": "/f81d7ddc42208a1221abe69be7718bca5ec61899819c7145819fcdb1acdf56ba/image.jpg"
+  },
+  "dateAvailable": {
+    "date": "14 Dec 2026",
+    "dateDisplay": "14 Dec 2026"
+  },
+  "modifiedDate": {
+    "value": ""
+  },
+  "inspectionsAndAuctions": [
+    {
+      "dateDisplay": "Inspection Wed 9 Dec",
+      "startTimeDisplay": "4:30 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-12-09T16:30:00",
+      "endTime": "2026-12-09T17:00:00",
+      "auction": false
+    },
+    {
+      "dateDisplay": "Inspection Fri 11 Dec",
+      "startTimeDisplay": "4:30 PM",
+      "endTimeDisplay": "5:00 PM",
+      "startTime": "2026-12-11T16:30:00",
+      "endTime": "2026-12-11T17:00:00",
+      "auction": false
+    },
+    {
+      "dateDisplay": "Inspection Sat 12 Dec",
+      "startTimeDisplay": "11:00 AM",
+      "endTimeDisplay": "11:30 AM",
+      "startTime": "2026-12-12T11:00:00",
+      "endTime": "2026-12-12T11:30:00",
+      "auction": false
+    }
+  ],
+  "generalFeatures": {
+    "bedrooms": {
+      "label": "Bedrooms: 1",
+      "type": "bedrooms",
+      "value": 1
+    },
+    "bathrooms": {
+      "label": "Bathrooms: 1",
+      "type": "bathrooms",
+      "value": 1
+    },
+    "parkingSpaces": {
+      "label": "Parking Spaces: 1",
+      "type": "parkingSpaces",
+      "value": 1
+    }
+  },
+  "isRentChannel": true,
+  "applyOnline": false,
+  "status": {
+    "label": "New",
+    "type": "new_listing"
+  }
+}
