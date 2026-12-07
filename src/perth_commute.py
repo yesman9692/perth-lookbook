@@ -305,16 +305,30 @@ def main():
     if arg.endswith(".json"):
         manifest = json.load(open(arg, encoding="utf-8"))
         refresh = "--refresh" in sys.argv     # 캐시 무시하고 amenity/grocery 강제 재조회
+        refresh_commute = "--refresh-commute" in sys.argv   # 통근 캐시 무시하고 Directions 재계산
         cache = _load_cache()
         hits = 0
+        c_hits = 0
         for e in manifest:
             lat, lng = _coords(e["id"])
             if lat is None:
                 print("!! no coords", e["id"]); continue
-            c = commute(lat, lng)             # 통근은 항상 라이브(Directions 무료·신선도 중요)
-            e["commute"] = c + " (Maps)"
             key = str(e["id"])
             cached = cache.get(key)
+            # 2026-12-07 원석: 이미 계산한 매물은 통근도 재계산 안 함(같은 좌표·같은 목적지면 캐시). 강제 재계산 = --refresh-commute
+            cc = (cached or {}).get("commute", {}) if (cached and cached.get("lat") == round(lat, 5)
+                                                       and cached.get("lng") == round(lng, 5)) else {}
+            if (not refresh_commute) and cc.get(DEST):
+                c = cc[DEST]; c_hits += 1
+            else:
+                c = commute(lat, lng)
+                if "🚆" in c and "분" in c:     # 정상 결과만 캐싱(오류·경로없음은 다음에 다시)
+                    ent = cache.setdefault(key, {"lat": round(lat, 5), "lng": round(lng, 5)})
+                    if ent.get("lat") != round(lat, 5) or ent.get("lng") != round(lng, 5):
+                        ent.clear(); ent.update({"lat": round(lat, 5), "lng": round(lng, 5)})
+                    ent.setdefault("commute", {})[DEST] = c
+                    cached = ent
+            e["commute"] = c + " (Maps)"
             if (not refresh and cached and cached.get("lat") == round(lat, 5)
                     and cached.get("lng") == round(lng, 5)
                     and cached.get("amenity") and "grocery" in cached):
@@ -324,15 +338,15 @@ def main():
                 g = nearest_grocery(lat, lng)
                 a = amenity_profile(lat, lng)
                 if a != FALLBACK_AMENITY and not g.startswith("(Places"):   # 오류/미활성 상태는 캐싱 안 함
-                    cache[key] = {"lat": round(lat, 5), "lng": round(lng, 5),
-                                  "amenity": a, "grocery": g}
+                    ent = cache.setdefault(key, {})
+                    ent.update({"lat": round(lat, 5), "lng": round(lng, 5), "amenity": a, "grocery": g})
             e["grocery"] = g
             e["amenity"] = a
             print("%-14s $%s | %s | %s | %s" % (e.get("region", ""), e.get("price", ""), c, g, a))
         _save_cache(cache)
         json.dump(manifest, open(arg, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-        print("\nmanifest commute updated: %d (Places 캐시적중 %d, 재조회 %d)" % (
-            len(manifest), hits, len(manifest) - hits))
+        print("\nmanifest commute updated: %d (통근 캐시적중 %d · Places 캐시적중 %d, 재조회 %d)" % (
+            len(manifest), c_hits, hits, len(manifest) - hits))
     else:
         lat, lng = _coords(arg)
         print(commute(lat, lng))
