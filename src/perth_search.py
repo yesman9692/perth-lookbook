@@ -73,6 +73,7 @@ ap.add_argument("target", nargs="?", default="cat", help="group or 'Suburb, WA 6
 ap.add_argument("--min", type=int, default=0)
 ap.add_argument("--max", type=int, default=700)
 ap.add_argument("--beds", default="2", help="exact comma list e.g. 2 or 2,3 or any")
+ap.add_argument("--max1", type=int, default=None, help="1BR 전용 상한 $/주 (2026-12-07: 2BR 캡 −$50)")
 ap.add_argument("--baths-min", type=int, default=0)
 ap.add_argument("--car-min", type=int, default=0)
 ap.add_argument("--type", default="", help="comma filter: unit,apartment,house,villa,townhouse")
@@ -117,6 +118,7 @@ for sub in subs:
         pn = num((x.get("price", {}) or {}).get("display")); pt = (x.get("propertyType") or "").lower()
         if pn is None or pn < args.min or pn > args.max: continue
         if beds_set and bd not in beds_set: continue
+        if bd == 1 and args.max1 is not None and pn > args.max1: continue
         if ba < args.baths_min or car < args.car_min: continue
         if types and pt not in types: continue
         floor, reds, yels, reno = analyze(x)

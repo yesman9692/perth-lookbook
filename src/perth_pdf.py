@@ -32,6 +32,14 @@ WALK_CUT    = 1300    # m 초과 시 제외 (2026-06-15: C존 역세권 도보 �
 # 존 판정: commute 첫 탑승수단이 CAT이면 A(궂은날에도 교통비 0) / 검색을 외곽으로 한 매물(_src=outer)은 C / 나머지(realestate inner)는 B.
 ZONE_CAPS     = {'A': (600, 700), 'B': (550, 650), 'C': (500, 600)}   # overbudget 배지 기준 (lo, hi)
 ZONE_HARDCAP  = {'A': 750, 'B': 700, 'C': 650}                        # 이 가격 초과 시 카드 제외
+BR1_CAP_OFFSET = 50   # 2026-12-07 원석: 1BR 상한·하드캡 = 2BR −$50
+def _beds(e):
+    try: return int(str(e.get('bd', '')).split('/')[0])
+    except ValueError: return 0
+def zone_caps(z, e):
+    lo, hi = ZONE_CAPS[z]; hard = ZONE_HARDCAP[z]
+    off = BR1_CAP_OFFSET if _beds(e) == 1 else 0
+    return lo - off, hi - off, hard - off
 ZONE_BADGE = {'A': ('z-a', 'Ⓐ CAT존'), 'B': ('z-b', 'Ⓑ 자전거존'), 'C': ('z-c', 'Ⓒ 기차외곽')}
 def classify_zone(commute, src):
     first = re.search(r'\[([^\]]+)\]', commute or "")   # 첫 탑승수단 라벨
@@ -181,8 +189,9 @@ def compute_zone_reason(e):
     p = int(re.sub(r'[^\d]', '', str(e.get("price", "0"))) or 0)
     z = classify_zone(c, e.get("_src", ""))
     r = exclusion_reason(e.get("flag", ""), m, w)
-    if (not r) and (not NO_CAP) and (p > ZONE_HARDCAP[z]):
-        r = "존 하드캡 초과 ($%d > %s존 $%d)" % (p, z, ZONE_HARDCAP[z])
+    hard = zone_caps(z, e)[2]
+    if (not r) and (not NO_CAP) and (p > hard):
+        r = "존 하드캡 초과 ($%d > %s존%s $%d)" % (p, z, " 1BR" if _beds(e) == 1 else "", hard)
     return z, r
 
 # ── 표시 순위 사전계산 ──
@@ -240,7 +249,7 @@ for e in manifest:
 
     # ── 존 분류 + 제외 판정 (compute_zone_reason로 pre-pass와 단일 기준) ──
     zone, reason = compute_zone_reason(e)
-    zlo, zhi = ZONE_CAPS[zone]
+    zlo, zhi, _zhard = zone_caps(zone, e)
 
     if reason:
         excluded_rows.append(
@@ -326,7 +335,7 @@ for e in manifest:
 
     included.append({
         "html": (
-            '<div class="card" id="card-{lid}" data-price="{price}" data-mins="{mins}" data-walk="{walk}" data-floor="{floor}" data-zone="{zone}" data-rank="{rank}" data-interior="{interior}" data-detached="{detached}" data-id="{lid}" data-overbudget="{overbudget}">'
+            '<div class="card" id="card-{lid}" data-price="{price}" data-mins="{mins}" data-walk="{walk}" data-floor="{floor}" data-zone="{zone}" data-beds="{beds_n}" data-rank="{rank}" data-interior="{interior}" data-detached="{detached}" data-id="{lid}" data-overbudget="{overbudget}">'
             '<div class="chead">'
             '  <button class="fav-btn" data-fav="{lid}" title="즐겨찾기">★</button>'
             '  <div class="top">{rank_badge}<span class="price">${price}</span></div>'
@@ -343,7 +352,7 @@ for e in manifest:
         ).format(
             price=price_int, mins=mins, walk=walk, floor=floor, zone=zone, rank=rank,
             addr=esc.escape(addr), region=esc.escape(region), ptype=ptype,
-            bd=bd, ba=ba, car=car, avail=esc.escape(avail),
+            bd=bd, ba=ba, car=car, avail=esc.escape(avail), beds_n=min(_beds(e), 3),
             zone_badge=zone_badge_html, rank_badge=rank_badge_html,
             floor_badge=floor_badge_html, cond_badge=cond_badge_html, tag_badges=tag_badges_html,
             overbudget_badge=overbudget_badge_html,
@@ -555,15 +564,17 @@ function applyFilter() {
   const q = document.getElementById('search').value.toLowerCase();
   const floorSet = new Set([...document.querySelectorAll('.floor-cb:checked')].map(i => i.value));
   const zoneSet = new Set([...document.querySelectorAll('.zone-cb:checked')].map(i => i.value));
+  const bedSet = new Set([...document.querySelectorAll('.bed-cb:checked')].map(i => i.value));
   const favOnly = document.getElementById('fav-only').checked;
   const hideOverbudget = document.getElementById('hide-overbudget') && document.getElementById('hide-overbudget').checked;
   document.querySelectorAll('.card').forEach(c => {
     const floorOk = floorSet.has(c.dataset.floor);
     const zoneOk = zoneSet.has(c.dataset.zone);
+    const bedOk = !bedSet.size || !document.querySelector('.bed-cb') || bedSet.has(c.dataset.beds);
     const searchOk = !q || c.textContent.toLowerCase().includes(q);
     const favOk = !favOnly || FAVS.has(c.dataset.id);
     const budgetOk = !hideOverbudget || c.dataset.overbudget !== '1';
-    c.style.display = floorOk && zoneOk && searchOk && favOk && budgetOk ? '' : 'none';
+    c.style.display = floorOk && zoneOk && bedOk && searchOk && favOk && budgetOk ? '' : 'none';
   });
   updateCount();
 }
@@ -652,6 +663,9 @@ doc = """\
   <label class="filter-lbl"><input class="zone-cb" type="checkbox" value="A" checked onchange="applyFilter()">Ⓐ CAT존</label>
   <label class="filter-lbl"><input class="zone-cb" type="checkbox" value="B" checked onchange="applyFilter()">Ⓑ 자전거존</label>
   <label class="filter-lbl"><input class="zone-cb" type="checkbox" value="C" checked onchange="applyFilter()">Ⓒ 기차외곽</label>
+  <label class="filter-lbl"><input class="bed-cb" type="checkbox" value="1" checked onchange="applyFilter()">🛏1BR</label>
+  <label class="filter-lbl"><input class="bed-cb" type="checkbox" value="2" checked onchange="applyFilter()">🛏2BR</label>
+  <label class="filter-lbl"><input class="bed-cb" type="checkbox" value="3" checked onchange="applyFilter()">🛏3BR+</label>
   <div class="divider"></div>
   <span style="font-size:.78rem;color:#888;font-weight:600">바닥:</span>
   <label class="filter-lbl"><input class="floor-cb" type="checkbox" value="BARE" checked onchange="applyFilter()">🟢 BARE</label>

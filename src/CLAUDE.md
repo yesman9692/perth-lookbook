@@ -15,7 +15,10 @@ python perth_lookbook.py <group> [--beds 2,3] [--max N] [--type ...] [--floor an
 ```
 - `group`: `cat`(코어 $750) / `inner`($700) / `river`($650) / `joondalup`($850 — 준달럽 2~3BR 시세가 $700~920이라, 통근 목적지 = ECU Joondalup 캠퍼스. 존 하드캡에 잘리므로 `--no-cap` 권장) / `all`(cat+inner 병합) / `first3` / `gallery` / `"Suburb, WA 60xx"`.
 - 통근 목적지: 기본 ECU City Campus. `perth_lookbook.py`의 `GROUP_DEST`가 그룹별로 `PERTH_DEST` 환경변수를 세팅 → `perth_commute.py`가 읽는다. 단독 실행 시 `PERTH_DEST="..." python perth_commute.py ...`.
-- 대표 풀런: `python perth_lookbook.py all --beds 2,3 --deploy --slug cat-inner-0623`
+- 대표 풀런: `python perth_lookbook.py all --deploy --workers 2 --slug cat-inner-MMDD` (beds 기본 = `1,2,3`)
+- ⭐**2026-12-07 원석 규칙**
+  - **C존(기차외곽)은 안 본다 — A·B만.** C는 검색 출처(`_src=outer`)로만 정해지므로 **외곽 suburb를 검색에 넣지 않는 것**으로 계산 전에 뺀다(다 돌리고 마지막에 제외 금지). `cat`·`inner`·`all`은 C를 만들지 않는다.
+  - **1BR도 같은 회차에 같이 본다.** 1BR 상한·하드캡·검색캡 = 2BR 값 **−$50**(`BR1_OFFSET`·`BR1_CAP_OFFSET`, `--max1`) · 가격점수는 1BR가 **+$90**을 2BR 환산가로(`perth_score.BR1_SCORE_ADD`) · 룩북에 🛏1BR/2BR/3BR+ 필터. 근거 = 2026-12-07 호가 실측(1BR vs 욕실1 2BR 같은 건물 차 ~$88), 원자료 `D:/호주/logs/br1-1207/`.
 - 7개 빌딩블록을 **사람 개입 0**으로 릴레이. 내가 스크립트를 하나씩 부르는 게 아니라 **이 한 줄이 1→7 자동 진행**.
 
 ---

@@ -33,6 +33,7 @@ def parse_commute(s):
             int(xm.group(1)) if xm else 0,
             not is_train, bike_min)
 
+BR1_SCORE_ADD = 90   # 2026-12-07 실측: 1BR vs 욕실1 2BR 같은 건물 차 중위 ~$88 → 1BR가 +$90을 2BR 환산가로
 def score_price(price):
     # $700=3 / $500=8 선형. 절대가격(통근↔가격 상쇄로 A존 이중우대 차단)
     return round(max(0, min(10, 3 + (700 - price) / 40)), 2)
@@ -92,11 +93,13 @@ def main():
             continue                              # 채점 서브에이전트 미완료 매물 skip
         e = manifest.get(lid, {})
         price = int(re.sub(r"[^0-9]", "", str(e.get("price", "0"))) or 0)
+        is1 = str(e.get("bd", "")).split("/")[0] == "1"
+        sprice = price + (BR1_SCORE_ADD if is1 else 0)
         park = _parking(lid)      # detail_{id}.json features.general.parkingSpaces
         amenity_str = e.get("amenity", "")
         noise_grade = micro.get(lid, {}).get("noise", "보통")
         bd = {
-            "가격": score_price(price),
+            "가격": score_price(sprice),
             "통근": score_commute(e.get("commute", "")),
             "자전거": score_bike(e.get("commute", "")),
             "편의": score_convenience(amenity_str),
@@ -140,7 +143,7 @@ def main():
         park_parts = [("주차 %d대" % park, bd["주차"])]
 
         detail = {
-            "가격": {"s": bd["가격"], "parts": [("$%d → 3 + (700−%d)/40" % (price, price), bd["가격"])]},
+            "가격": {"s": bd["가격"], "parts": [(("1BR $%d +$%d → 2BR 환산 $%d → 3 + (700−%d)/40" % (price, BR1_SCORE_ADD, sprice, sprice)) if is1 else ("$%d → 3 + (700−%d)/40" % (price, price)), bd["가격"])]},
             "통근": {"s": bd["통근"], "parts": comm_parts, "route": comm_route},
             "자전거": {"s": bd["자전거"], "why": bike_why},
             "편의": {"s": bd["편의"], "parts": conv_parts, "route": amenity_str or "정보 없음"},

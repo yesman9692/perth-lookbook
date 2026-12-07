@@ -34,6 +34,7 @@ except Exception as _hub_e:  # pragma: no cover
 
 # ── 존별 검색 캡 (원래캡 +$50 넉넉히) ────────────────────────────────────────
 # all 그룹은 cat+inner 각각 이 캡으로 검색 후 id 기준 dedup 병합
+BR1_OFFSET = 50   # 2026-12-07 원석: 1BR 상한 = 2BR 캡 −$50 (실측 동급차 ~$90, 캡은 관대하게)
 ZONE_SEARCH = {"cat": 750, "inner": 700, "river": 650, "joondalup": 850, "jdl-line": 700}   # 준달럽 2~3BR 실거래 $700~920(2026-10-15 실측) → 700이면 3건뿐
 # 그룹별 통근 목적지 (perth_commute.py 가 PERTH_DEST 환경변수로 읽음). 없으면 ECU City Campus.
 GROUP_DEST = {"joondalup": "270 Joondalup Drive, Joondalup WA 6027",
@@ -313,7 +314,7 @@ ap.add_argument("group", help="검색 그룹(cat/inner/river/joondalup/first3/ga
 # search 필터 패스스루
 ap.add_argument("--max",   type=int, default=700,  help="최고 임대료 $/주")
 ap.add_argument("--min",   type=int, default=0,    help="최저 임대료 $/주")
-ap.add_argument("--beds",  default="2,3",          help="침실 수(쉼표 구분, any 가능)")
+ap.add_argument("--beds",  default="1,2,3",        help="침실 수(쉼표 구분, any 가능) — 2026-12-07부터 1BR 기본 포함")
 ap.add_argument("--type",  default="",             help="매물 유형 필터 (unit,apartment,house,villa,townhouse)")
 ap.add_argument("--floor", default="any",          choices=["any", "bare", "nocarpet"])
 ap.add_argument("--no-red", action="store_true",   help="RED 플래그 매물 제외")
@@ -384,6 +385,8 @@ def _make_search_cmd(target: str, max_price: int, emit_path: Path) -> list:
         "--beds", args.beds,
         "--emit", str(emit_path),
     ]
+    if args.beds.lower() == "any" or "1" in args.beds.split(","):
+        cmd += ["--max1", str(max_price - BR1_OFFSET)]
     cmd += _search_passthrough_flags()
     return cmd
 
